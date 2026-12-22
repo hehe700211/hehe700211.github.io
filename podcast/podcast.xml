@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>花蓮買房避雷 3 分鐘｜有巢氏何承勲</title>
+    <link>https://vocus.cc/salon/6b0bc522f516c90449d5cc74</link>
+    <language>zh-tw</language>
+    <copyright>© 2026 有巢氏何承勲</copyright>
+    <description>專為花蓮市、吉安鄉中古屋買方與屋主打造的 3 分鐘聲音實戰筆記。由有巢氏房屋明星團隊在地房仲何承勲主講，每集用白話拆解花蓮 30 大社區實價、管理費、看屋屋況與賣屋定價眉角。</description>
+    <lastBuildDate>Tue, 22 Dec 2026 21:25:11 +0800</lastBuildDate>
+    <atom:link href="https://hehe700211.github.io/podcast/podcast.xml" rel="self" type="application/rss+xml"/>
+    <itunes:subtitle>花蓮市・吉安鄉中古屋實價、看屋避雷與賣屋定價 3 分鐘精華</itunes:subtitle>
+    <itunes:author>有巢氏何承勲</itunes:author>
+    <itunes:summary>專為花蓮市、吉安鄉中古屋買方與屋主打造的 3 分鐘聲音實戰筆記。由有巢氏房屋明星團隊在地房仲何承勲主講，每集用白話拆解花蓮 30 大社區實價、管理費、看屋屋況與賣屋定價眉角。</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://hehe700211.github.io/podcast/cover_itunes.jpg"/>
+    <itunes:category text="Business">
+      <itunes:category text="Investing"/>
+    </itunes:category>
+    <item>
+      <title>EP01｜花蓮買中古屋，部分薪水領現金，銀行房貸認不認？出價前先備好這 4 樣佐證</title>
+      <link>https://vocus.cc/article/6b2920fafd89780001301e15</link>
+      <guid isPermaLink="false">hualienho-podcast-ep01</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0800</pubDate>
+      <description>在花蓮市、吉安鄉買中古屋，薪水有一部分領現金，銀行房貸到底認不認？這集《花蓮買房避雷 3 分鐘》，有巢氏何承勲用大白話拆解銀行最常看的 4 類收入佐證與出價前 4 個準備動作，幫首購族避開簽約後才核貸卡關的風險。實際成數跟條件仍以各家銀行審核為準。
+完整圖文：https://vocus.cc/article/6b2920fafd89780001301e15
+FB 粉專：https://www.facebook.com/hualien.ai.agent/
+36 項免費檢核工具：https://hualienho-home.blogspot.com/p/36.html
+買方 LINE：@my666（私訊「看屋清單」領 36 項檢核表）｜屋主賣屋換屋 LINE：@232wstdi
+
+對應深度圖文攻略（方格子 Vocus）：https://vocus.cc/article/6b2920fafd89780001301e15
+
+買方加 LINE @my666 私訊「看屋清單」領 36 項檢核表；屋主估價聯繫 LINE @232wstdi。</description>
+      <enclosure url="https://hehe700211.github.io/podcast/episodes/EP01.mp3" length="852912" type="audio/mpeg"/>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>有巢氏何承勲</itunes:author>
+      <itunes:summary>在花蓮市、吉安鄉買中古屋，薪水有一部分領現金，銀行房貸到底認不認？這集《花蓮買房避雷 3 分鐘》，有巢氏何承勲用大白話拆解銀行最常看的 4 類收入佐證與出價前 4 個準備動作，幫首購族避開簽約後才核貸卡關的風險。實際成數跟條件仍以各家銀行審核為準。
+完整圖文：https://vocus.cc/article/6b2920fafd89780001301e15
+FB 粉專：https://www.facebook.com/hualien.ai.agent/
+36 項免費檢核工具：https://hualienho-home.blogspot.com/p/36.html
+買方 LINE：@my666（私訊「看屋清單」領 36 項檢核表）｜屋主賣屋換屋 LINE：@232wstdi</itunes:summary>
+      <itunes:duration>02:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
