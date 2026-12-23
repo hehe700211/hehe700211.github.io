@@ -6,7 +6,7 @@
     <language>zh-tw</language>
     <copyright>© 2026 有巢氏何承勲</copyright>
     <description>專為花蓮市、吉安鄉中古屋買方與屋主打造的 3 分鐘聲音實戰筆記。由有巢氏房屋明星團隊在地房仲何承勲主講，每集用白話拆解花蓮 30 大社區實價、管理費、看屋屋況與賣屋定價眉角。</description>
-    <lastBuildDate>Tue, 22 Dec 2026 22:11:39 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 10:33:02 +0800</lastBuildDate>
     <atom:link href="https://hehe700211.github.io/podcast/podcast.xml" rel="self" type="application/rss+xml"/>
     <itunes:subtitle>花蓮市・吉安鄉中古屋實價、看屋避雷與賣屋定價 3 分鐘精華</itunes:subtitle>
     <itunes:author>有巢氏何承勲</itunes:author>
@@ -21,6 +21,34 @@
     <itunes:category text="Business">
       <itunes:category text="Investing"/>
     </itunes:category>
+    <item>
+      <title>EP02｜花蓮後站富強路48號華廈值得買嗎？管理費 500 元、一房兩房與車位比價眉角</title>
+      <link>https://vocus.cc/article/6b2a7105fd89780001631a9d</link>
+      <guid isPermaLink="false">hualienho-podcast-ep02</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0800</pubDate>
+      <description>想在花蓮市後站找小坪數或兩房中古華廈，看到富強路48號華廈每月管理費約 500 元就心動了嗎？這集《花蓮買房避雷 3 分鐘》，有巢氏何承勲用大白話拆解 56 戶、屋齡約 30 年社區的實價登錄讀法、有車位與無車位比價眉角，以及現場必查的電梯、漏水與管委會細節。實際成數、屋況與行情仍以內政部實價登錄、管委會、銀行審核及現場為準。
+完整圖文攻略（方格子 Vocus）：https://vocus.cc/article/6b2a7105fd89780001631a9d
+本集免費工具（36 項看屋避雷檢核）：https://hualienho-home.blogspot.com/p/36.html
+9 大買賣免費工具總目錄：https://hualienho-home.blogspot.com/p/blog-page_38.html
+FB 粉專：https://www.facebook.com/hualien.ai.agent/
+買方 LINE：@my666（私訊「看屋清單」領 36 項中古屋避雷檢核表）｜花蓮屋主估價賣屋 LINE：@232wstdi（0960-957-999）
+
+對應深度圖文攻略（方格子 Vocus）：https://vocus.cc/article/6b2a7105fd89780001631a9d
+
+買方加 LINE @my666 私訊「看屋清單」領 36 項檢核表；屋主估價聯繫 LINE @232wstdi。</description>
+      <enclosure url="https://hehe700211.github.io/podcast/episodes/EP02.mp3" length="817488" type="audio/mpeg"/>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>有巢氏何承勲</itunes:author>
+      <itunes:summary>想在花蓮市後站找小坪數或兩房中古華廈，看到富強路48號華廈每月管理費約 500 元就心動了嗎？這集《花蓮買房避雷 3 分鐘》，有巢氏何承勲用大白話拆解 56 戶、屋齡約 30 年社區的實價登錄讀法、有車位與無車位比價眉角，以及現場必查的電梯、漏水與管委會細節。實際成數、屋況與行情仍以內政部實價登錄、管委會、銀行審核及現場為準。
+完整圖文攻略（方格子 Vocus）：https://vocus.cc/article/6b2a7105fd89780001631a9d
+本集免費工具（36 項看屋避雷檢核）：https://hualienho-home.blogspot.com/p/36.html
+9 大買賣免費工具總目錄：https://hualienho-home.blogspot.com/p/blog-page_38.html
+FB 粉專：https://www.facebook.com/hualien.ai.agent/
+買方 LINE：@my666（私訊「看屋清單」領 36 項中古屋避雷檢核表）｜花蓮屋主估價賣屋 LINE：@232wstdi（0960-957-999）</itunes:summary>
+      <itunes:duration>02:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>EP01｜花蓮買中古屋，部分薪水領現金，銀行房貸認不認？出價前先備好這 4 樣佐證</title>
       <link>https://vocus.cc/article/6b2920fafd89780001301e15</link>
