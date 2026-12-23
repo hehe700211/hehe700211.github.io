@@ -600,8 +600,94 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
 .compare-row:last-child { border-bottom: none; padding-bottom: 0; }
 .compare-k { color: var(--muted); font-weight: 600; flex: 0 0 auto; }
 .compare-v { color: var(--ink); font-weight: 800; text-align: right; }
+
+/* 五大平台全站縫死官方入口模組（手機優先零溢位） */
+.platform-hub-card {
+  background: linear-gradient(155deg, #ffffff 0%, #f1f8f5 100%);
+  border: 1.5px solid #c5ddd4;
+  border-top: 4px solid var(--green);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+.platform-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.platform-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 66px;
+  padding: 10px 12px;
+  border-radius: 13px;
+  border: 1.5px solid var(--border);
+  background: #ffffff;
+  color: var(--ink);
+  box-shadow: 0 2px 8px rgba(15, 92, 76, 0.06);
+}
+.platform-btn strong {
+  font-size: 14.5px;
+  line-height: 1.25;
+  color: var(--green-dark);
+}
+.platform-btn span {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 3px;
+  line-height: 1.3;
+}
+.platform-btn.pf-spotify { border-left: 4px solid #1db954; background: #f2fbf5; }
+.platform-btn.pf-youtube { border-left: 4px solid #d92d20; background: #fff6f5; }
+.platform-btn.pf-fb { border-left: 4px solid #1877f2; background: #f3f8ff; }
+.platform-btn.pf-vocus { border-left: 4px solid #c98a2e; background: #fdf9ef; }
+
+.line-split-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+.line-split-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 14px;
+  border-radius: 13px;
+  border: 1.5px solid var(--border);
+}
+.line-split-card.buyer-split {
+  background: #e9f6f0;
+  border-color: #9fd1bd;
+  border-left: 5px solid #006837;
+}
+.line-split-card.seller-split {
+  background: #fef8e8;
+  border-color: #e6c67c;
+  border-left: 5px solid #c98a2e;
+}
+.line-split-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.line-split-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+.buyer-split .line-split-badge { background: #006837; color: #ffffff; }
+.seller-split .line-split-badge { background: #b87a1e; color: #ffffff; }
+.line-split-id { font-size: 16px; font-weight: 900; color: var(--green-dark); }
+.seller-split .line-split-id { color: #7a4d09; }
+.line-split-desc { font-size: 13.5px; color: var(--ink); line-height: 1.45; margin: 2px 0 6px; }
 </style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://hehe700211.github.io/#person", "name": "何承勲", "alternateName": "何承勳", "jobTitle": "不動產經紀營業員", "telephone": "+886-960-957-999", "worksFor": {"@type": "RealEstateAgent", "@id": "https://hehe700211.github.io/#agency"}, "sameAs": ["https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "https://vocus.cc/user/6b0bc522f516c90449d5cc71", "https://www.facebook.com/hualien.ai.agent/", "https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3", "https://hualienho-home.blogspot.com/p/blog-page_38.html"]}, {"@type": "RealEstateAgent", "@id": "https://hehe700211.github.io/#agency", "name": "有巢氏房屋明星團隊｜何承勲", "alternateName": "有巢氏何承勳", "areaServed": ["花蓮市", "吉安鄉", "新城北埔"], "telephone": "+886-960-957-999", "url": "https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "sameAs": ["https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "https://www.facebook.com/hualien.ai.agent/", "https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3"]}, {"@type": "Dataset", "name": "北昌・慈惠四街透天聚落 官方實價行情與看屋重點（北昌）", "description": "整理花蓮北昌「北昌・慈惠四街透天聚落」（吉安鄉透天聚落）內政部公開實價區段成交統計、屋齡單價區間、看屋重點與免費買賣工具。", "url": "https://hehe700211.github.io/community/97.html", "dateModified": "2026-12-23", "spatialCoverage": "台灣花蓮縣（吉安鄉・北昌）", "creator": {"@id": "https://hehe700211.github.io/#person"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "北昌・慈惠四街透天聚落 近一年實價單價與總價大概落在多少？", "acceptedAnswer": {"@type": "Answer", "text": "依內政部不動產交易實價查詢服務網公開資料統計，本區段近一年計有 4 筆有效樣本，單價中位數為 22.38 萬/坪（區間 20.5~26.1 萬/坪），總價中位數為 1145 萬元（區間 880~1440 萬元）。"}}, {"@type": "Question", "name": "看「北昌・慈惠四街透天聚落」中古屋時最該優先確認哪三件事？", "acceptedAnswer": {"@type": "Answer", "text": "建議依序檢核：① 0403 震後結構牆面、窗框防水與屋頂滲漏；② 停車位產權與周邊停車便利性；③ 管委會財務維護紀錄或老屋水電管線更新成本，並搭配 36 項看屋檢核表逐項確認。"}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "花蓮中古屋實價資料庫", "item": "https://hehe700211.github.io/"}, {"@type": "ListItem", "position": 2, "name": "#97 北昌・慈惠四街透天聚落", "item": "https://hehe700211.github.io/community/97.html"}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://hehe700211.github.io/#person", "name": "何承勲", "alternateName": "何承勳", "jobTitle": "不動產經紀營業員", "telephone": "+886-960-957-999", "worksFor": {"@type": "RealEstateAgent", "@id": "https://hehe700211.github.io/#agency"}, "sameAs": ["https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "https://vocus.cc/user/6b0bc522f516c90449d5cc71", "https://www.facebook.com/hualien.ai.agent/", "https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3", "https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb", "https://hualienho-home.blogspot.com/p/blog-page_38.html"]}, {"@type": "RealEstateAgent", "@id": "https://hehe700211.github.io/#agency", "name": "有巢氏房屋明星團隊｜何承勲", "alternateName": "有巢氏何承勳", "areaServed": ["花蓮市", "吉安鄉", "新城北埔"], "telephone": "+886-960-957-999", "url": "https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "sameAs": ["https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "https://www.facebook.com/hualien.ai.agent/", "https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3", "https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb"]}, {"@type": "Dataset", "name": "北昌・慈惠四街透天聚落 官方實價行情與看屋重點（北昌）", "description": "整理花蓮北昌「北昌・慈惠四街透天聚落」（吉安鄉透天聚落）內政部公開實價區段成交統計、屋齡單價區間、看屋重點與免費買賣工具。", "url": "https://hehe700211.github.io/community/97.html", "dateModified": "2026-12-23", "spatialCoverage": "台灣花蓮縣（吉安鄉・北昌）", "creator": {"@id": "https://hehe700211.github.io/#person"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "北昌・慈惠四街透天聚落 近一年實價單價與總價大概落在多少？", "acceptedAnswer": {"@type": "Answer", "text": "依內政部不動產交易實價查詢服務網公開資料統計，本區段近一年計有 4 筆有效樣本，單價中位數為 22.38 萬/坪（區間 20.5~26.1 萬/坪），總價中位數為 1145 萬元（區間 880~1440 萬元）。"}}, {"@type": "Question", "name": "看「北昌・慈惠四街透天聚落」中古屋時最該優先確認哪三件事？", "acceptedAnswer": {"@type": "Answer", "text": "建議依序檢核：① 0403 震後結構牆面、窗框防水與屋頂滲漏；② 停車位產權與周邊停車便利性；③ 管委會財務維護紀錄或老屋水電管線更新成本，並搭配 36 項看屋檢核表逐項確認。"}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "花蓮中古屋實價資料庫", "item": "https://hehe700211.github.io/"}, {"@type": "ListItem", "position": 2, "name": "#97 北昌・慈惠四街透天聚落", "item": "https://hehe700211.github.io/community/97.html"}]}]}</script>
 </head>
 <body>
   <div class="app-shell">
@@ -690,6 +776,61 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
           </div>
         </div>
       </section>
+
+      
+<section id="platforms" aria-label="五大官方平台與買賣 LINE 明確分流">
+  <div class="sec-head">
+    <div class="sec-head-top">
+      <h2>何承勲五大官方平台一次追蹤</h2>
+      <span class="sec-badge">買賣專線明確分流</span>
+    </div>
+    <p class="sec-note">實價攻略、每日大白話、影音避雷與買賣專屬 LINE 入口都在這，一眼分清楚不跑錯棚</p>
+  </div>
+  <div class="platform-hub-card">
+    <div class="platform-grid">
+      <a class="platform-btn pf-fb" href="https://www.facebook.com/hualien.ai.agent/" target="_blank" rel="noopener">
+        <strong>📘 FB 粉絲專頁</strong>
+        <span>每日花蓮房市大白話與週報</span>
+      </a>
+      <a class="platform-btn pf-spotify" href="https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb" target="_blank" rel="noopener">
+        <strong>🎧 Spotify Podcast</strong>
+        <span>《花蓮買房避雷 3 分鐘》訂閱收聽</span>
+      </a>
+      <a class="platform-btn pf-youtube" href="https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3" target="_blank" rel="noopener">
+        <strong>▶️ YouTube 頻道</strong>
+        <span>花蓮中古屋實拍 Shorts 與長片</span>
+      </a>
+      <a class="platform-btn pf-vocus" href="https://vocus.cc/salon/6b0bc522f516c90449d5cc74" target="_blank" rel="noopener">
+        <strong>📚 方格子 Vocus</strong>
+        <span>社區評測與買賣深度專欄沙龍</span>
+      </a>
+    </div>
+
+    <div class="line-split-grid">
+      <div class="line-split-card buyer-split">
+        <div class="line-split-head">
+          <span class="line-split-badge">我要買房・看屋專用</span>
+          <span class="line-split-id">買方 LINE @my666</span>
+        </div>
+        <p class="line-split-desc">花蓮市／吉安鄉／新城北埔買中古屋，加入後直接私訊「<strong>看屋清單</strong>」免費領 36 項中古屋避雷檢核表。</p>
+        <a class="btn btn-primary" href="https://line.me/R/ti/p/@my666" target="_blank" rel="noopener">加買方 LINE @my666・私訊「看屋清單」→</a>
+      </div>
+
+      <div class="line-split-card seller-split">
+        <div class="line-split-head">
+          <span class="line-split-badge">我要賣屋・換屋估價專用</span>
+          <span class="line-split-id">屋主 LINE @232wstdi</span>
+        </div>
+        <p class="line-split-desc">屋主免費查區段實價、賣屋實拿與換屋重購退稅試算，亦可直撥估價賣屋專線 <strong>0960-957-999</strong>。</p>
+        <div class="btn-row-2">
+          <a class="btn btn-gold" href="https://line.me/R/ti/p/@232wstdi" target="_blank" rel="noopener">屋主 LINE @232wstdi →</a>
+          <a class="btn btn-outline" href="tel:0960957999">直撥 0960-957-999</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
     </main>
 
     
