@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>花蓮實價行情一鍵速查卡｜輸入生活圈・屋型・坪數・屋齡秒出內政部統計區間｜有巢氏何承勲</title>
+  <meta name="description" content="花蓮市、吉安鄉買房出價或屋主估價前必用！輸入生活圈、屋型、權狀坪數與屋齡，立即輸出內政部官方實價統計參考單價與總價區間，並可一鍵產生實價速查圖卡 PNG。" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "花蓮實價行情一鍵速查卡",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "All",
+        "inLanguage": "zh-Hant-TW",
+        "isAccessibleForFree": true,
+        "description": "依花蓮市與吉安鄉生活圈、屋型、坪數與屋齡，即時輸出內政部官方實價統計參考區間，並支援一鍵產生可下載實價速查圖卡 PNG。",
+        "author": {
+          "@type": "Person",
+          "name": "何承勲",
+          "alternateName": "何承勳",
+          "jobTitle": "不動產經紀營業員",
+          "worksFor": {
+            "@type": "RealEstateAgent",
+            "name": "有巢氏房屋明星團隊",
+            "areaServed": ["花蓮市", "吉安鄉"]
+          }
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "為什麼同一生活圈不同屋齡的實價單價落差會很大？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "在花蓮市與吉安鄉，屋齡 10 年內輕屋齡電梯華廈與 25 年以上中古華廈，因耐震規範、公設維護與裝修成本不同，單價往往相差每坪 5 至 12 萬元，查詢行情時務必區分屋型與屋齡帶。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "實價速查卡算出的區間可以直接當作最終成交價嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不行。本工具呈現的是內政部近一年公開實價統計四分位區間（P25 至 P75）與中位數，個別物件仍會受樓層、採光、車位型式、巷寬、裝潢與屋況影響，實際出價或開價建議再核對同社區或同街廓近期明細。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --primary: #0f5c4c;
+      --primary-dark: #0a4236;
+      --primary-soft: #e8f4f0;
+      --gold: #c98a2e;
+      --gold-dark: #9c6718;
+      --gold-soft: #fdf4e4;
+      --bg: #eef3f1;
+      --card: #ffffff;
+      --ink: #16221f;
+      --muted: #4f615c;
+      --border: #d7e2de;
+      --radius: 16px;
+      --shadow: 0 6px 20px rgba(15, 92, 76, 0.08);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { max-width: 100%; overflow-x: hidden; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.6;
+      padding-bottom: 112px;
+      overflow-x: hidden;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    .hero {
+      background: linear-gradient(145deg, var(--primary-dark) 0%, var(--primary) 68%, #167a65 100%);
+      color: #fff;
+      padding: 24px 16px 34px;
+      border-bottom: 4px solid var(--gold);
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 14px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 10px; }
+    .badge {
+      display: inline-block; padding: 4px 11px; border-radius: 999px;
+      font-size: 12.5px; font-weight: 800; background: rgba(255,255,255,0.16); color: #fff;
+    }
+    .badge.gold { background: var(--gold); }
+    .hero h1 { margin: 0 0 8px; font-size: clamp(22px, 4.5vw, 30px); line-height: 1.3; font-weight: 900; }
+    .hero p { margin: 0; font-size: 14.5px; color: rgba(255,255,255,0.92); max-width: 720px; }
+
+    main.wrap { margin-top: -16px; position: relative; z-index: 2; }
+    .grid-main { display: grid; grid-template-columns: 1fr 1.12fr; gap: 16px; align-items: start; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 18px; box-shadow: var(--shadow); margin-bottom: 16px;
+    }
+    .card h2 { margin: 0 0 6px; font-size: 19px; color: var(--primary-dark); font-weight: 900; }
+    .sub-note { margin: 0 0 14px; font-size: 13.5px; color: var(--muted); }
+
+    .field { margin-bottom: 15px; }
+    .field-label { display: block; font-size: 15px; font-weight: 800; color: var(--primary-dark); margin-bottom: 7px; }
+    .opt-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .opt-grid.three { grid-template-columns: repeat(3, 1fr); }
+    .opt-btn {
+      min-height: 46px; padding: 9px 10px; border-radius: 11px; border: 1.5px solid var(--border);
+      background: #f8fbfa; color: var(--ink); font-size: 14px; font-weight: 800;
+      cursor: pointer; font-family: inherit; text-align: center;
+    }
+    .opt-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+    .input-box {
+      display: flex; align-items: center; border: 1.5px solid var(--border); border-radius: 12px;
+      background: #fff; overflow: hidden;
+    }
+    .input-box:focus-within { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(15,92,76,0.12); }
+    .input-box input {
+      width: 100%; border: none; outline: none; padding: 11px 13px;
+      font-size: 17px; font-weight: 800; color: var(--ink); font-family: inherit;
+    }
+    .input-box .unit {
+      padding: 0 12px; font-size: 13.5px; font-weight: 700; color: var(--muted);
+      background: #f5f8f7; border-left: 1px solid var(--border); align-self: stretch;
+      display: flex; align-items: center; white-space: nowrap;
+    }
+    input[type="range"] { width: 100%; accent-color: var(--primary); margin-top: 7px; cursor: pointer; }
+
+    /* Output Card */
+    .quote-card {
+      background: linear-gradient(145deg, var(--primary-dark) 0%, var(--primary) 100%);
+      color: #fff; border-radius: 15px; padding: 18px; border-left: 5px solid var(--gold);
+      margin-bottom: 14px;
+    }
+    .qc-meta { font-size: 13px; color: #f6dfaa; font-weight: 700; margin-bottom: 6px; }
+    .qc-total { font-size: clamp(26px, 6vw, 34px); font-weight: 900; line-height: 1.2; margin: 0 0 8px; }
+    .qc-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .qc-box { background: rgba(255,255,255,0.13); border-radius: 10px; padding: 10px; }
+    .qc-box span { display: block; font-size: 12px; color: #d7eee7; }
+    .qc-box strong { display: block; font-size: 16.5px; font-weight: 900; margin-top: 2px; }
+
+    .warn-box {
+      background: var(--gold-soft); border: 1px solid #efd3a1; border-left: 4px solid var(--gold);
+      border-radius: 10px; padding: 11px 13px; font-size: 13.5px; color: #7a4d09; margin-bottom: 12px;
+    }
+    .detail-list { display: grid; gap: 7px; margin-bottom: 14px; }
+    .detail-row {
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      padding: 9px 12px; background: #f5f9f7; border-radius: 10px; font-size: 14px;
+    }
+    .detail-row strong { color: var(--primary-dark); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      min-height: 48px; padding: 11px 16px; border-radius: 12px; font-size: 15px; font-weight: 800;
+      border: 1.5px solid transparent; cursor: pointer; font-family: inherit; text-align: center; width: 100%;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-gold { background: var(--gold); color: #fff; }
+    .btn-outline { background: #fff; color: var(--primary-dark); border-color: var(--primary); }
+    .btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+
+    .preview-box {
+      margin-top: 14px; display: none; text-align: center;
+      background: #f4f7f6; border: 1.5px dashed var(--primary); border-radius: 14px; padding: 14px;
+    }
+    .preview-box.show { display: block; }
+    .preview-box img {
+      max-width: 340px; width: 100%; height: auto; margin: 0 auto 10px;
+      border-radius: 12px; box-shadow: 0 8px 24px rgba(10,66,54,0.18);
+    }
+
+    /* Split Buyer / Seller CTA */
+    .split-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; }
+    .split-card {
+      border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); border: 1.5px solid var(--border);
+    }
+    .split-card.buyer { background: #ecf7f2; border-color: #9bd0bc; border-top: 5px solid var(--primary); }
+    .split-card.seller { background: #fef8e8; border-color: #e6c67c; border-top: 5px solid var(--gold); }
+    .split-card h3 { margin: 0 0 6px; font-size: 18px; color: var(--primary-dark); }
+    .split-card.seller h3 { color: #7a4d09; }
+    .split-card p { margin: 0 0 12px; font-size: 14px; color: var(--ink); }
+
+    .disclaimer {
+      background: #fff; border: 1px solid var(--border); border-radius: 12px;
+      padding: 14px 16px; font-size: 13px; color: var(--muted); line-height: 1.65;
+    }
+    .sticky-bar {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      background: rgba(255,255,255,0.97); border-top: 2px solid var(--primary);
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+      box-shadow: 0 -4px 18px rgba(10,66,54,0.12);
+    }
+    .sticky-inner { max-width: 960px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .toast {
+      position: fixed; top: 18px; left: 50%; transform: translateX(-50%) translateY(-20px);
+      background: #16221f; color: #fff; padding: 10px 18px; border-radius: 999px;
+      font-size: 14px; font-weight: 700; opacity: 0; pointer-events: none; transition: all 0.25s; z-index: 99;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (max-width: 820px) {
+      .grid-main, .split-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 520px) {
+      .btn-row, .opt-grid.three { grid-template-columns: 1fr; }
+    }
+  </style>
+  <link rel="canonical" href="https://hehe700211.github.io/tools/realprice-card.html">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="badges">
+        <span class="badge gold">內政部實價官方統計（截至 2026-11）</span>
+        <span class="badge">限花蓮市・吉安鄉</span>
+        <span class="badge">一鍵輸出速查圖卡 PNG</span>
+      </div>
+      <h1>花蓮實價行情一鍵速查卡</h1>
+      <p>不管你是買方看屋前想抓合理出價，還是屋主想先掌握自宅行情區間，選好生活圈、屋型、權狀坪數與屋齡，3 秒跑出內政部官方統計區間並存成高質感速查圖卡。</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="grid-main">
+      <!-- Left: Inputs -->
+      <section class="card" aria-label="設定查詢條件">
+        <h2>1. 選擇物件條件</h2>
+        <p class="sub-note">依 1,108 筆花蓮市・吉安鄉住宅實價即時比對，排除純土地、純車位與親友特殊交易。</p>
+
+        <div class="field">
+          <span class="field-label">① 生活圈（花蓮市・吉安鄉）</span>
+          <div class="opt-grid" id="zoneGroup">
+            <button type="button" class="opt-btn active" data-zone="beichang">吉安・北昌生活圈</button>
+            <button type="button" class="opt-btn" data-zone="tzuchi">花蓮市・後站（慈濟）</button>
+            <button type="button" class="opt-btn" data-zone="meilun">花蓮市・美崙生活圈</button>
+            <button type="button" class="opt-btn" data-zone="downtown">花蓮市・市中心區</button>
+            <button type="button" class="opt-btn" data-zone="jian" style="grid-column: 1 / -1;">吉安鄉・慶豐／宜昌／太昌核心</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="field-label">② 屋型分類</span>
+          <div class="opt-grid three" id="typeGroup">
+            <button type="button" class="opt-btn active" data-type="elevator">電梯華廈／大樓</button>
+            <button type="button" class="opt-btn" data-type="house">透天厝</button>
+            <button type="button" class="opt-btn" data-type="apt">無電梯中古公寓</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="areaInput">③ 建物權狀坪數（不含獨立車位坪數為佳）</label>
+          <div class="input-box">
+            <input type="number" id="areaInput" value="32" min="8" max="200" step="1" />
+            <span class="unit">坪</span>
+          </div>
+          <input type="range" id="areaRange" min="10" max="90" step="1" value="32" aria-label="調整權狀坪數" />
+        </div>
+
+        <div class="field" style="margin-bottom:0;">
+          <label class="field-label" for="ageInput">④ 屋齡（年）</label>
+          <div class="input-box">
+            <input type="number" id="ageInput" value="22" min="0" max="65" step="1" />
+            <span class="unit">年</span>
+          </div>
+          <input type="range" id="ageRange" min="0" max="50" step="1" value="22" aria-label="調整屋齡" />
+        </div>
+      </section>
+
+      <!-- Right: Results -->
+      <section class="card" aria-label="內政部實價統計區間輸出">
+        <h2>2. 內政部官方實價參考區間</h2>
+        <p class="sub-note" id="condSummaryText">--</p>
+
+        <div class="quote-card">
+          <div class="qc-meta" id="qcMetaText">內政部官方統計參考總價區間（統計截止月：2026-11）</div>
+          <div class="qc-total" id="qcTotalRange">--</div>
+          <div class="qc-grid">
+            <div class="qc-box"><span>參考單價區間（P25～P75）</span><strong id="qcUnitRange">--</strong></div>
+            <div class="qc-box"><span>中位單價／對應參考總價</span><strong id="qcMedBoth">--</strong></div>
+          </div>
+        </div>
+
+        <div class="warn-box" id="sampleNoteBox">--</div>
+
+        <div class="detail-list" id="detailList"></div>
+
+        <div class="btn-row">
+          <button type="button" class="btn btn-gold" id="btnGenPng">🖼️ 一鍵產生實價速查圖卡 PNG</button>
+          <button type="button" class="btn btn-outline" id="btnCopyText">📋 複製實價速查摘要</button>
+        </div>
+
+        <div class="preview-box" id="previewBox">
+          <img id="previewImg" alt="花蓮實價行情一鍵速查卡 PNG 預覽" />
+          <p style="margin:0 0 10px;font-size:13.5px;color:var(--muted);">已產出高清 1080×1350 實價速查圖卡，方便存手機看屋現場對照或傳給家人討論。</p>
+          <a id="btnDownloadPng" class="btn btn-primary" download="hualien-realprice-card.png" href="#">⬇️ 下載實價速查圖卡 PNG</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- Clear Buyer / Seller Split -->
+    <section class="split-grid" aria-label="買方與屋主清楚分流服務">
+      <div class="split-card buyer">
+        <h3>🟢 我要買房・出價前核對實價</h3>
+        <p>想核對某個社區或特定物件的實價備註、車位拆算與漏水避雷重點？加買方專線 LINE <strong>@my666</strong>，直接私訊「<strong>看屋清單</strong>」免費領 36 項中古屋避雷檢核表。</p>
+        <a class="btn btn-primary" href="https://line.me/R/ti/p/@my666" target="_blank" rel="noopener">加買方 LINE @my666・私訊「看屋清單」→</a>
+      </div>
+      <div class="split-card seller">
+        <h3>🟡 我是屋主・想查自宅精準估價</h3>
+        <p>想了解自家路段近期實際成交價、賣屋扣除稅費後能實拿多少？加屋主專線 LINE <strong>@232wstdi</strong> 或直撥 <strong>0960-957-999</strong>，免費整理同街廓實價對照表。</p>
+        <div class="btn-row" style="margin-top:0;">
+          <a class="btn btn-gold" href="https://line.me/R/ti/p/@232wstdi" target="_blank" rel="noopener">屋主 LINE @232wstdi →</a>
+          <a class="btn btn-outline" href="tel:0960957999">📞 0960-957-999</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="disclaimer">
+      <strong>免責聲明與統計說明：</strong>本速查卡資料來源為「內政部不動產交易實價查詢服務網開放資料」（涵蓋花蓮市與吉安鄉近一年有效住宅成交共 1,108 筆，<strong>統計截止月：2026-11</strong>，已排除純土地、純車位、非住宅與親友特殊交易）。區間採四分位（P25～P75）與中位數估算，不含獨立車位另計金額與個別裝潢價值，僅供一般性市場行情參考，非不動產估價報告書或成交價格保證。實際行情請以內政部實價登錄原始明細、地政權狀及現場屋況為準。製作單位：有巢氏房屋明星團隊・何承勲。
+    </div>
+  </main>
+
+  <div class="sticky-bar" role="region" aria-label="買賣分流快捷列">
+    <div class="sticky-inner">
+      <a class="btn btn-primary" href="https://line.me/R/ti/p/@my666" target="_blank" rel="noopener">買方 @my666 領看屋清單</a>
+      <a class="btn btn-gold" href="https://line.me/R/ti/p/@232wstdi" target="_blank" rel="noopener">屋主估價 @232wstdi</a>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">已複製</div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var STATS_MONTH = '2026-11';
+      var DB = {
+        beichang: {
+          label: '吉安鄉・北昌生活圈', count: 98, unit_med: 23.57, p25: 19.6, p75: 27.9,
+          by_type: {
+            elevator: { n: 39, med: 23.79, p25: 23.0, p75: 25.9, by_age: { new: { n: 37, med: 23.89, p25: 23.1, p75: 25.9 }, old: { n: 2, med: 19.45, p25: 19.3, p75: 19.6 } } },
+            house: { n: 55, med: 23.36, p25: 17.3, p75: 32.8, by_age: { new: { n: 9, med: 33.08, p25: 32.9, p75: 33.4 }, mid: { n: 8, med: 27.31, p25: 24.6, p75: 35.2 }, old: { n: 38, med: 18.92, p25: 16.1, p75: 24.7 } } },
+            apt: { n: 4, med: 15.65, p25: 15.1, p75: 20.4, by_age: { mid: { n: 2, med: 15.65, p25: 15.1, p75: 16.2 }, old: { n: 2, med: 16.28, p25: 12.2, p75: 20.4 } } }
+          }
+        },
+        tzuchi: {
+          label: '花蓮市・後站（慈濟圈）', count: 220, unit_med: 21.60, p25: 16.5, p75: 29.4,
+          by_type: {
+            elevator: { n: 155, med: 21.41, p25: 16.7, p75: 30.0, by_age: { new: { n: 67, med: 30.44, p25: 28.5, p75: 31.6 }, old: { n: 88, med: 17.33, p25: 15.8, p75: 19.6 } } },
+            house: { n: 51, med: 23.07, p25: 18.8, p75: 29.1, by_age: { new: { n: 5, med: 25.07, p25: 23.5, p75: 28.6 }, mid: { n: 9, med: 22.56, p25: 20.3, p75: 23.1 }, old: { n: 37, med: 23.07, p25: 16.9, p75: 29.4 } } },
+            apt: { n: 14, med: 10.55, p25: 8.4, p75: 15.2, by_age: { mid: { n: 1, med: 8.36, p25: 8.4, p75: 8.4 }, old: { n: 13, med: 11.17, p25: 8.8, p75: 15.2 } } }
+          }
+        },
+        meilun: {
+          label: '花蓮市・美崙生活圈', count: 168, unit_med: 18.44, p25: 14.3, p75: 25.7,
+          by_type: {
+            elevator: { n: 111, med: 16.96, p25: 14.2, p75: 25.0, by_age: { new: { n: 34, med: 28.41, p25: 25.2, p75: 29.6 }, mid: { n: 21, med: 13.75, p25: 12.8, p75: 15.0 }, old: { n: 56, med: 15.70, p25: 14.3, p75: 17.8 } } },
+            house: { n: 46, med: 24.25, p25: 18.7, p75: 26.9, by_age: { new: { n: 1, med: 30.26, p25: 30.3, p75: 30.3 }, mid: { n: 19, med: 25.44, p25: 23.2, p75: 27.1 }, old: { n: 26, med: 19.20, p25: 16.4, p75: 25.5 } } },
+            apt: { n: 11, med: 12.90, p25: 10.3, p75: 15.6, by_age: { mid: { n: 2, med: 15.97, p25: 15.6, p75: 16.3 }, old: { n: 9, med: 11.34, p25: 10.3, p75: 13.2 } } }
+          }
+        },
+        downtown: {
+          label: '花蓮市・市中心生活圈', count: 309, unit_med: 21.53, p25: 16.0, p75: 27.8,
+          by_type: {
+            elevator: { n: 125, med: 18.08, p25: 14.4, p75: 25.9, by_age: { new: { n: 40, med: 28.87, p25: 26.2, p75: 30.9 }, mid: { n: 1, med: 16.36, p25: 16.4, p75: 16.4 }, old: { n: 84, med: 15.59, p25: 13.5, p75: 18.3 } } },
+            house: { n: 162, med: 23.66, p25: 18.6, p75: 30.2, by_age: { new: { n: 13, med: 29.46, p25: 26.8, p75: 31.1 }, mid: { n: 37, med: 25.60, p25: 21.9, p75: 30.6 }, old: { n: 112, med: 22.65, p25: 17.4, p75: 29.0 } } },
+            apt: { n: 22, med: 14.30, p25: 12.1, p75: 19.2, by_age: { old: { n: 22, med: 14.30, p25: 12.1, p75: 19.2 } } }
+          }
+        },
+        jian: {
+          label: '吉安鄉・慶豐／宜昌／太昌核心', count: 313, unit_med: 19.67, p25: 16.0, p75: 24.5,
+          by_type: {
+            elevator: { n: 113, med: 19.19, p25: 15.1, p75: 24.0, by_age: { new: { n: 74, med: 22.62, p25: 19.2, p75: 26.8 }, mid: { n: 1, med: 15.05, p25: 15.1, p75: 15.1 }, old: { n: 38, med: 13.61, p25: 10.0, p75: 15.8 } } },
+            house: { n: 197, med: 19.97, p25: 16.2, p75: 24.7, by_age: { new: { n: 17, med: 25.49, p25: 22.0, p75: 28.2 }, mid: { n: 41, med: 20.80, p25: 17.8, p75: 22.1 }, old: { n: 139, med: 18.69, p25: 15.4, p75: 24.4 } } },
+            apt: { n: 3, med: 12.62, p25: 10.8, p75: 21.7, by_age: { old: { n: 3, med: 12.62, p25: 10.8, p75: 21.7 } } }
+          }
+        }
+      };
+
+      var TYPE_LABELS = { elevator: '電梯華廈／大樓', house: '透天厝', apt: '無電梯中古公寓' };
+
+      function clamp(n, lo, hi) {
+        var v = Number(n);
+        if (!Number.isFinite(v)) return lo;
+        return Math.min(hi, Math.max(lo, v));
+      }
+
+      function lookupPrice(params) {
+        var p = params || {};
+        var zoneCode = DB[p.zone] ? p.zone : 'beichang';
+        var typeCode = TYPE_LABELS[p.type] ? p.type : 'elevator';
+        var areaPing = clamp(p.areaPing, 6, 300);
+        var ageYears = clamp(p.ageYears, 0, 80);
+
+        var ageBand = ageYears <= 10 ? 'new' : (ageYears <= 25 ? 'mid' : 'old');
+        var ageBandLabel = ageYears <= 10 ? '10 年內輕屋齡' : (ageYears <= 25 ? '11～25 年中屋齡' : '26 年以上中古屋');
+
+        var zData = DB[zoneCode];
+        var tData = zData.by_type[typeCode];
+        var aData = tData && tData.by_age ? tData.by_age[ageBand] : null;
+
+        var usedScope = '同生活圈・同屋型・同屋齡帶精準統計';
+        var sampleCount = 0;
+        var medUnit = zData.unit_med;
+        var lowUnit = zData.p25;
+        var highUnit = zData.p75;
+        var lowSampleWarn = false;
+
+        if (aData && aData.n >= 5) {
+          sampleCount = aData.n;
+          medUnit = aData.med;
+          lowUnit = aData.p25;
+          highUnit = aData.p75;
+        } else if (tData && tData.n >= 5) {
+          sampleCount = tData.n;
+          medUnit = tData.med;
+          lowUnit = tData.p25;
+          highUnit = tData.p75;
+          usedScope = '同屋齡帶樣本偏少，改以「同生活圈・同屋型」全屋齡樣本參考';
+          lowSampleWarn = true;
+        } else {
+          sampleCount = tData ? tData.n : zData.count;
+          medUnit = tData ? tData.med : zData.unit_med;
+          lowUnit = tData ? tData.p25 : zData.p25;
+          highUnit = tData ? tData.p75 : zData.p75;
+          usedScope = '此屋型近一年樣本數較少（僅 ' + sampleCount + ' 筆），數據僅供初步參考';
+          lowSampleWarn = true;
+        }
+
+        if (lowUnit >= highUnit) {
+          lowUnit = Math.round(medUnit * 0.9 * 10) / 10;
+          highUnit = Math.round(medUnit * 1.1 * 10) / 10;
+        }
+
+        var lowTotal = Math.round(lowUnit * areaPing);
+        var highTotal = Math.round(highUnit * areaPing);
+        var medTotal = Math.round(medUnit * areaPing);
+
+        return {
+          statsMonth: STATS_MONTH,
+          zoneCode: zoneCode,
+          zoneLabel: zData.label,
+          zoneTotalCount: zData.count,
+          typeCode: typeCode,
+          typeLabel: TYPE_LABELS[typeCode],
+          areaPing: areaPing,
+          ageYears: ageYears,
+          ageBandLabel: ageBandLabel,
+          sampleCount: sampleCount,
+          usedScope: usedScope,
+          lowSampleWarn: lowSampleWarn,
+          lowUnit: lowUnit,
+          highUnit: highUnit,
+          medUnit: medUnit,
+          lowTotal: lowTotal,
+          highTotal: highTotal,
+          medTotal: medTotal
+        };
+      }
+
+      if (typeof window !== 'undefined') {
+        window.HualienPriceCardEngine = { DB: DB, lookupPrice: lookupPrice };
+      }
+      if (typeof document === 'undefined') return;
+
+      var state = { zone: 'beichang', type: 'elevator' };
+      var el = {
+        areaInput: document.getElementById('areaInput'),
+        areaRange: document.getElementById('areaRange'),
+        ageInput: document.getElementById('ageInput'),
+        ageRange: document.getElementById('ageRange'),
+        condSummaryText: document.getElementById('condSummaryText'),
+        qcMetaText: document.getElementById('qcMetaText'),
+        qcTotalRange: document.getElementById('qcTotalRange'),
+        qcUnitRange: document.getElementById('qcUnitRange'),
+        qcMedBoth: document.getElementById('qcMedBoth'),
+        sampleNoteBox: document.getElementById('sampleNoteBox'),
+        detailList: document.getElementById('detailList'),
+        previewBox: document.getElementById('previewBox'),
+        previewImg: document.getElementById('previewImg'),
+        btnDownloadPng: document.getElementById('btnDownloadPng'),
+        toast: document.getElementById('toast')
+      };
+
+      var toastTimer = null;
+      function showToast(msg) {
+        el.toast.textContent = msg;
+        el.toast.classList.add('show');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { el.toast.classList.remove('show'); }, 2400);
+      }
+
+      function getCurrent() {
+        return lookupPrice({
+          zone: state.zone,
+          type: state.type,
+          areaPing: el.areaInput.value,
+          ageYears: el.ageInput.value
+        });
+      }
+
+      function render() {
+        var r = getCurrent();
+        el.condSummaryText.textContent =
+          '目前條件：' + r.zoneLabel + '｜' + r.typeLabel + '｜' + r.areaPing + ' 坪｜屋齡 ' + r.ageYears + ' 年（' + r.ageBandLabel + '）';
+        el.qcMetaText.textContent = '內政部官方實價統計參考區間（統計截止月：' + r.statsMonth + '｜樣本 ' + r.sampleCount + ' 筆）';
+        el.qcTotalRange.textContent = r.lowTotal.toLocaleString('zh-TW') + ' ～ ' + r.highTotal.toLocaleString('zh-TW') + ' 萬元';
+        el.qcUnitRange.textContent = r.lowUnit.toFixed(1) + ' ～ ' + r.highUnit.toFixed(1) + ' 萬/坪';
+        el.qcMedBoth.textContent = r.medUnit.toFixed(2) + ' 萬/坪（約 ' + r.medTotal.toLocaleString('zh-TW') + ' 萬）';
+        el.sampleNoteBox.innerHTML =
+          '<strong>統計口徑：</strong>' + r.usedScope + '（內政部開放資料統計截止月 ' + r.statsMonth + '）。若附平面或機械車位，請另行加減車位行情。';
+
+        el.detailList.innerHTML =
+          '<div class="detail-row"><span>所屬生活圈近一年總樣本</span><strong>' + r.zoneTotalCount + ' 筆</strong></div>' +
+          '<div class="detail-row"><span>本次套用參考樣本數</span><strong>' + r.sampleCount + ' 筆</strong></div>' +
+          '<div class="detail-row"><span>推算總價中位參考值</span><strong>約 ' + r.medTotal.toLocaleString('zh-TW') + ' 萬元</strong></div>' +
+          '<div class="detail-row"><span>買方 2 成頭期初估（不含整修）</span><strong>約 ' + Math.round(r.medTotal * 0.2).toLocaleString('zh-TW') + ' 萬元</strong></div>';
+      }
+
+      function drawRoundedRect(ctx, x, y, w, h, r) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y);
+        ctx.lineTo(x + w - r, y);
+        ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+        ctx.lineTo(x + w, y + h - r);
+        ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+        ctx.lineTo(x + r, y + h);
+        ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+        ctx.lineTo(x, y + r);
+        ctx.quadraticCurveTo(x, y, x + r, y);
+        ctx.closePath();
+      }
+
+      function generateCardPng() {
+        var r = getCurrent();
+        var canvas = document.createElement('canvas');
+        canvas.width = 1080;
+        canvas.height = 1350;
+        var ctx = canvas.getContext('2d');
+        var fontSans = '"Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif';
+
+        ctx.fillStyle = '#f2f6f4';
+        ctx.fillRect(0, 0, 1080, 1350);
+
+        var grad = ctx.createLinearGradient(0, 0, 1080, 300);
+        grad.addColorStop(0, '#0a4236');
+        grad.addColorStop(1, '#0f5c4c');
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, 1080, 290);
+        ctx.fillStyle = '#c98a2e';
+        ctx.fillRect(0, 290, 1080, 10);
+
+        ctx.fillStyle = '#f6dfaa';
+        ctx.font = 'bold 28px ' + fontSans;
+        ctx.fillText('有巢氏房屋明星團隊・何承勲｜內政部實價官方統計速查卡', 56, 76);
+
+        ctx.fillStyle = '#ffffff';
+        ctx.font = '900 56px ' + fontSans;
+        ctx.fillText('花蓮實價行情速查卡', 56, 158);
+
+        ctx.fillStyle = '#d7eee7';
+        ctx.font = 'bold 30px ' + fontSans;
+        ctx.fillText(r.zoneLabel + '｜' + r.typeLabel, 56, 228);
+
+        // Main Price Box
+        drawRoundedRect(ctx, 52, 340, 976, 300, 24);
+        ctx.fillStyle = '#ffffff';
+        ctx.fill();
+        ctx.strokeStyle = '#c8dcd5';
+        ctx.lineWidth = 3;
+        ctx.stroke();
+
+        ctx.fillStyle = '#0f5c4c';
+        ctx.font = 'bold 30px ' + fontSans;
+        ctx.fillText('查詢條件：' + r.areaPing + ' 坪・屋齡 ' + r.ageYears + ' 年（' + r.ageBandLabel + '）', 90, 404);
+
+        ctx.fillStyle = '#4f615c';
+        ctx.font = 'bold 26px ' + fontSans;
+        ctx.fillText('參考總價區間（依 P25～P75 單價換算，不含獨立車位）', 90, 464);
+
+        ctx.fillStyle = '#0a4236';
+        ctx.font = '900 74px ' + fontSans;
+        ctx.fillText(r.lowTotal.toLocaleString('zh-TW') + ' ～ ' + r.highTotal.toLocaleString('zh-TW') + ' 萬', 90, 562);
+
+        ctx.fillStyle = '#9c6718';
+        ctx.font = 'bold 28px ' + fontSans;
+        ctx.fillText('中位參考總價：約 ' + r.medTotal.toLocaleString('zh-TW') + ' 萬元', 90, 614);
+
+        // Detail 2 boxes
+        drawRoundedRect(ctx, 52, 676, 474, 175, 20);
+        ctx.fillStyle = '#e9f6f0';
+        ctx.fill();
+        ctx.fillStyle = '#0f5c4c';
+        ctx.font = 'bold 26px ' + fontSans;
+        ctx.fillText('參考單價區間', 86, 730);
+        ctx.font = '900 46px ' + fontSans;
+        ctx.fillText(r.lowUnit.toFixed(1) + '～' + r.highUnit.toFixed(1) + ' 萬/坪', 86, 804);
+
+        drawRoundedRect(ctx, 554, 676, 474, 175, 20);
+        ctx.fillStyle = '#fdf4e4';
+        ctx.fill();
+        ctx.fillStyle = '#7a4d09';
+        ctx.font = 'bold 26px ' + fontSans;
+        ctx.fillText('單價中位數／統計樣本', 588, 730);
+        ctx.font = '900 44px ' + fontSans;
+        ctx.fillText(r.medUnit.toFixed(2) + ' 萬（' + r.sampleCount + ' 筆）', 588, 804);
+
+        // Scope & Split Lines
+        drawRoundedRect(ctx, 52, 886, 976, 130, 18);
+        ctx.fillStyle = '#ffffff';
+        ctx.fill();
+        ctx.strokeStyle = '#d7e2de';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+        ctx.fillStyle = '#16221f';
+        ctx.font = 'bold 26px ' + fontSans;
+        ctx.fillText('統計截止月：' + r.statsMonth + '（花蓮市・吉安鄉共 1,108 筆有效住宅交易）', 86, 938);
+        ctx.fillStyle = '#4f615c';
+        ctx.font = 'bold 23px ' + fontSans;
+        ctx.fillText(r.usedScope, 86, 984);
+
+        // Buyer / Seller Split Footer
+        drawRoundedRect(ctx, 52, 1048, 474, 150, 18);
+        ctx.fillStyle = '#0a4236';
+        ctx.fill();
+        ctx.fillStyle = '#f6dfaa';
+        ctx.font = '900 28px ' + fontSans;
+        ctx.fillText('買方看屋・核對實價', 84, 1102);
+        ctx.fillStyle = '#ffffff';
+        ctx.font = 'bold 25px ' + fontSans;
+        ctx.fillText('LINE @my666 私訊「看屋清單」', 84, 1152);
+
+        drawRoundedRect(ctx, 554, 1048, 474, 150, 18);
+        ctx.fillStyle = '#9c6718';
+        ctx.fill();
+        ctx.fillStyle = '#fff8e1';
+        ctx.font = '900 28px ' + fontSans;
+        ctx.fillText('屋主賣屋・免費查行情', 586, 1102);
+        ctx.fillStyle = '#ffffff';
+        ctx.font = 'bold 25px ' + fontSans;
+        ctx.fillText('LINE @232wstdi｜0960-957-999', 586, 1152);
+
+        ctx.fillStyle = '#4f615c';
+        ctx.font = 'bold 21px ' + fontSans;
+        ctx.fillText('免責聲明：本圖卡依據內政部實價開放資料統計，僅供市場行情參考，非個別物件估價保證。', 56, 1264);
+
+        var dataUrl = canvas.toDataURL('image/png');
+        el.previewImg.src = dataUrl;
+        el.btnDownloadPng.href = dataUrl;
+        el.previewBox.classList.add('show');
+        el.previewBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        showToast('實價速查圖卡已產生！');
+      }
+
+      function copySummary() {
+        var r = getCurrent();
+        var txt = [
+          '【花蓮實價行情速查卡】',
+          '• 條件：' + r.zoneLabel + '｜' + r.typeLabel + '｜' + r.areaPing + ' 坪｜屋齡 ' + r.ageYears + ' 年',
+          '• 參考單價區間：' + r.lowUnit.toFixed(1) + '～' + r.highUnit.toFixed(1) + ' 萬/坪（中位 ' + r.medUnit.toFixed(2) + ' 萬/坪）',
+          '• 參考總價區間：' + r.lowTotal + '～' + r.highTotal + ' 萬元（中位約 ' + r.medTotal + ' 萬）',
+          '• 資料來源：內政部實價開放資料（統計截止月：' + r.statsMonth + '，樣本 ' + r.sampleCount + ' 筆），僅供參考。',
+          '• 買房領看屋清單：LINE @my666｜屋主查精準估價：LINE @232wstdi／0960-957-999'
+        ].join('\n');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(txt).then(function () { showToast('已複製實價速查摘要！'); });
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = txt; document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); } catch (e) {}
+          document.body.removeChild(ta);
+          showToast('已複製實價速查摘要！');
+        }
+      }
+
+      document.querySelectorAll('#zoneGroup .opt-btn').forEach(function (b) {
+        b.addEventListener('click', function () {
+          document.querySelectorAll('#zoneGroup .opt-btn').forEach(function (x) { x.classList.remove('active'); });
+          b.classList.add('active');
+          state.zone = b.getAttribute('data-zone');
+          render();
+        });
+      });
+      document.querySelectorAll('#typeGroup .opt-btn').forEach(function (b) {
+        b.addEventListener('click', function () {
+          document.querySelectorAll('#typeGroup .opt-btn').forEach(function (x) { x.classList.remove('active'); });
+          b.classList.add('active');
+          state.type = b.getAttribute('data-type');
+          render();
+        });
+      });
+      el.areaInput.addEventListener('input', function () { el.areaRange.value = el.areaInput.value; render(); });
+      el.areaRange.addEventListener('input', function () { el.areaInput.value = el.areaRange.value; render(); });
+      el.ageInput.addEventListener('input', function () { el.ageRange.value = el.ageInput.value; render(); });
+      el.ageRange.addEventListener('input', function () { el.ageInput.value = el.ageRange.value; render(); });
+
+      document.getElementById('btnGenPng').addEventListener('click', generateCardPng);
+      document.getElementById('btnCopyText').addEventListener('click', copySummary);
+
+      render();
+    })();
+  </script>
+</body>
+</html>

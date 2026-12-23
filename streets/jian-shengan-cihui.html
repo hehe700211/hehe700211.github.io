@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>吉安鄉勝安・慈惠・昌隆街區買房實價行情與看屋重點（吉安鄉）｜有巢氏何承勲</title>
+  <meta name="description" content="彙整吉安鄉勝安・慈惠・昌隆街區（吉安鄉吉安勝安・自強）內政部近一年官方實價單價、總價、屋型分佈與現場看屋避雷提醒。緊貼北昌與花蓮市區的成熟交界帶，鄰近勝安宮商圈與宜昌／北昌生活機能，自住買盤穩定。">
+  <link rel="canonical" href="https://hehe700211.github.io/streets/jian-shengan-cihui.html">
+  <style>
+:root {
+  --green: #0f5c4c;
+  --green-dark: #0a4236;
+  --green-soft: #e8f4f0;
+  --gold: #c98a2e;
+  --gold-dark: #9c6718;
+  --gold-soft: #fdf4e4;
+  --ink: #16221f;
+  --muted: #4f615c;
+  --bg: #eef3f1;
+  --surface: #f7f9f8;
+  --card: #ffffff;
+  --border: #d9e3df;
+  --radius: 16px;
+  --shadow: 0 4px 16px rgba(15, 92, 76, 0.08);
+  --shell-max: 560px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html {
+  scroll-behavior: smooth;
+  max-width: 100%;
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--bg);
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-decoration: none; }
+a:hover { text-decoration: none; }
+img { max-width: 100%; height: auto; display: block; }
+
+/* 手機優先置中 App 容器 */
+.app-shell {
+  width: 100%;
+  max-width: var(--shell-max);
+  margin: 0 auto;
+  min-height: 100vh;
+  background: var(--surface);
+  box-shadow: 0 0 28px rgba(10, 66, 54, 0.09);
+  padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px));
+}
+
+/* 首屏精簡秒用 Header */
+.app-hero {
+  background: linear-gradient(155deg, var(--green-dark) 0%, var(--green) 72%, #17715d 100%);
+  color: #fff;
+  padding: 18px 16px 20px;
+  border-bottom: 4px solid var(--gold);
+}
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.brand-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f5c542 0%, #c98a2e 100%);
+  color: var(--green-dark);
+  font-weight: 900;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 2px solid rgba(255,255,255,0.88);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+.brand-meta { min-width: 0; flex: 1; }
+.brand-kicker {
+  font-size: 13px;
+  color: #f6dfaa;
+  font-weight: 700;
+  margin: 0 0 2px;
+}
+.app-hero h1 {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.3;
+  font-weight: 800;
+  letter-spacing: -0.2px;
+}
+.hero-subline {
+  margin: 4px 0 0;
+  font-size: 13.5px;
+  color: #d9eee8;
+}
+
+/* 醒目大搜尋框（16px 防止 iOS 自動放大） */
+.search-box-wrap { position: relative; margin-bottom: 12px; }
+.search-input {
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 16px;
+  border: 2px solid rgba(255,255,255,0.25);
+  border-radius: 14px;
+  font-size: 16px;
+  color: var(--ink);
+  background: #ffffff;
+  outline: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.14);
+}
+.search-input:focus { border-color: #f5c542; }
+
+/* 快速入口 2x3 手機方塊網格 */
+.hub-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.hub-tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 62px;
+  padding: 10px 12px;
+  background: var(--card);
+  border: 1.5px solid var(--border);
+  border-left: 4px solid var(--green);
+  border-radius: 13px;
+  box-shadow: var(--shadow);
+  color: var(--ink);
+}
+.hub-tile.gold-accent { border-left-color: var(--gold); }
+.hub-tile strong { font-size: 15px; color: var(--green-dark); line-height: 1.25; }
+.hub-tile span { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+
+/* 大顆膠囊篩選鍵 */
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 12px;
+}
+.pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: #ffffff;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  flex: 1 1 auto;
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+.hero-pills .pill-btn {
+  background: rgba(255,255,255,0.14);
+  color: #ffffff;
+  border-color: rgba(255,255,255,0.32);
+}
+.hero-pills .pill-btn.active {
+  background: #f5c542;
+  color: var(--green-dark);
+  border-color: #f5c542;
+}
+.pill-btn.active {
+  background: var(--green);
+  color: #ffffff;
+  border-color: var(--green);
+}
+.pill-btn.gold-pill.active {
+  background: var(--gold);
+  color: #ffffff;
+  border-color: var(--gold);
+}
+
+/* 並排雙大 CTA */
+.dual-cta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.cta-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 56px;
+  padding: 10px 8px;
+  border-radius: 14px;
+  font-weight: 800;
+  font-size: 15px;
+  line-height: 1.25;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.16);
+}
+.cta-tile small {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 600;
+  opacity: 0.92;
+  margin-top: 2px;
+}
+.cta-buyer { background: #ffffff; color: var(--green-dark); border: 2px solid #d5ebe4; }
+.cta-owner { background: linear-gradient(135deg, #f5c542, #d4962e); color: #1a241f; }
+
+/* 主內容區 */
+main { padding: 18px 14px 12px; }
+section { margin-bottom: 28px; scroll-margin-top: 14px; }
+.sec-head { margin-bottom: 12px; }
+.sec-head-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.sec-head h2 {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.3;
+  color: var(--green-dark);
+  font-weight: 800;
+}
+.sec-badge {
+  display: inline-block;
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--gold-soft);
+  color: var(--gold-dark);
+  border: 1px solid #efd3a1;
+}
+.sec-note {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* 通用大卡片 */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+  margin-bottom: 12px;
+}
+.card:last-child { margin-bottom: 0; }
+
+/* 2x2 手機 KPI 卡 */
+.kpi-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.kpi-box {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--green);
+  border-radius: 14px;
+  padding: 13px 12px;
+  box-shadow: var(--shadow);
+  min-width: 0;
+}
+.kpi-box.gold { border-top-color: var(--gold); }
+.kpi-k { font-size: 13px; color: var(--muted); font-weight: 600; }
+.kpi-v { font-size: 21px; font-weight: 900; color: var(--green-dark); margin: 3px 0 2px; line-height: 1.2; }
+.kpi-v small { font-size: 13px; font-weight: 700; color: var(--muted); }
+.kpi-s { font-size: 12.5px; color: var(--muted); }
+
+/* 生活圈中位數手機垂直長條 */
+.zbar-list { display: grid; gap: 12px; margin-top: 10px; }
+.zbar-item { display: grid; gap: 5px; }
+.zbar-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 15px; }
+.zbar-name { font-weight: 800; color: var(--ink); }
+.zbar-val { font-weight: 800; color: var(--green-dark); text-align: right; }
+.zbar-val small { font-size: 12.5px; font-weight: 600; color: var(--muted); }
+.zbar-track { height: 12px; background: #e8efec; border-radius: 999px; overflow: hidden; }
+.zbar-fill { height: 100%; background: linear-gradient(90deg, var(--green), #1b8c73); border-radius: 999px; }
+.zbar-fill.gold { background: linear-gradient(90deg, #b87a1e, #f0b748); }
+
+/* 單欄大字卡片 */
+.result-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: var(--muted);
+  font-weight: 600;
+}
+.c-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-bottom: 13px;
+  box-shadow: var(--shadow);
+}
+.c-card.published { border-left: 5px solid var(--gold); }
+.c-card.seller-card { border-left: 5px solid var(--gold); }
+.c-card.buyer-card { border-left: 5px solid var(--green); }
+.tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.tag-num { background: #edf1ef; color: var(--muted); }
+.tag-zone { background: var(--green-soft); color: var(--green-dark); }
+.tag-pub { background: var(--gold-soft); color: var(--gold-dark); border: 1px solid #efd3a1; }
+.tag-wait { background: #f0f3f2; color: #5f6f6a; }
+.tag-yes { background: #e3f5ec; color: #0c5942; }
+.tag-no { background: #fbece7; color: #9c381c; }
+.tag-part { background: var(--gold-soft); color: var(--gold-dark); }
+
+.c-name {
+  margin: 0 0 3px;
+  font-size: 19px;
+  line-height: 1.32;
+  font-weight: 900;
+  color: var(--ink);
+}
+.c-name a { color: inherit; }
+.c-type { margin: 0 0 10px; font-size: 14px; color: var(--muted); }
+
+.c-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  background: #f4f8f6;
+  border: 1px solid #e1eae6;
+  border-radius: 12px;
+  padding: 10px 6px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+.c-mk { display: block; font-size: 12px; color: var(--muted); font-weight: 600; }
+.c-mv { display: block; font-size: 15.5px; font-weight: 900; color: var(--green-dark); margin-top: 2px; }
+.c-range { font-size: 13.5px; color: var(--muted); margin: 0 0 12px; line-height: 1.5; }
+
+/* 清單卡片與 FAQ */
+.check-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.check-list li {
+  background: #f4f8f6;
+  border-left: 4px solid var(--green);
+  border-radius: 10px;
+  padding: 12px 13px;
+  font-size: 15px;
+  line-height: 1.58;
+}
+.check-list.gold li { border-left-color: var(--gold); background: #fdf9f0; }
+.faq-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 10px;
+}
+.faq-q { font-size: 16px; font-weight: 800; color: var(--green-dark); margin: 0 0 6px; }
+.faq-a { font-size: 15px; color: var(--ink); margin: 0; line-height: 1.6; }
+
+/* 大按鈕（>= 48px 高度） */
+.btn-stack { display: grid; gap: 8px; }
+.btn-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 15.5px;
+  font-weight: 800;
+  text-align: center;
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  transition: opacity 0.15s;
+}
+.btn:active { opacity: 0.85; }
+.btn-primary { background: var(--green); color: #ffffff; }
+.btn-gold { background: var(--gold); color: #ffffff; }
+.btn-soft { background: var(--green-soft); color: var(--green-dark); border-color: #cde3dc; }
+.btn-outline { background: #ffffff; color: var(--green); border-color: var(--green); }
+
+/* 司法院法拍手機垂直卡片 */
+.fc-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 15px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow);
+}
+.fc-summary { margin: 6px 0 10px; font-size: 15.5px; color: var(--ink); font-weight: 600; line-height: 1.55; }
+.fc-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #ebf0ee;
+}
+.fc-price { font-size: 17px; font-weight: 900; color: var(--green-dark); }
+.fc-price small { display: block; font-size: 12px; font-weight: 600; color: var(--muted); }
+.fc-link-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: var(--green-soft);
+  color: var(--green-dark);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+/* 匿名統計列表 */
+.stat-list { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 8px; }
+.stat-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background: #f4f8f6;
+  border-radius: 10px;
+  font-size: 15px;
+}
+.stat-list strong { color: var(--green-dark); white-space: nowrap; }
+
+/* 工具單欄卡片 */
+.tool-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow);
+}
+.tool-card h3 { margin: 8px 0 6px; font-size: 18px; color: var(--green-dark); line-height: 1.35; }
+.tool-card p { margin: 0 0 12px; font-size: 15px; color: var(--muted); }
+
+/* Podcast 卡片 */
+.podcast-card {
+  background: linear-gradient(155deg, #ffffff 0%, #f1f9f6 100%);
+  border: 1px solid #c9dfd8;
+  border-left: 5px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+.pod-head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.pod-cover {
+  width: 86px;
+  height: 86px;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 2px solid var(--gold);
+  flex-shrink: 0;
+  background: var(--green-dark);
+}
+.pod-title { margin: 0 0 4px; font-size: 18px; font-weight: 900; color: var(--green-dark); line-height: 1.3; }
+.pod-sub { margin: 0; font-size: 14px; color: var(--muted); }
+.ep-item {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+.ep-item h3 { margin: 6px 0; font-size: 17px; color: var(--green-dark); line-height: 1.4; }
+.ep-item p { margin: 0 0 10px; font-size: 14.5px; color: var(--muted); }
+.ep-item audio { width: 100%; height: 48px; margin: 6px 0 12px; }
+
+/* 頁尾 */
+footer {
+  background: var(--green-dark);
+  color: #e4f1ed;
+  padding: 24px 16px 28px;
+  border-top: 4px solid var(--gold);
+  margin-top: 10px;
+}
+footer h3 { margin: 0 0 8px; font-size: 16px; color: #f6d58f; }
+footer ul { list-style: none; padding: 0; margin: 0 0 18px; display: grid; gap: 8px; font-size: 15px; }
+footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3px; }
+.disclaimer {
+  border-top: 1px solid rgba(255,255,255,0.2);
+  padding-top: 14px;
+  font-size: 13px;
+  color: #c7ddd6;
+  line-height: 1.65;
+}
+
+/* 底部固定 4 鍵大拇指導覽列 */
+.bottom-nav {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+  width: 100%;
+  max-width: var(--shell-max);
+  background: rgba(255, 255, 255, 0.97);
+  border-top: 1.5px solid var(--border);
+  box-shadow: 0 -4px 18px rgba(10, 66, 54, 0.12);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  z-index: 999;
+  padding: 6px 4px calc(6px + env(safe-area-inset-bottom, 0px));
+}
+.bnav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  padding: 4px 2px;
+  color: var(--green-dark);
+  font-size: 12.5px;
+  font-weight: 800;
+  border-radius: 10px;
+  gap: 2px;
+}
+.bnav-icon { font-size: 19px; line-height: 1.1; }
+.bnav-item.line-cta {
+  background: var(--green);
+  color: #ffffff;
+  margin: 0 4px;
+}
+
+/* 內頁底部固定雙 CTA */
+.bottom-cta-bar {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+  width: 100%;
+  max-width: var(--shell-max);
+  background: rgba(255, 255, 255, 0.97);
+  border-top: 1.5px solid var(--border);
+  box-shadow: 0 -4px 18px rgba(10, 66, 54, 0.12);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  z-index: 999;
+  padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
+}
+.back-btn-top {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.16);
+  border: 1.5px solid rgba(255,255,255,0.38);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+.compare-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #ebf0ee;
+  font-size: 15px;
+}
+.compare-row:last-child { border-bottom: none; padding-bottom: 0; }
+.compare-k { color: var(--muted); font-weight: 600; flex: 0 0 auto; }
+.compare-v { color: var(--ink); font-weight: 800; text-align: right; }
+
+/* 五大平台全站縫死官方入口模組（手機優先零溢位） */
+.platform-hub-card {
+  background: linear-gradient(155deg, #ffffff 0%, #f1f8f5 100%);
+  border: 1.5px solid #c5ddd4;
+  border-top: 4px solid var(--green);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+.platform-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.platform-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 66px;
+  padding: 10px 12px;
+  border-radius: 13px;
+  border: 1.5px solid var(--border);
+  background: #ffffff;
+  color: var(--ink);
+  box-shadow: 0 2px 8px rgba(15, 92, 76, 0.06);
+}
+.platform-btn strong {
+  font-size: 14.5px;
+  line-height: 1.25;
+  color: var(--green-dark);
+}
+.platform-btn span {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 3px;
+  line-height: 1.3;
+}
+.platform-btn.pf-spotify { border-left: 4px solid #1db954; background: #f2fbf5; }
+.platform-btn.pf-youtube { border-left: 4px solid #d92d20; background: #fff6f5; }
+.platform-btn.pf-fb { border-left: 4px solid #1877f2; background: #f3f8ff; }
+.platform-btn.pf-vocus { border-left: 4px solid #c98a2e; background: #fdf9ef; }
+
+.line-split-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+.line-split-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 14px;
+  border-radius: 13px;
+  border: 1.5px solid var(--border);
+}
+.line-split-card.buyer-split {
+  background: #e9f6f0;
+  border-color: #9fd1bd;
+  border-left: 5px solid #006837;
+}
+.line-split-card.seller-split {
+  background: #fef8e8;
+  border-color: #e6c67c;
+  border-left: 5px solid #c98a2e;
+}
+.line-split-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.line-split-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+.buyer-split .line-split-badge { background: #006837; color: #ffffff; }
+.seller-split .line-split-badge { background: #b87a1e; color: #ffffff; }
+.line-split-id { font-size: 16px; font-weight: 900; color: var(--green-dark); }
+.seller-split .line-split-id { color: #7a4d09; }
+.line-split-desc { font-size: 13.5px; color: var(--ink); line-height: 1.45; margin: 2px 0 6px; }
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://hehe700211.github.io/#person", "name": "何承勲", "alternateName": "何承勳", "jobTitle": "不動產經紀營業員", "telephone": "+886-960-957-999", "worksFor": {"@type": "RealEstateAgent", "@id": "https://hehe700211.github.io/#agency"}, "sameAs": ["https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "https://vocus.cc/user/6b0bc522f516c90449d5cc71", "https://www.facebook.com/hualien.ai.agent/", "https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3", "https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb", "https://hualienho-home.blogspot.com/p/blog-page_38.html"]}, {"@type": "RealEstateAgent", "@id": "https://hehe700211.github.io/#agency", "name": "有巢氏房屋明星團隊｜何承勲", "alternateName": "有巢氏何承勳", "areaServed": ["花蓮市", "吉安鄉", "新城北埔"], "telephone": "+886-960-957-999", "url": "https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "sameAs": ["https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "https://www.facebook.com/hualien.ai.agent/", "https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3", "https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb"]}, {"@type": "Dataset", "name": "吉安鄉勝安・慈惠・昌隆街區買房實價行情與看屋重點（吉安鄉）", "description": "彙整吉安鄉勝安・慈惠・昌隆街區（吉安鄉吉安勝安・自強）內政部近一年官方實價單價、總價、屋型分佈與現場看屋避雷提醒。緊貼北昌與花蓮市區的成熟交界帶，鄰近勝安宮商圈與宜昌／北昌生活機能，自住買盤穩定。", "url": "https://hehe700211.github.io/streets/jian-shengan-cihui.html", "dateModified": "2026-12-23", "spatialCoverage": "台灣花蓮縣吉安鄉", "creator": {"@id": "https://hehe700211.github.io/#person"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "吉安鄉勝安・慈惠・昌隆街區近一年房子成交單價與總價大概多少？", "acceptedAnswer": {"@type": "Answer", "text": "依內政部公開實價統計，本區段參考樣本共 31 筆，單價中位數約 20.75 萬/坪（區間 10.0~31.0 萬/坪），總價中位數約 875 萬元。"}}, {"@type": "Question", "name": "在吉安鄉勝安・慈惠・昌隆街區看中古屋最需要注意哪三件事？", "acceptedAnswer": {"@type": "Answer", "text": "建議優先核對：① 同路段不同屋齡與車位拆算後的真實單價；② 震後結構裂縫與雨後窗框滲水紀錄；③ 尖峰時段交通車流與周邊停車便利性。"}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "花蓮中古屋實價資料庫", "item": "https://hehe700211.github.io/"}, {"@type": "ListItem", "position": 2, "name": "路段學區行情", "item": "https://hehe700211.github.io/streets/index.html"}, {"@type": "ListItem", "position": 3, "name": "吉安鄉勝安・慈惠・昌隆街區實價行情", "item": "https://hehe700211.github.io/streets/jian-shengan-cihui.html"}]}]}</script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-hero">
+      <a class="back-btn-top" href="../streets/index.html">← 回路段學區行情總覽</a>
+      <div class="tag-row" style="margin-bottom:8px;">
+        <span class="tag tag-pub">吉安鄉・吉安勝安・自強</span>
+        <span class="tag tag-zone">核心路段行情</span>
+      </div>
+      <h1 style="font-size:22px;margin-bottom:8px;">吉安鄉勝安・慈惠・昌隆街區買房實價行情與看屋重點（吉安鄉）</h1>
+      <p class="hero-subline" style="font-size:14.5px;margin-bottom:14px;">彙整吉安鄉勝安・慈惠・昌隆街區（吉安鄉吉安勝安・自強）內政部近一年官方實價單價、總價、屋型分佈與現場看屋避雷提醒。緊貼北昌與花蓮市區的成熟交界帶，鄰近勝安宮商圈與宜昌／北昌生活機能，自住買盤穩定。</p>
+      <div class="dual-cta">
+        <a class="cta-tile cta-buyer" href="https://line.me/R/ti/p/@my666" target="_blank" rel="noopener">
+          買方領看屋清單
+          <small>買方 LINE @my666</small>
+        </a>
+        <a class="cta-tile cta-owner" href="https://line.me/R/ti/p/@232wstdi" target="_blank" rel="noopener">
+          屋主查街廓實價
+          <small>屋主 LINE @232wstdi</small>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="sec-head">
+          <div class="sec-head-top">
+            <h2>內政部官方實價區間</h2>
+            <span class="sec-badge">最新 2026-07</span>
+          </div>
+          <p class="sec-note">（嚴格依內政部不動產交易實價查詢服務網近一年花蓮市・吉安鄉有效住宅成交統計）</p>
+        </div>
+
+        <div class="kpi-grid-2">
+          <div class="kpi-box">
+            <div class="kpi-k">有效官方樣本</div>
+            <div class="kpi-v">31 <small>筆</small></div>
+            <div class="kpi-s">花蓮市・吉安鄉住宅</div>
+          </div>
+          <div class="kpi-box gold">
+            <div class="kpi-k">單價中位數</div>
+            <div class="kpi-v" style="font-size:19px;">20.75 萬/坪</div>
+            <div class="kpi-s">區間 10.0~31.0 萬/坪</div>
+          </div>
+          <div class="kpi-box gold">
+            <div class="kpi-k">總價中位數</div>
+            <div class="kpi-v" style="font-size:19px;">875 萬元</div>
+            <div class="kpi-s">區間 360~3180 萬</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-k">中位坪數／屋齡</div>
+            <div class="kpi-v" style="font-size:18px;">42.4 坪</div>
+            <div class="kpi-s">屋齡中位 約 28 年</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <strong style="color:var(--green-dark);">此路段／學區成交屋型分佈</strong>
+          <ul class="stat-list"><li><span>透天厝</span><strong>16 筆</strong></li><li><span>華廈</span><strong>14 筆</strong></li><li><span>公寓</span><strong>1 筆</strong></li></ul>
+        </div>
+      </section>
+
+      <section>
+        <div class="sec-head"><h2>在地看屋與避雷提醒</h2></div>
+        <ul class="check-list"><li>昌隆街區近年有高成交量社區釋出，價位較北昌核心更親民易入手。</li><li>周邊採買與學區齊備，適合首購小家庭與慈濟通勤族。</li><li>確認巷道會車寬度與停車位權狀歸屬。</li></ul>
+      </section>
+
+      <section>
+        <div class="sec-head"><h2>常見問答（FAQ）</h2></div>
+        <div class="faq-item"><p class="faq-q">Q：吉安鄉勝安・慈惠・昌隆街區近一年房子成交單價與總價大概多少？</p><p class="faq-a">依內政部公開實價統計，本區段參考樣本共 31 筆，單價中位數約 20.75 萬/坪（區間 10.0~31.0 萬/坪），總價中位數約 875 萬元。</p></div><div class="faq-item"><p class="faq-q">Q：在吉安鄉勝安・慈惠・昌隆街區看中古屋最需要注意哪三件事？</p><p class="faq-a">建議優先核對：① 同路段不同屋齡與車位拆算後的真實單價；② 震後結構裂縫與雨後窗框滲水紀錄；③ 尖峰時段交通車流與周邊停車便利性。</p></div>
+      </section>
+
+      <section>
+        <div class="card">
+          <div class="btn-stack">
+            <a class="btn btn-primary" href="../tools/realprice-card.html">一鍵產生實價行情速查卡 PNG →</a>
+            <a class="btn btn-gold" href="../tools/affordability-map.html">算算你們家月薪可買哪一區 →</a>
+            <a class="btn btn-outline" href="../pdf/index.html">免費下載花蓮買賣屋手冊 PDF →</a>
+          </div>
+        </div>
+      </section>
+
+      
+<section id="platforms" aria-label="追蹤何承勲影音專欄與買賣 LINE 分流">
+  <div class="sec-head">
+    <div class="sec-head-top">
+      <h2>追蹤更多花蓮買賣屋影音與攻略</h2>
+      <span class="sec-badge">買賣專線明確分流</span>
+    </div>
+    <p class="sec-note">實價大白話、現場看屋實拍、通勤聽避雷與買賣專屬 LINE 都在這裡，一眼分清楚不找錯窗口</p>
+  </div>
+  <div class="platform-hub-card">
+    <div class="platform-grid">
+      <a class="platform-btn pf-fb" href="https://www.facebook.com/hualien.ai.agent/" target="_blank" rel="noopener">
+        <strong>📘 FB 粉絲專頁</strong>
+        <span>每週花蓮房市大白話與圖解週報</span>
+      </a>
+      <a class="platform-btn pf-spotify" href="https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb" target="_blank" rel="noopener">
+        <strong>🎧 Spotify Podcast</strong>
+        <span>《花蓮買房避雷 3 分鐘》通勤收聽</span>
+      </a>
+      <a class="platform-btn pf-youtube" href="https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3" target="_blank" rel="noopener">
+        <strong>▶️ YouTube 頻道</strong>
+        <span>花蓮中古屋實拍短評與完整解說</span>
+      </a>
+      <a class="platform-btn pf-vocus" href="https://vocus.cc/salon/6b0bc522f516c90449d5cc74" target="_blank" rel="noopener">
+        <strong>📚 看完整攻略</strong>
+        <span>社區評測與花蓮買賣屋深度專欄</span>
+      </a>
+    </div>
+
+    <div class="line-split-grid">
+      <div class="line-split-card buyer-split">
+        <div class="line-split-head">
+          <span class="line-split-badge">我要買房・看屋專用</span>
+          <span class="line-split-id">買方 LINE @my666</span>
+        </div>
+        <p class="line-split-desc">花蓮市／吉安鄉買中古屋，加入後直接私訊「<strong>看屋清單</strong>」免費領 36 項中古屋避雷檢核表。</p>
+        <a class="btn btn-primary" href="https://line.me/R/ti/p/@my666" target="_blank" rel="noopener">加買方 LINE @my666・私訊「看屋清單」→</a>
+      </div>
+
+      <div class="line-split-card seller-split">
+        <div class="line-split-head">
+          <span class="line-split-badge">我要賣屋・換屋估價專用</span>
+          <span class="line-split-id">屋主 LINE @232wstdi</span>
+        </div>
+        <p class="line-split-desc">屋主免費查街廓實價、賣屋實拿與換屋重購退稅試算，亦可直撥估價賣屋專線 <strong>0960-957-999</strong>。</p>
+        <div class="btn-row-2">
+          <a class="btn btn-gold" href="https://line.me/R/ti/p/@232wstdi" target="_blank" rel="noopener">屋主 LINE @232wstdi →</a>
+          <a class="btn btn-outline" href="tel:0960957999">直撥 0960-957-999</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    </main>
+
+    
+<footer>
+  <h3>免費攻略與實用資源</h3>
+  <ul>
+    <li><a href="https://hehe700211.github.io/compare/index.html">社區比一比｜生活圈、屋型與熱門社區實價對照 →</a></li>
+    <li><a href="https://hehe700211.github.io/streets/index.html">路段學區行情｜花蓮市與吉安鄉核心路段及國中小學區 →</a></li>
+    <li><a href="https://hehe700211.github.io/pdf/index.html">免費下載手冊｜4 本花蓮買賣屋精裝 PDF 指南 →</a></li>
+    <li><a href="https://hehe700211.github.io/tools/index.html">免費試算工具｜月薪負擔力地圖・實價速查卡與全套試算 →</a></li>
+    <li><a href="https://hehe700211.github.io/gallery/index.html">買房圖解圖庫｜每週房市週報與看屋避雷資訊卡 →</a></li>
+    <li><a href="https://vocus.cc/salon/6b0bc522f516c90449d5cc74" target="_blank" rel="noopener">看完整攻略｜花蓮買房賣屋實戰深度專欄 →</a></li>
+  </ul>
+
+  <h3>社群與影音頻道</h3>
+  <ul>
+    <li><a href="https://www.facebook.com/hualien.ai.agent/" target="_blank" rel="noopener">Facebook 粉專｜有巢氏何承勲 →</a></li>
+    <li><a href="https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3" target="_blank" rel="noopener">YouTube 頻道｜花蓮中古屋實拍避雷 →</a></li>
+    <li><a href="https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb" target="_blank" rel="noopener">Spotify Podcast｜花蓮買房避雷 3 分鐘 →</a></li>
+  </ul>
+
+  <h3>花蓮在地買賣一對一聯繫</h3>
+  <ul>
+    <li>買方 LINE：<a href="https://line.me/R/ti/p/@my666" target="_blank" rel="noopener"><strong>@my666</strong></a>（私訊「看屋清單」領 36 項檢核表）</li>
+    <li>屋主估價／委託 LINE：<a href="https://line.me/R/ti/p/@232wstdi" target="_blank" rel="noopener"><strong>@232wstdi</strong></a></li>
+    <li>服務專線：<a href="tel:0960957999"><strong>0960-957-999</strong></a>（有巢氏房屋明星團隊）</li>
+  </ul>
+
+  <div class="disclaimer">
+    <strong>免責聲明與資料來源：</strong>
+    本站資料依據「內政部不動產交易實價查詢服務網開放資料」及「司法院法拍屋公開公告系統」整理，服務範圍聚焦花蓮市與吉安鄉，屬一般性公開市場資訊與匿名化統計觀察，非個別物件銷售廣告，亦不構成價格保證。實際行情、屋況與拍賣條件概以內政部實價登錄、司法院官方公告及不動產說明書為準。更新時間：2026-12-23 18:46:57。
+  </div>
+</footer>
+
+  </div>
+  <div class="bottom-cta-bar">
+    <a class="btn btn-primary" href="https://line.me/R/ti/p/@my666" target="_blank" rel="noopener">LINE 領看屋清單</a>
+    <a class="btn btn-outline" href="../streets/index.html">← 看更多路段學區</a>
+  </div>
+</body>
+</html>
