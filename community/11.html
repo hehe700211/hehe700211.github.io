@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>美崙皇家 實價行情與看屋重點（花蓮美崙）｜有巢氏何承勲</title>
-  <meta name="description" content="花蓮美崙「美崙皇家」（中古華廈）內政部官方實價統計：單價中位數 17.33 萬/坪、總價中位數 610 萬元、樣本 25 筆，附花蓮在地房仲何承勲看屋重點與 9 大免費工具。">
+  <meta name="description" content="花蓮美崙「美崙皇家」（中古華廈）內政部官方實價統計：單價中位數 17.33 萬/坪、總價中位數 610 萬元、樣本 25 筆，附花蓮在地房仲何承勲看屋重點與 9 大免費買賣工具。">
   <link rel="canonical" href="https://hehe700211.github.io/community/11.html">
   <style>
 :root {
@@ -123,24 +123,48 @@ img { max-width: 100%; height: auto; display: block; }
 }
 .search-input:focus { border-color: #f5c542; }
 
+/* 快速入口 2x3 手機方塊網格 */
+.hub-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.hub-tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 62px;
+  padding: 10px 12px;
+  background: var(--card);
+  border: 1.5px solid var(--border);
+  border-left: 4px solid var(--green);
+  border-radius: 13px;
+  box-shadow: var(--shadow);
+  color: var(--ink);
+}
+.hub-tile.gold-accent { border-left-color: var(--gold); }
+.hub-tile strong { font-size: 15px; color: var(--green-dark); line-height: 1.25; }
+.hub-tile span { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+
 /* 大顆膠囊篩選鍵 */
 .pill-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 14px;
+  gap: 7px;
+  margin-bottom: 12px;
 }
 .pill-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 48px;
-  padding: 8px 14px;
+  min-height: 44px;
+  padding: 7px 12px;
   border-radius: 999px;
   border: 1.5px solid var(--border);
   background: #ffffff;
   color: var(--ink);
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 700;
   cursor: pointer;
   flex: 1 1 auto;
@@ -261,7 +285,7 @@ section { margin-bottom: 28px; scroll-margin-top: 14px; }
 }
 .kpi-box.gold { border-top-color: var(--gold); }
 .kpi-k { font-size: 13px; color: var(--muted); font-weight: 600; }
-.kpi-v { font-size: 22px; font-weight: 900; color: var(--green-dark); margin: 3px 0 2px; line-height: 1.2; }
+.kpi-v { font-size: 21px; font-weight: 900; color: var(--green-dark); margin: 3px 0 2px; line-height: 1.2; }
 .kpi-v small { font-size: 13px; font-weight: 700; color: var(--muted); }
 .kpi-s { font-size: 12.5px; color: var(--muted); }
 
@@ -276,7 +300,7 @@ section { margin-bottom: 28px; scroll-margin-top: 14px; }
 .zbar-fill { height: 100%; background: linear-gradient(90deg, var(--green), #1b8c73); border-radius: 999px; }
 .zbar-fill.gold { background: linear-gradient(90deg, #b87a1e, #f0b748); }
 
-/* 社區單欄大字卡片 */
+/* 單欄大字卡片 */
 .result-bar {
   display: flex;
   justify-content: space-between;
@@ -292,10 +316,12 @@ section { margin-bottom: 28px; scroll-margin-top: 14px; }
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 16px;
-  margin-bottom: 14px;
+  margin-bottom: 13px;
   box-shadow: var(--shadow);
 }
 .c-card.published { border-left: 5px solid var(--gold); }
+.c-card.seller-card { border-left: 5px solid var(--gold); }
+.c-card.buyer-card { border-left: 5px solid var(--green); }
 .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
 .tag {
   display: inline-flex;
@@ -315,13 +341,13 @@ section { margin-bottom: 28px; scroll-margin-top: 14px; }
 
 .c-name {
   margin: 0 0 3px;
-  font-size: 20px;
-  line-height: 1.3;
+  font-size: 19px;
+  line-height: 1.32;
   font-weight: 900;
   color: var(--ink);
 }
 .c-name a { color: inherit; }
-.c-type { margin: 0 0 12px; font-size: 14px; color: var(--muted); }
+.c-type { margin: 0 0 10px; font-size: 14px; color: var(--muted); }
 
 .c-metrics {
   display: grid;
@@ -335,8 +361,29 @@ section { margin-bottom: 28px; scroll-margin-top: 14px; }
   margin-bottom: 10px;
 }
 .c-mk { display: block; font-size: 12px; color: var(--muted); font-weight: 600; }
-.c-mv { display: block; font-size: 16px; font-weight: 900; color: var(--green-dark); margin-top: 2px; }
+.c-mv { display: block; font-size: 15.5px; font-weight: 900; color: var(--green-dark); margin-top: 2px; }
 .c-range { font-size: 13.5px; color: var(--muted); margin: 0 0 12px; line-height: 1.5; }
+
+/* 清單卡片與 FAQ */
+.check-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.check-list li {
+  background: #f4f8f6;
+  border-left: 4px solid var(--green);
+  border-radius: 10px;
+  padding: 12px 13px;
+  font-size: 15px;
+  line-height: 1.58;
+}
+.check-list.gold li { border-left-color: var(--gold); background: #fdf9f0; }
+.faq-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 10px;
+}
+.faq-q { font-size: 16px; font-weight: 800; color: var(--green-dark); margin: 0 0 6px; }
+.faq-a { font-size: 15px; color: var(--ink); margin: 0; line-height: 1.6; }
 
 /* 大按鈕（>= 48px 高度） */
 .btn-stack { display: grid; gap: 8px; }
@@ -510,7 +557,7 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
   margin: 0 4px;
 }
 
-/* 社區獨立頁底部固定 CTA */
+/* 內頁底部固定雙 CTA */
 .bottom-cta-bar {
   position: fixed;
   left: 50%;
@@ -531,13 +578,13 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 48px;
-  padding: 8px 16px;
+  min-height: 44px;
+  padding: 8px 14px;
   border-radius: 12px;
   background: rgba(255,255,255,0.16);
   border: 1.5px solid rgba(255,255,255,0.38);
   color: #ffffff;
-  font-size: 15.5px;
+  font-size: 15px;
   font-weight: 800;
   margin-bottom: 14px;
 }
@@ -554,21 +601,21 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
 .compare-k { color: var(--muted); font-weight: 600; flex: 0 0 auto; }
 .compare-v { color: var(--ink); font-weight: 800; text-align: right; }
 </style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://hehe700211.github.io/#person", "name": "何承勲", "alternateName": "何承勳", "jobTitle": "不動產經紀營業員", "telephone": "+886-960-957-999", "sameAs": ["https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "https://www.facebook.com/hualien.ai.agent/", "https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3"]}, {"@type": "RealEstateAgent", "@id": "https://hehe700211.github.io/#agency", "name": "有巢氏房屋明星團隊｜何承勲", "alternateName": "有巢氏何承勳", "areaServed": ["花蓮市", "吉安鄉"], "telephone": "+886-960-957-999", "url": "https://vocus.cc/salon/6b0bc522f516c90449d5cc74"}, {"@type": "Dataset", "name": "美崙皇家 官方實價行情與社區看屋重點（美崙）", "description": "整理花蓮美崙「美崙皇家」（中古華廈）內政部公開實價區段成交統計、看屋重點與在地研究資源。", "url": "https://hehe700211.github.io/community/11.html", "dateModified": "2026-12-22", "spatialCoverage": "台灣花蓮縣（美崙）", "creator": {"@id": "https://hehe700211.github.io/#person"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "花蓮市・吉安鄉中古屋資料庫", "item": "https://hehe700211.github.io/"}, {"@type": "ListItem", "position": 2, "name": "11 美崙皇家", "item": "https://hehe700211.github.io/community/11.html"}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://hehe700211.github.io/#person", "name": "何承勲", "alternateName": "何承勳", "jobTitle": "不動產經紀營業員", "telephone": "+886-960-957-999", "worksFor": {"@type": "RealEstateAgent", "@id": "https://hehe700211.github.io/#agency"}, "sameAs": ["https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "https://vocus.cc/user/6b0bc522f516c90449d5cc71", "https://www.facebook.com/hualien.ai.agent/", "https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3", "https://hualienho-home.blogspot.com/p/blog-page_38.html"]}, {"@type": "RealEstateAgent", "@id": "https://hehe700211.github.io/#agency", "name": "有巢氏房屋明星團隊｜何承勲", "alternateName": "有巢氏何承勳", "areaServed": ["花蓮市", "吉安鄉", "新城北埔"], "telephone": "+886-960-957-999", "url": "https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "sameAs": ["https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "https://www.facebook.com/hualien.ai.agent/", "https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3"]}, {"@type": "Dataset", "name": "美崙皇家 官方實價行情與看屋重點（美崙）", "description": "整理花蓮美崙「美崙皇家」（中古華廈）內政部公開實價區段成交統計、屋齡單價區間、看屋重點與免費買賣工具。", "url": "https://hehe700211.github.io/community/11.html", "dateModified": "2026-12-23", "spatialCoverage": "台灣花蓮縣（花蓮市・美崙）", "creator": {"@id": "https://hehe700211.github.io/#person"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "美崙皇家 近一年實價單價與總價大概落在多少？", "acceptedAnswer": {"@type": "Answer", "text": "依內政部不動產交易實價查詢服務網公開資料統計，本區段近一年計有 25 筆有效樣本，單價中位數為 17.33 萬/坪（區間 3.73~34.16 萬/坪），總價中位數為 610 萬元（區間 200.0~1880.0 萬元）。"}}, {"@type": "Question", "name": "看「美崙皇家」中古屋時最該優先確認哪三件事？", "acceptedAnswer": {"@type": "Answer", "text": "建議依序檢核：① 0403 震後結構牆面、窗框防水與屋頂滲漏；② 停車位產權與周邊停車便利性；③ 管委會財務維護紀錄或老屋水電管線更新成本，並搭配 36 項看屋檢核表逐項確認。"}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "花蓮中古屋實價資料庫", "item": "https://hehe700211.github.io/"}, {"@type": "ListItem", "position": 2, "name": "#11 美崙皇家", "item": "https://hehe700211.github.io/community/11.html"}]}]}</script>
 </head>
 <body>
   <div class="app-shell">
     <header class="app-hero">
-      <a class="back-btn-top" href="../index.html">← 回 30 大社區總表</a>
+      <a class="back-btn-top" href="../index.html#communities">← 回 100 社區實價總表</a>
       <div class="tag-row" style="margin-bottom:8px;">
         <span class="tag tag-pub">社區 #11</span>
-        <span class="tag tag-zone">花蓮美崙</span>
+        <span class="tag tag-zone">花蓮市・美崙</span>
         <span class="tag tag-num">中古華廈</span>
       </div>
-      <h1 style="font-size:24px;margin-bottom:8px;">美崙皇家 官方實價與看屋重點</h1>
-      <p class="hero-subline" style="font-size:14.5px;margin-bottom:14px;">本社區深度攻略排程彙整中；若近期正要看「美崙皇家」，可直接加買方 LINE @my666 私訊「看屋清單」搶先問最新行情。</p>
+      <h1 style="font-size:23px;margin-bottom:8px;">美崙皇家 官方實價與看屋重點</h1>
+      <p class="hero-subline" style="font-size:14.5px;margin-bottom:14px;">彙整內政部公開實價統計與在地看屋重點；若近期要買賣「美崙皇家」，可加買方 LINE @my666 私訊「看屋清單」或屋主 LINE @232wstdi 免費查行情。</p>
       <div class="btn-stack">
-        <a class="btn btn-gold" href="https://line.me/R/ti/p/@my666" target="_blank" rel="noopener">加 LINE @my666 搶先問此社區 →</a>
+        <a class="btn btn-gold" href="https://line.me/R/ti/p/@my666" target="_blank" rel="noopener">加 LINE @my666 問此社區最新行情 →</a>
         
       </div>
     </header>
@@ -578,20 +625,20 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
         <div class="sec-head">
           <div class="sec-head-top">
             <h2>內政部官方實價統計</h2>
-            <span class="sec-badge">更新 2026-12-22</span>
+            <span class="sec-badge">更新 2026-12-23</span>
           </div>
           <p class="sec-note">內政部去識別化區段路名比對（民權/中美路/化道路/球崙）</p>
         </div>
 
         <div class="kpi-grid-2">
           <div class="kpi-box gold">
-            <div class="kpi-k">社區單價中位數</div>
-            <div class="kpi-v" style="font-size:20px;">17.33 萬/坪</div>
+            <div class="kpi-k">區段單價中位數</div>
+            <div class="kpi-v" style="font-size:19px;">17.33 萬/坪</div>
             <div class="kpi-s">區間：3.73~34.16 萬/坪</div>
           </div>
           <div class="kpi-box">
-            <div class="kpi-k">社區總價中位數</div>
-            <div class="kpi-v" style="font-size:20px;">610 萬元</div>
+            <div class="kpi-k">區段總價中位數</div>
+            <div class="kpi-v" style="font-size:19px;">610 萬元</div>
             <div class="kpi-s">區間：200.0~1880.0 萬元</div>
           </div>
           <div class="kpi-box">
@@ -601,21 +648,27 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
           </div>
           <div class="kpi-box gold">
             <div class="kpi-k">美崙 生活圈基準</div>
-            <div class="kpi-v" style="font-size:20px;">18.44 <small>萬/坪</small></div>
+            <div class="kpi-v" style="font-size:19px;">18.44 <small>萬/坪</small></div>
             <div class="kpi-s">中位總價 680.0 萬（168筆）</div>
           </div>
         </div>
 
         <div class="card">
-          <strong style="font-size:16px;color:var(--green-dark);display:block;margin-bottom:6px;">社區行情 vs 美崙 生活圈對照</strong>
-          <div class="compare-row"><span class="compare-k">所屬生活圈</span><span class="compare-v">花蓮美崙・中古華廈</span></div>
-          <div class="compare-row"><span class="compare-k">社區單價中位數</span><span class="compare-v">17.33 萬/坪</span></div>
+          <strong style="font-size:16px;color:var(--green-dark);display:block;margin-bottom:6px;">社區／聚落行情 vs 美崙 生活圈對照</strong>
+          <div class="compare-row"><span class="compare-k">所屬區域</span><span class="compare-v">花蓮市・美崙</span></div>
+          <div class="compare-row"><span class="compare-k">單價中位數</span><span class="compare-v">17.33 萬/坪</span></div>
           <div class="compare-row"><span class="compare-k">美崙 整體單價</span><span class="compare-v">18.44 萬/坪</span></div>
-          <div class="compare-row"><span class="compare-k">社區總價中位數</span><span class="compare-v">610 萬元</span></div>
-          <div class="compare-row"><span class="compare-k">美崙 整體總價</span><span class="compare-v">680.0 萬元</span></div>
-          <div class="compare-row"><span class="compare-k">單價區間</span><span class="compare-v">3.73~34.16 萬/坪</span></div>
-          <div class="compare-row"><span class="compare-k">總價區間</span><span class="compare-v">200.0~1880.0 萬元</span></div>
+          <div class="compare-row"><span class="compare-k">總價中位數</span><span class="compare-v">610 萬元</span></div>
+          <div class="compare-row"><span class="compare-k">屋齡參考</span><span class="compare-v">依社區實際使照屋齡為準</span></div>
+          <div class="compare-row"><span class="compare-k">坪數參考</span><span class="compare-v">依權狀登記坪數為準</span></div>
         </div>
+      </section>
+
+      <section>
+        <div class="sec-head">
+          <h2>在地常見問答（FAQ）</h2>
+        </div>
+        <div class="faq-item"><p class="faq-q">Q：美崙皇家 近一年實價單價與總價大概落在多少？</p><p class="faq-a">依內政部不動產交易實價查詢服務網公開資料統計，本區段近一年計有 25 筆有效樣本，單價中位數為 17.33 萬/坪（區間 3.73~34.16 萬/坪），總價中位數為 610 萬元（區間 200.0~1880.0 萬元）。</p></div><div class="faq-item"><p class="faq-q">Q：看「美崙皇家」中古屋時最該優先確認哪三件事？</p><p class="faq-a">建議依序檢核：① 0403 震後結構牆面、窗框防水與屋頂滲漏；② 停車位產權與周邊停車便利性；③ 管委會財務維護紀錄或老屋水電管線更新成本，並搭配 36 項看屋檢核表逐項確認。</p></div>
       </section>
 
       <section>
@@ -623,16 +676,17 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
           <h2>看屋必問重點與免費工具</h2>
         </div>
         <div class="card">
-          <div style="font-weight:800;color:var(--green-dark);margin-bottom:8px;">此社區常見關注焦點：</div>
+          <div style="font-weight:800;color:var(--green-dark);margin-bottom:8px;">此區段常見關注焦點：</div>
           <div class="tag-row" style="margin-bottom:12px;"><span class="tag tag-zone">美崙皇家評價</span><span class="tag tag-zone">管理費</span><span class="tag tag-zone">車位</span><span class="tag tag-zone">皇家華廈差別</span><span class="tag tag-zone">實價</span><span class="tag tag-zone">估價</span></div>
           <p style="margin:0 0 14px;font-size:15px;color:var(--muted);">
-            中古屋同一社區仍會因樓層、採光、車位型式、管委會維護與屋況產生價差。看屋前先用免費 36 項避雷檢核表，或加買方 LINE <strong>@my666</strong> 私訊「<strong>看屋清單</strong>」一起核對。
+            中古屋同一路段仍會因樓層、採光、車位型式、管委會維護與屋況產生價差。看屋前先加買方 LINE <strong>@my666</strong> 私訊「<strong>看屋清單</strong>」領 36 項檢核表；屋主估價請加 <strong>@232wstdi</strong> 或撥 <strong>0960-957-999</strong>。
           </p>
           <div class="btn-stack">
-            <a class="btn btn-soft" href="https://hualienho-home.blogspot.com/p/36.html" target="_blank" rel="noopener">開啟 36 項看屋避雷檢核表 →</a>
-            <a class="btn btn-soft" href="https://hualienho-home.blogspot.com/p/2026-30-vs.html" target="_blank" rel="noopener">青安 3.0 房貸月付試算 →</a>
-            <a class="btn btn-soft" href="https://hualienho-home.blogspot.com/p/vs_0576740435.html" target="_blank" rel="noopener">出價斡旋金 vs 要約書避雷 →</a>
-            <a class="btn btn-outline" href="https://hualienho-home.blogspot.com/p/blog-page_38.html" target="_blank" rel="noopener">9 大免費互動工具總目錄 →</a>
+            <a class="btn btn-soft" href="https://hualienho-home.blogspot.com/p/36.html" target="_blank" rel="noopener">開啟 36 項看屋避雷 →（買方 #1・看屋清單）</a>
+<a class="btn btn-soft" href="https://hualienho-home.blogspot.com/p/2026-30-vs.html" target="_blank" rel="noopener">比較青安 3.0 房貸 →（買方 #7・房貸壓力）</a>
+<a class="btn btn-soft" href="https://hualienho-home.blogspot.com/p/vs_0576740435.html" target="_blank" rel="noopener">開啟出價避雷決策 →（買方 #9・出價避雷）</a>
+<a class="btn btn-gold" href="https://hualienho-home.blogspot.com/p/blog-page.html" target="_blank" rel="noopener">估算賣屋實拿 →（屋主 #3・實拿試算）</a>
+<a class="btn btn-outline" href="https://hualienho-home.blogspot.com/p/blog-page_38.html" target="_blank" rel="noopener">查看 9 大免費互動工具總目錄 →</a>
           </div>
         </div>
       </section>
@@ -652,6 +706,7 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
   <ul>
     <li><a href="https://www.facebook.com/hualien.ai.agent/" target="_blank" rel="noopener">Facebook 粉專｜有巢氏何承勲 →</a></li>
     <li><a href="https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3" target="_blank" rel="noopener">YouTube Shorts｜花蓮中古屋實拍避雷 →</a></li>
+    <li><a href="https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb" target="_blank" rel="noopener">Spotify Podcast｜花蓮買房避雷 3 分鐘 →</a></li>
   </ul>
 
   <h3>花蓮在地買賣一對一聯繫</h3>
@@ -663,15 +718,15 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
 
   <div class="disclaimer">
     <strong>免責聲明與資料來源：</strong>
-    本站資料依據「內政部不動產交易實價查詢服務網開放資料」及「司法院法拍屋公開公告系統」整理，屬一般性公開市場資訊與匿名化統計觀察，非個別物件銷售廣告，亦不構成價格保證。實際行情、屋況與拍賣條件概以內政部實價登錄、司法院官方公告及不動產說明書為準。更新時間：2026-12-22 07:00:01。
+    本站資料依據「內政部不動產交易實價查詢服務網開放資料」及「司法院法拍屋公開公告系統」整理，服務範圍涵蓋花蓮市、吉安鄉與新城北埔，屬一般性公開市場資訊與匿名化統計觀察，非個別物件銷售廣告，亦不構成價格保證。實際行情、屋況與拍賣條件概以內政部實價登錄、司法院官方公告及不動產說明書為準。更新時間：2026-12-23 18:46:57。
   </div>
 </footer>
 
   </div>
 
   <div class="bottom-cta-bar" role="region" aria-label="社區頁面快捷操作">
-    <a class="btn btn-primary" href="https://line.me/R/ti/p/@my666" target="_blank" rel="noopener">LINE 領看屋清單</a>
-    <a class="btn btn-outline" href="../index.html">← 回社區總表</a>
+    <a class="btn btn-primary" href="https://line.me/R/ti/p/@my666" target="_blank" rel="noopener">買方領看屋清單</a>
+    <a class="btn btn-gold" href="https://line.me/R/ti/p/@232wstdi" target="_blank" rel="noopener">屋主免費估價</a>
   </div>
 </body>
 </html>
