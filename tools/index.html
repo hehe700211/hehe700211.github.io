@@ -223,9 +223,9 @@ img { max-width: 100%; height: auto; display: block; }
 .cta-owner { background: linear-gradient(135deg, #f5c542, #d4962e); color: #1a241f; }
 
 /* 主內容區 */
-main { padding: 18px 14px 12px; }
-section { margin-bottom: 28px; scroll-margin-top: 14px; }
-.sec-head { margin-bottom: 12px; }
+main { padding: 20px 14px 12px; }
+section { margin-bottom: 32px; scroll-margin-top: 14px; }
+.sec-head { margin-bottom: 14px; }
 .sec-head-top {
   display: flex;
   align-items: center;
@@ -261,9 +261,9 @@ section { margin-bottom: 28px; scroll-margin-top: 14px; }
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 16px;
+  padding: 18px 16px;
   box-shadow: var(--shadow);
-  margin-bottom: 12px;
+  margin-bottom: 14px;
 }
 .card:last-child { margin-bottom: 0; }
 
@@ -315,8 +315,8 @@ section { margin-bottom: 28px; scroll-margin-top: 14px; }
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 16px;
-  margin-bottom: 13px;
+  padding: 18px 16px;
+  margin-bottom: 14px;
   box-shadow: var(--shadow);
 }
 .c-card.published { border-left: 5px solid var(--gold); }
@@ -444,7 +444,7 @@ section { margin-bottom: 28px; scroll-margin-top: 14px; }
   font-weight: 800;
 }
 
-/* 匿名統計列表 */
+/* 市場統計列表 */
 .stat-list { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 8px; }
 .stat-list li {
   display: flex;
@@ -463,8 +463,8 @@ section { margin-bottom: 28px; scroll-margin-top: 14px; }
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 16px;
-  margin-bottom: 12px;
+  padding: 18px 16px;
+  margin-bottom: 14px;
   box-shadow: var(--shadow);
 }
 .tool-card h3 { margin: 8px 0 6px; font-size: 18px; color: var(--green-dark); line-height: 1.35; }
@@ -512,6 +512,7 @@ footer {
 }
 footer h3 { margin: 0 0 8px; font-size: 16px; color: #f6d58f; }
 footer ul { list-style: none; padding: 0; margin: 0 0 18px; display: grid; gap: 8px; font-size: 15px; }
+footer .footer-grid { grid-template-columns: 1fr 1fr; gap: 8px 14px; }
 footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3px; }
 .disclaimer {
   border-top: 1px solid rgba(255,255,255,0.2);
@@ -725,112 +726,110 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
             <article class="tool-card">
               <span class="tag tag-zone">買方 #1・看屋清單</span>
               <h3>36 項中古屋看屋避雷檢核表與首購試算</h3>
-              <p>看屋現場逐項打勾，把漏水、壁癌、海風鏽蝕、管線與管理費盲點一次查清，同步試算頭期與月付。</p>
+              <p>現場檢核漏水、壁癌與管線，並試算頭期月付。</p>
               <a class="btn btn-soft" href="https://hualienho-home.blogspot.com/p/36.html" target="_blank" rel="noopener">開啟 36 項看屋避雷 →</a>
             </article>
             
             <article class="tool-card">
               <span class="tag tag-zone">買方 #2・選區測驗</span>
               <h3>30 秒花蓮買房生活圈落點測驗</h3>
-              <p>依預算、通勤與家庭型態，快速判斷北昌、後站慈濟、美崙或新城北埔哪區最適合你。</p>
+              <p>依預算與通勤，30 秒找出最適合你的花蓮生活圈。</p>
               <a class="btn btn-soft" href="https://hualienho-home.blogspot.com/p/30.html" target="_blank" rel="noopener">開始 30 秒測驗 →</a>
             </article>
             
             <article class="tool-card">
               <span class="tag tag-zone">買方 #4・翻修鑑價</span>
               <h3>老屋翻修預算與銀行鑑價落差壓力試算</h3>
-              <p>預估老屋水電防水整理預算與銀行鑑價落差時的現金缺口，避免買完房現金流吃緊。</p>
+              <p>估算老屋翻修費用與銀行鑑價落差，避免現金吃緊。</p>
               <a class="btn btn-soft" href="https://hualienho-home.blogspot.com/p/blog-page_15.html" target="_blank" rel="noopener">前往翻修鑑價試算 →</a>
             </article>
             
             <article class="tool-card">
               <span class="tag tag-zone">買方 #7・房貸壓力</span>
               <h3>青安 3.0 vs 一般首購房貸月付收支比比較器</h3>
-              <p>對比青安 3.0 階梯補貼期前後利率跳升變化、30／40 年月付與家庭收支比安全線。</p>
+              <p>比較補貼前後利率、30／40 年月付與收支比。</p>
               <a class="btn btn-soft" href="https://hualienho-home.blogspot.com/p/2026-30-vs.html" target="_blank" rel="noopener">比較青安 3.0 房貸 →</a>
             </article>
             
             <article class="tool-card">
               <span class="tag tag-zone">買方 #9・出價避雷</span>
               <h3>買房出價斡旋金 vs 要約書＆契約避雷決策器</h3>
-              <p>60 秒判讀斡旋金與內政部要約書法律差異，逐項檢核貸款不足解約與漏水保固特約。</p>
+              <p>60 秒看懂斡旋與要約差異，檢核必備保命特約。</p>
               <a class="btn btn-soft" href="https://hualienho-home.blogspot.com/p/vs_0576740435.html" target="_blank" rel="noopener">開啟出價避雷決策 →</a>
             </article>
             
             <article class="tool-card">
               <span class="tag tag-pub">屋主 #3・實拿試算</span>
               <h3>花蓮屋主賣屋實拿金額與 12 題自售體檢</h3>
-              <p>輸入取得時間與預計售價，先算清房地合一稅、土增稅、清償舊貸後實拿淨額與自售防雷。</p>
+              <p>試算房地合一稅、土增稅與賣屋實拿淨額。</p>
               <a class="btn btn-gold" href="https://hualienho-home.blogspot.com/p/blog-page.html" target="_blank" rel="noopener">估算賣屋實拿 →</a>
             </article>
             
             <article class="tool-card">
               <span class="tag tag-pub">屋主 #5・賣相健檢</span>
               <h3>花蓮老屋賣相健檢與輕整修投報比一比</h3>
-              <p>10 點屋況自評，對比低成本輕整理再賣與現況折價出售的議價空間與預估回收差額。</p>
+              <p>10 點自評屋況，比較輕整理與現況出售的價差。</p>
               <a class="btn btn-gold" href="https://hualienho-home.blogspot.com/p/blog-page_726.html" target="_blank" rel="noopener">開啟賣相健檢比較 →</a>
             </article>
             
             <article class="tool-card">
               <span class="tag tag-pub">換屋 #6・資金重購</span>
               <h3>花蓮換屋先賣後買資金與重購退稅檢核器</h3>
-              <p>檢核重購退稅 6 大資格、第二戶貸款成數切結與資金橋接缺口，避免換屋資金斷鏈。</p>
+              <p>檢核重購退稅資格、二戶成數與換屋資金銜接。</p>
               <a class="btn btn-gold" href="https://hualienho-home.blogspot.com/p/vs.html" target="_blank" rel="noopener">檢核換屋與退稅 →</a>
             </article>
             
             <article class="tool-card">
               <span class="tag tag-pub">屋主 #8・繼承共有</span>
               <h3>花蓮繼承／共有老屋房地合一與處分決策器</h3>
-              <p>釐清被繼承人 105 年前後取得稅制差異、公告現值成本落差與家人共有處分溝通重點。</p>
+              <p>釐清繼承取得稅制差異、成本落差與共有處分重點。</p>
               <a class="btn btn-gold" href="https://hualienho-home.blogspot.com/p/blog-page_22.html" target="_blank" rel="noopener">判定繼承稅制處分 →</a>
             </article>
             
       </section>
       
-<section id="platforms" aria-label="追蹤何承勲影音專欄與買賣 LINE 分流">
+<section id="platforms" aria-label="追蹤影音與買賣聯繫">
   <div class="sec-head">
     <div class="sec-head-top">
-      <h2>追蹤更多花蓮買賣屋影音與攻略</h2>
-      <span class="sec-badge">買賣專線明確分流</span>
+      <h2>追蹤影音與買賣聯繫</h2>
     </div>
-    <p class="sec-note">實價大白話、現場看屋實拍、通勤聽避雷與買賣專屬 LINE 都在這裡，一眼分清楚不找錯窗口</p>
   </div>
   <div class="platform-hub-card">
     <div class="platform-grid">
       <a class="platform-btn pf-fb" href="https://www.facebook.com/hualien.ai.agent/" target="_blank" rel="noopener">
         <strong>📘 FB 粉絲專頁</strong>
-        <span>每週花蓮房市大白話與圖解週報</span>
+        <span>每週花蓮房市週報</span>
       </a>
       <a class="platform-btn pf-spotify" href="https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb" target="_blank" rel="noopener">
         <strong>🎧 Spotify Podcast</strong>
-        <span>《花蓮買房避雷 3 分鐘》通勤收聽</span>
+        <span>3 分鐘通勤聽避雷</span>
       </a>
       <a class="platform-btn pf-youtube" href="https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3" target="_blank" rel="noopener">
         <strong>▶️ YouTube 頻道</strong>
-        <span>花蓮中古屋實拍短評與完整解說</span>
+        <span>中古屋實拍解說</span>
       </a>
       <a class="platform-btn pf-vocus" href="https://vocus.cc/salon/6b0bc522f516c90449d5cc74" target="_blank" rel="noopener">
         <strong>📚 看完整攻略</strong>
-        <span>社區評測與花蓮買賣屋深度專欄</span>
+        <span>社區評測深度專欄</span>
       </a>
     </div>
 
     <div class="line-split-grid">
       <div class="line-split-card buyer-split">
         <div class="line-split-head">
-          <span class="line-split-badge">我要買房・看屋專用</span>
-          <span class="line-split-id">買方 LINE @my666</span>
+          <span class="line-split-badge">買方專用</span>
+          <span class="line-split-id">@my666</span>
         </div>
-        <p class="line-split-desc">花蓮市／吉安鄉買中古屋，加入後直接私訊「<strong>看屋清單</strong>」免費領 36 項中古屋避雷檢核表。</p>
-        <a class="btn btn-primary" href="https://line.me/R/ti/p/@my666" target="_blank" rel="noopener">加買方 LINE @my666・私訊「看屋清單」→</a>
+        <p class="line-split-desc">私訊「<strong>看屋清單</strong>」免費領 36 項中古屋檢核表。</p>
+        <a class="btn btn-primary" href="https://line.me/R/ti/p/@my666" target="_blank" rel="noopener">加買方 LINE @my666 →</a>
       </div>
 
       <div class="line-split-card seller-split">
         <div class="line-split-head">
-          <span class="line-split-badge">我要賣屋・換屋估價專用</span>
-          <span class="line-split-id">屋主 LINE @232wstdi</span>
+          <span class="line-split-badge">屋主專用</span>
+          <span class="line-split-id">@232wstdi</span>
         </div>
-        <p class="line-split-desc">屋主免費查街廓實價、賣屋實拿與換屋重購退稅試算，亦可直撥估價賣屋專線 <strong>0960-957-999</strong>。</p>
+        <p class="line-split-desc">免費查街廓實價、賣屋實拿與換屋試算。</p>
         <div class="btn-row-2">
           <a class="btn btn-gold" href="https://line.me/R/ti/p/@232wstdi" target="_blank" rel="noopener">屋主 LINE @232wstdi →</a>
           <a class="btn btn-outline" href="tel:0960957999">直撥 0960-957-999</a>
@@ -843,33 +842,25 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
     </main>
     
 <footer>
-  <h3>免費攻略與實用資源</h3>
-  <ul>
-    <li><a href="https://hehe700211.github.io/compare/index.html">社區比一比｜生活圈、屋型與熱門社區實價對照 →</a></li>
-    <li><a href="https://hehe700211.github.io/streets/index.html">路段學區行情｜花蓮市與吉安鄉核心路段及國中小學區 →</a></li>
-    <li><a href="https://hehe700211.github.io/pdf/index.html">免費下載手冊｜4 本花蓮買賣屋精裝 PDF 指南 →</a></li>
-    <li><a href="https://hehe700211.github.io/tools/index.html">免費試算工具｜月薪負擔力地圖・實價速查卡與全套試算 →</a></li>
-    <li><a href="https://hehe700211.github.io/gallery/index.html">買房圖解圖庫｜每週房市週報與看屋避雷資訊卡 →</a></li>
-    <li><a href="https://vocus.cc/salon/6b0bc522f516c90449d5cc74" target="_blank" rel="noopener">看完整攻略｜花蓮買房賣屋實戰深度專欄 →</a></li>
+  <h3>快速連結</h3>
+  <ul class="footer-grid">
+    <li><a href="https://hehe700211.github.io/compare/index.html">社區比一比</a></li>
+    <li><a href="https://hehe700211.github.io/streets/index.html">路段學區行情</a></li>
+    <li><a href="https://hehe700211.github.io/pdf/index.html">免費手冊 PDF</a></li>
+    <li><a href="https://hehe700211.github.io/tools/index.html">免費試算工具</a></li>
+    <li><a href="https://hehe700211.github.io/gallery/index.html">買房圖解圖庫</a></li>
+    <li><a href="https://vocus.cc/salon/6b0bc522f516c90449d5cc74" target="_blank" rel="noopener">完整攻略專欄</a></li>
   </ul>
 
-  <h3>社群與影音頻道</h3>
+  <h3>一對一聯繫</h3>
   <ul>
-    <li><a href="https://www.facebook.com/hualien.ai.agent/" target="_blank" rel="noopener">Facebook 粉專｜有巢氏何承勲 →</a></li>
-    <li><a href="https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3" target="_blank" rel="noopener">YouTube 頻道｜花蓮中古屋實拍避雷 →</a></li>
-    <li><a href="https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb" target="_blank" rel="noopener">Spotify Podcast｜花蓮買房避雷 3 分鐘 →</a></li>
-  </ul>
-
-  <h3>花蓮在地買賣一對一聯繫</h3>
-  <ul>
-    <li>買方 LINE：<a href="https://line.me/R/ti/p/@my666" target="_blank" rel="noopener"><strong>@my666</strong></a>（私訊「看屋清單」領 36 項檢核表）</li>
-    <li>屋主估價／委託 LINE：<a href="https://line.me/R/ti/p/@232wstdi" target="_blank" rel="noopener"><strong>@232wstdi</strong></a></li>
-    <li>服務專線：<a href="tel:0960957999"><strong>0960-957-999</strong></a>（有巢氏房屋明星團隊）</li>
+    <li>買方 LINE：<a href="https://line.me/R/ti/p/@my666" target="_blank" rel="noopener"><strong>@my666</strong></a>（私訊「看屋清單」）</li>
+    <li>屋主 LINE：<a href="https://line.me/R/ti/p/@232wstdi" target="_blank" rel="noopener"><strong>@232wstdi</strong></a></li>
+    <li>服務專線：<a href="tel:0960957999"><strong>0960-957-999</strong></a></li>
   </ul>
 
   <div class="disclaimer">
-    <strong>免責聲明與資料來源：</strong>
-    本站資料依據「內政部不動產交易實價查詢服務網開放資料」及「司法院法拍屋公開公告系統」整理，服務範圍聚焦花蓮市與吉安鄉，屬一般性公開市場資訊與匿名化統計觀察，非個別物件銷售廣告，亦不構成價格保證。實際行情、屋況與拍賣條件概以內政部實價登錄、司法院官方公告及不動產說明書為準。更新時間：2026-12-23 18:46:57。
+    資料來源：內政部實價登錄與司法院公告（花蓮市、吉安鄉、新城北埔），屬公開統計資訊，非個別物件銷售廣告。更新：2026-12-23。
   </div>
 </footer>
 
