@@ -6,7 +6,7 @@
     <language>zh-tw</language>
     <copyright>© 2026 有巢氏何承勲</copyright>
     <description>專為花蓮市、吉安鄉中古屋買方與屋主打造的 3 分鐘聲音實戰筆記。由有巢氏房屋明星團隊在地房仲何承勲主講，每集用白話拆解花蓮 30 大社區實價、管理費、看屋屋況與賣屋定價眉角。</description>
-    <lastBuildDate>Thu, 24 Dec 2026 20:07:41 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 10:33:55 +0800</lastBuildDate>
     <atom:link href="https://hehe700211.github.io/podcast/podcast.xml" rel="self" type="application/rss+xml"/>
     <itunes:subtitle>花蓮市・吉安鄉中古屋實價、看屋避雷與賣屋定價 3 分鐘精華</itunes:subtitle>
     <itunes:author>有巢氏何承勲</itunes:author>
@@ -21,6 +21,42 @@
     <itunes:category text="Business">
       <itunes:category text="Investing"/>
     </itunes:category>
+    <item>
+      <title>EP03｜花蓮海風與潮濕，中古屋看屋必查這 3 處：窗框、浴室與頂樓排水實戰</title>
+      <link>https://vocus.cc/article/6b223490fd89780001454bbb</link>
+      <guid isPermaLink="false">hualienho-podcast-ep03</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0800</pubDate>
+      <description>在花蓮市、吉安鄉看中古屋，海風鹽分與長年濕氣留下的屋況線索，常藏在剛刷好的白牆以外。這集《花蓮買房避雷 3 分鐘》，有巢氏何承勲帶你現場實查鋁門窗框與陽台鐵件、浴室門檻與天花板牆角、頂樓排水與冷氣管線孔這 3 處關鍵細節，幫首購族在談價前先把漏水與修繕風險看懂。實際行情、屋況與貸款條件仍以內政部實價登錄、管委會紀錄、專業檢測及銀行書面核貸為準。
+免費查花蓮社區實價與PK比較：https://hehe700211.github.io/
+免費下載買賣屋避雷PDF手冊：https://hehe700211.github.io/pdf/
+完整深度圖文攻略：https://vocus.cc/article/6b223490fd89780001454bbb
+更多花蓮買賣屋實戰攻略：https://vocus.cc/salon/6b0bc522f516c90449d5cc74
+本集免費試算工具（36 項看屋避雷檢核）：https://hualienho-home.blogspot.com/p/36.html
+免費試算工具總整理：https://hualienho-home.blogspot.com/p/blog-page_38.html
+看實拍避雷短片與解說：https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3
+追蹤臉書粉專：https://www.facebook.com/hualien.ai.agent/
+【買房看屋】買方 LINE：@my666（私訊「看屋清單」免費領 36 項中古屋避雷檢核表）｜【屋主賣屋／換屋估價】屋主 LINE：@232wstdi（0960-957-999）
+
+對應深度圖文攻略（方格子 Vocus）：https://vocus.cc/article/6b223490fd89780001454bbb
+
+買方加 LINE @my666 私訊「看屋清單」領 36 項檢核表；屋主估價聯繫 LINE @232wstdi。</description>
+      <enclosure url="https://hehe700211.github.io/podcast/episodes/EP03.mp3" length="812736" type="audio/mpeg"/>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:author>有巢氏何承勲</itunes:author>
+      <itunes:summary>在花蓮市、吉安鄉看中古屋，海風鹽分與長年濕氣留下的屋況線索，常藏在剛刷好的白牆以外。這集《花蓮買房避雷 3 分鐘》，有巢氏何承勲帶你現場實查鋁門窗框與陽台鐵件、浴室門檻與天花板牆角、頂樓排水與冷氣管線孔這 3 處關鍵細節，幫首購族在談價前先把漏水與修繕風險看懂。實際行情、屋況與貸款條件仍以內政部實價登錄、管委會紀錄、專業檢測及銀行書面核貸為準。
+免費查花蓮社區實價與PK比較：https://hehe700211.github.io/
+免費下載買賣屋避雷PDF手冊：https://hehe700211.github.io/pdf/
+完整深度圖文攻略：https://vocus.cc/article/6b223490fd89780001454bbb
+更多花蓮買賣屋實戰攻略：https://vocus.cc/salon/6b0bc522f516c90449d5cc74
+本集免費試算工具（36 項看屋避雷檢核）：https://hualienho-home.blogspot.com/p/36.html
+免費試算工具總整理：https://hualienho-home.blogspot.com/p/blog-page_38.html
+看實拍避雷短片與解說：https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3
+追蹤臉書粉專：https://www.facebook.com/hualien.ai.agent/
+【買房看屋】買方 LINE：@my666（私訊「看屋清單」免費領 36 項中古屋避雷檢核表）｜【屋主賣屋／換屋估價】屋主 LINE：@232wstdi（0960-957-999）</itunes:summary>
+      <itunes:duration>02:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>EP02｜花蓮後站富強路48號華廈值得買嗎？管理費 500 元、一房兩房與車位比價眉角</title>
       <link>https://vocus.cc/article/6b2a7105fd89780001631a9d</link>
