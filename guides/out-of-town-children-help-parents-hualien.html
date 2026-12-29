@@ -687,6 +687,50 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
 .line-split-id { font-size: 16px; font-weight: 900; color: var(--green-dark); }
 .seller-split .line-split-id { color: #7a4d09; }
 .line-split-desc { font-size: 13.5px; color: var(--ink); line-height: 1.45; margin: 2px 0 6px; }
+
+/* 社區頁內嵌：看屋重點圖卡懶人包網格（手機優先零溢位） */
+.comm-gallery-wrap {
+  background: var(--card);
+  border: 1.5px solid #cde0d8;
+  border-top: 4px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 16px 14px;
+  box-shadow: var(--shadow);
+  margin-bottom: 14px;
+}
+.comm-gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 12px 0 14px;
+}
+.comm-gallery-fig {
+  margin: 0;
+  background: #f8fbfa;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.comm-gallery-fig a {
+  display: block;
+  overflow: hidden;
+}
+.comm-gallery-fig img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.comm-gallery-cap {
+  padding: 7px 9px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--green-dark);
+  background: #f2f8f5;
+  border-top: 1px solid #e2ece8;
+  line-height: 1.35;
+}
 </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://hehe700211.github.io/#person", "name": "何承勲", "alternateName": "何承勳", "jobTitle": "不動產經紀營業員", "telephone": "+886-960-957-999", "worksFor": {"@type": "RealEstateAgent", "@id": "https://hehe700211.github.io/#agency"}, "sameAs": ["https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "https://vocus.cc/user/6b0bc522f516c90449d5cc71", "https://www.facebook.com/hualien.ai.agent/", "https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3", "https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb", "https://hualienho-home.blogspot.com/p/blog-page_38.html"]}, {"@type": "RealEstateAgent", "@id": "https://hehe700211.github.io/#agency", "name": "有巢氏房屋明星團隊｜何承勲", "alternateName": "有巢氏何承勳", "areaServed": ["花蓮市", "吉安鄉", "新城北埔"], "telephone": "+886-960-957-999", "url": "https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "sameAs": ["https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "https://www.facebook.com/hualien.ai.agent/", "https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3", "https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb"]}, {"@type": "Article", "headline": "外地子女幫花蓮父母買房或賣屋：遠距把關屋況、行情與交易安全", "description": "在台北或外縣市打拚，擔心花蓮爸媽買賣房子被話術誤導？整理遠距實價查核、視訊帶看檢核與履約保證 4 道防線。", "url": "https://hehe700211.github.io/guides/out-of-town-children-help-parents-hualien.html", "dateModified": "2026-12-23", "author": {"@id": "https://hehe700211.github.io/#person"}, "publisher": {"@id": "https://hehe700211.github.io/#agency"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "幫父母在花蓮買房，登記在父母名下還是子女名下好？", "acceptedAnswer": {"@type": "Answer", "text": "須綜合考量父母是否需用自住稅率、貸款條件（年齡與收入）以及未來繼承或出售稅負，簽約前宜與代書先試算。"}}, {"@type": "Question", "name": "如何確認花蓮當地房仲報的行情有沒有灌水？", "acceptedAnswer": {"@type": "Answer", "text": "直接比對本站彙整之內政部開放實價中位數與區間，並要求提供至少 5 筆同路段近一年成交明細交叉驗證。"}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "花蓮中古屋實價資料庫", "item": "https://hehe700211.github.io/"}, {"@type": "ListItem", "position": 2, "name": "外地子女幫父母買賣房", "item": "https://hehe700211.github.io/guides/out-of-town-children-help-parents-hualien.html"}]}]}</script>
 </head>
@@ -836,6 +880,8 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
   <ul class="footer-grid">
     <li><a href="https://hehe700211.github.io/compare/index.html">社區比一比</a></li>
     <li><a href="https://hehe700211.github.io/streets/index.html">路段學區行情</a></li>
+    <li><a href="https://hehe700211.github.io/gov-intel.html">花蓮建設情報</a></li>
+    <li><a href="https://hehe700211.github.io/faq.html">買賣常見問答</a></li>
     <li><a href="https://hehe700211.github.io/pdf/index.html">免費手冊 PDF</a></li>
     <li><a href="https://hehe700211.github.io/tools/index.html">免費試算工具</a></li>
     <li><a href="https://hehe700211.github.io/gallery/index.html">買房圖解圖庫</a></li>

@@ -687,8 +687,52 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
 .line-split-id { font-size: 16px; font-weight: 900; color: var(--green-dark); }
 .seller-split .line-split-id { color: #7a4d09; }
 .line-split-desc { font-size: 13.5px; color: var(--ink); line-height: 1.45; margin: 2px 0 6px; }
+
+/* 社區頁內嵌：看屋重點圖卡懶人包網格（手機優先零溢位） */
+.comm-gallery-wrap {
+  background: var(--card);
+  border: 1.5px solid #cde0d8;
+  border-top: 4px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 16px 14px;
+  box-shadow: var(--shadow);
+  margin-bottom: 14px;
+}
+.comm-gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 12px 0 14px;
+}
+.comm-gallery-fig {
+  margin: 0;
+  background: #f8fbfa;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.comm-gallery-fig a {
+  display: block;
+  overflow: hidden;
+}
+.comm-gallery-fig img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.comm-gallery-cap {
+  padding: 7px 9px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--green-dark);
+  background: #f2f8f5;
+  border-top: 1px solid #e2ece8;
+  line-height: 1.35;
+}
 </style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://hehe700211.github.io/#person", "name": "何承勲", "alternateName": "何承勳", "jobTitle": "不動產經紀營業員", "telephone": "+886-960-957-999", "worksFor": {"@type": "RealEstateAgent", "@id": "https://hehe700211.github.io/#agency"}, "sameAs": ["https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "https://vocus.cc/user/6b0bc522f516c90449d5cc71", "https://www.facebook.com/hualien.ai.agent/", "https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3", "https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb", "https://hualienho-home.blogspot.com/p/blog-page_38.html"]}, {"@type": "RealEstateAgent", "@id": "https://hehe700211.github.io/#agency", "name": "有巢氏房屋明星團隊｜何承勲", "alternateName": "有巢氏何承勳", "areaServed": ["花蓮市", "吉安鄉", "新城北埔"], "telephone": "+886-960-957-999", "url": "https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "sameAs": ["https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "https://www.facebook.com/hualien.ai.agent/", "https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3", "https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb"]}, {"@type": "Dataset", "name": "嘉豐國宅 官方實價行情與看屋重點（北昌）", "description": "整理花蓮北昌「嘉豐國宅」（大型中古公寓國宅）內政部公開實價區段成交統計、屋齡單價區間、看屋重點與免費買賣工具。", "url": "https://hehe700211.github.io/community/01.html", "dateModified": "2026-12-23", "spatialCoverage": "台灣花蓮縣（吉安鄉・北昌）", "creator": {"@id": "https://hehe700211.github.io/#person"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "嘉豐國宅 近一年實價單價與總價大概落在多少？", "acceptedAnswer": {"@type": "Answer", "text": "依內政部不動產交易實價查詢服務網公開資料統計，本區段近一年計有 0 筆有效樣本，單價中位數為 樣本待補（區間 可私訊調閱周邊行情），總價中位數為 —（區間 可私訊調閱周邊行情）。"}}, {"@type": "Question", "name": "看「嘉豐國宅」中古屋時最該優先確認哪三件事？", "acceptedAnswer": {"@type": "Answer", "text": "建議依序檢核：① 建物結構牆面、窗框防水與屋頂滲漏現況；② 停車位產權與周邊停車便利性；③ 管委會財務維護紀錄或老屋水電管線更新成本，並搭配 36 項看屋檢核表逐項確認。"}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "花蓮中古屋實價資料庫", "item": "https://hehe700211.github.io/"}, {"@type": "ListItem", "position": 2, "name": "#01 嘉豐國宅", "item": "https://hehe700211.github.io/community/01.html"}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://hehe700211.github.io/#person", "name": "何承勲", "alternateName": "何承勳", "jobTitle": "不動產經紀營業員", "telephone": "+886-960-957-999", "worksFor": {"@type": "RealEstateAgent", "@id": "https://hehe700211.github.io/#agency"}, "sameAs": ["https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "https://vocus.cc/user/6b0bc522f516c90449d5cc71", "https://www.facebook.com/hualien.ai.agent/", "https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3", "https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb", "https://hualienho-home.blogspot.com/p/blog-page_38.html"]}, {"@type": "RealEstateAgent", "@id": "https://hehe700211.github.io/#agency", "name": "有巢氏房屋明星團隊｜何承勲", "alternateName": "有巢氏何承勳", "areaServed": ["花蓮市", "吉安鄉", "新城北埔"], "telephone": "+886-960-957-999", "url": "https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "sameAs": ["https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "https://www.facebook.com/hualien.ai.agent/", "https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3", "https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb"]}, {"@type": "Dataset", "name": "嘉豐國宅 官方實價行情與看屋重點（北昌）", "description": "整理花蓮北昌「嘉豐國宅」（大型中古公寓國宅）內政部公開實價區段成交統計、屋齡單價區間、看屋重點與免費買賣工具。", "url": "https://hehe700211.github.io/community/01.html", "dateModified": "2026-12-23", "spatialCoverage": "台灣花蓮縣（吉安鄉・北昌）", "creator": {"@id": "https://hehe700211.github.io/#person"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "嘉豐國宅 近一年實價單價與總價大概落在多少？", "acceptedAnswer": {"@type": "Answer", "text": "依內政部不動產交易實價查詢服務網公開資料統計，本區段近一年計有 0 筆有效樣本，單價中位數為 樣本待補（區間 可私訊調閱周邊行情），總價中位數為 —（區間 可私訊調閱周邊行情）。"}}, {"@type": "Question", "name": "看「嘉豐國宅」中古屋時最該優先確認哪三件事？", "acceptedAnswer": {"@type": "Answer", "text": "建議依序檢核：① 建物結構牆面、窗框防水與屋頂滲漏現況；② 停車位產權與周邊停車便利性；③ 管委會財務維護紀錄或老屋水電管線更新成本，並搭配 36 項看屋檢核表逐項確認。"}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "花蓮中古屋實價資料庫", "item": "https://hehe700211.github.io/"}, {"@type": "ListItem", "position": 2, "name": "#01 嘉豐國宅", "item": "https://hehe700211.github.io/community/01.html"}]}, {"@type": "ImageObject", "contentUrl": "https://hehe700211.github.io/gallery/img/hualien-comm-01-2026-12-30-slide-01.png", "url": "https://hehe700211.github.io/community/01.html", "name": "北昌嘉豐國宅看屋3大重點（第 1/4 張）", "caption": "吉安鄉北昌嘉豐國宅約41年無電梯中古國宅看屋重點大綱封面圖卡：無電梯與夜間停車、40年屋況與翻修預算、實價讀法與謄本權利查核", "width": 1080, "height": 1350, "creator": {"@id": "https://hehe700211.github.io/#person"}, "datePublished": "2026-12-30"}, {"@type": "ImageObject", "contentUrl": "https://hehe700211.github.io/gallery/img/hualien-comm-01-2026-12-30-slide-02.png", "url": "https://hehe700211.github.io/community/01.html", "name": "北昌嘉豐國宅看屋3大重點（第 2/4 張）", "caption": "吉安鄉北昌嘉豐國宅約41年無電梯中古國宅看屋重點大綱封面圖卡：無電梯與夜間停車、40年屋況與翻修預算、實價讀法與謄本權利查核（第 2/4 張看屋重點圖卡）", "width": 1080, "height": 1350, "creator": {"@id": "https://hehe700211.github.io/#person"}, "datePublished": "2026-12-30"}, {"@type": "ImageObject", "contentUrl": "https://hehe700211.github.io/gallery/img/hualien-comm-01-2026-12-30-slide-03.png", "url": "https://hehe700211.github.io/community/01.html", "name": "北昌嘉豐國宅看屋3大重點（第 3/4 張）", "caption": "吉安鄉北昌嘉豐國宅約41年無電梯中古國宅看屋重點大綱封面圖卡：無電梯與夜間停車、40年屋況與翻修預算、實價讀法與謄本權利查核（第 3/4 張看屋重點圖卡）", "width": 1080, "height": 1350, "creator": {"@id": "https://hehe700211.github.io/#person"}, "datePublished": "2026-12-30"}, {"@type": "ImageObject", "contentUrl": "https://hehe700211.github.io/gallery/img/hualien-comm-01-2026-12-30-slide-04.png", "url": "https://hehe700211.github.io/community/01.html", "name": "北昌嘉豐國宅看屋3大重點（第 4/4 張）", "caption": "吉安鄉北昌嘉豐國宅約41年無電梯中古國宅看屋重點大綱封面圖卡：無電梯與夜間停車、40年屋況與翻修預算、實價讀法與謄本權利查核（第 4/4 張看屋重點圖卡）", "width": 1080, "height": 1350, "creator": {"@id": "https://hehe700211.github.io/#person"}, "datePublished": "2026-12-30"}]}</script>
 </head>
 <body>
   <div class="app-shell">
@@ -708,6 +752,7 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
     </header>
 
     <main>
+      
       <section>
         <div class="sec-head">
           <div class="sec-head-top">
@@ -750,6 +795,57 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
           <div class="compare-row"><span class="compare-k">坪數參考</span><span class="compare-v">依權狀登記坪數為準</span></div>
         </div>
       </section>
+
+      
+      <section id="visual-cards">
+        <div class="sec-head">
+          <div class="sec-head-top">
+            <h2>看屋重點圖卡懶人包</h2>
+            <span class="sec-badge">4 張高清圖解</span>
+          </div>
+          <p class="sec-note">快速掃描「嘉豐國宅」現場看屋、實價讀法與謄本查核重點，適合帶看前存圖對照。</p>
+        </div>
+        
+            <div class="comm-gallery-wrap">
+              <div class="tag-row" style="margin-bottom:6px;"><span class="tag tag-pub">共 4 張重點圖卡</span><span class="tag tag-num">整理 2026-12-30</span></div>
+              <strong style="font-size:17px;color:var(--green-dark);display:block;margin-bottom:4px;">北昌嘉豐國宅看屋3大重點</strong>
+              <p style="margin:0;font-size:13.5px;color:var(--muted);">花蓮30大社區看屋大綱／#01 吉安北昌・嘉豐國宅｜點擊任一張圖卡即可放大查閱或長按收藏。</p>
+              <div class="comm-gallery-grid">
+                
+                <figure class="comm-gallery-fig">
+                  <a href="../gallery/img/hualien-comm-01-2026-12-30-slide-01.png" target="_blank" rel="noopener">
+                    <img src="../gallery/img/hualien-comm-01-2026-12-30-slide-01.png" alt="吉安鄉北昌嘉豐國宅約41年無電梯中古國宅看屋重點大綱封面圖卡：無電梯與夜間停車、40年屋況與翻修預算、實價讀法與謄本權利查核" width="1080" height="1350" loading="lazy">
+                  </a>
+                  <figcaption class="comm-gallery-cap">第 1/4 張・重點封面</figcaption>
+                </figure>
+                
+                <figure class="comm-gallery-fig">
+                  <a href="../gallery/img/hualien-comm-01-2026-12-30-slide-02.png" target="_blank" rel="noopener">
+                    <img src="../gallery/img/hualien-comm-01-2026-12-30-slide-02.png" alt="吉安鄉北昌嘉豐國宅約41年無電梯中古國宅看屋重點大綱封面圖卡：無電梯與夜間停車、40年屋況與翻修預算、實價讀法與謄本權利查核（第 2/4 張看屋重點圖卡）" width="1080" height="1350" loading="lazy">
+                  </a>
+                  <figcaption class="comm-gallery-cap">第 2/4 張・看屋圖解</figcaption>
+                </figure>
+                
+                <figure class="comm-gallery-fig">
+                  <a href="../gallery/img/hualien-comm-01-2026-12-30-slide-03.png" target="_blank" rel="noopener">
+                    <img src="../gallery/img/hualien-comm-01-2026-12-30-slide-03.png" alt="吉安鄉北昌嘉豐國宅約41年無電梯中古國宅看屋重點大綱封面圖卡：無電梯與夜間停車、40年屋況與翻修預算、實價讀法與謄本權利查核（第 3/4 張看屋重點圖卡）" width="1080" height="1350" loading="lazy">
+                  </a>
+                  <figcaption class="comm-gallery-cap">第 3/4 張・看屋圖解</figcaption>
+                </figure>
+                
+                <figure class="comm-gallery-fig">
+                  <a href="../gallery/img/hualien-comm-01-2026-12-30-slide-04.png" target="_blank" rel="noopener">
+                    <img src="../gallery/img/hualien-comm-01-2026-12-30-slide-04.png" alt="吉安鄉北昌嘉豐國宅約41年無電梯中古國宅看屋重點大綱封面圖卡：無電梯與夜間停車、40年屋況與翻修預算、實價讀法與謄本權利查核（第 4/4 張看屋重點圖卡）" width="1080" height="1350" loading="lazy">
+                  </a>
+                  <figcaption class="comm-gallery-cap">第 4/4 張・看屋圖解</figcaption>
+                </figure>
+                
+              </div>
+              <a class="btn btn-soft" href="../gallery/index.html">前往花蓮買房圖解圖庫看更多 →</a>
+            </div>
+            
+      </section>
+    
 
       <section>
         <div class="sec-head">
@@ -838,6 +934,8 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
   <ul class="footer-grid">
     <li><a href="https://hehe700211.github.io/compare/index.html">社區比一比</a></li>
     <li><a href="https://hehe700211.github.io/streets/index.html">路段學區行情</a></li>
+    <li><a href="https://hehe700211.github.io/gov-intel.html">花蓮建設情報</a></li>
+    <li><a href="https://hehe700211.github.io/faq.html">買賣常見問答</a></li>
     <li><a href="https://hehe700211.github.io/pdf/index.html">免費手冊 PDF</a></li>
     <li><a href="https://hehe700211.github.io/tools/index.html">免費試算工具</a></li>
     <li><a href="https://hehe700211.github.io/gallery/index.html">買房圖解圖庫</a></li>

@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>花蓮重大建設、都更重劃與房市法規一手官方情報｜有巢氏何承勲</title>
+  <meta name="description" content="自動彙整花蓮縣政府建設處、地政處、教育處、花蓮市公所與內政部最新重大建設、都市更新、重劃地價與住宅補助官方公告與原文連結，買房賣房掌握花蓮第一手政策動向。">
+  <link rel="canonical" href="https://hehe700211.github.io/gov-intel.html">
+  <style>
+:root {
+  --green: #0f5c4c;
+  --green-dark: #0a4236;
+  --green-soft: #e8f4f0;
+  --gold: #c98a2e;
+  --gold-dark: #9c6718;
+  --gold-soft: #fdf4e4;
+  --ink: #16221f;
+  --muted: #4f615c;
+  --bg: #eef3f1;
+  --surface: #f7f9f8;
+  --card: #ffffff;
+  --border: #d9e3df;
+  --radius: 16px;
+  --shadow: 0 4px 16px rgba(15, 92, 76, 0.08);
+  --shell-max: 560px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html {
+  scroll-behavior: smooth;
+  max-width: 100%;
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--bg);
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-decoration: none; }
+a:hover { text-decoration: none; }
+img { max-width: 100%; height: auto; display: block; }
+
+/* 手機優先置中 App 容器 */
+.app-shell {
+  width: 100%;
+  max-width: var(--shell-max);
+  margin: 0 auto;
+  min-height: 100vh;
+  background: var(--surface);
+  box-shadow: 0 0 28px rgba(10, 66, 54, 0.09);
+  padding-bottom: calc(92px + env(safe-area-inset-bottom, 0px));
+}
+
+/* 首屏精簡秒用 Header */
+.app-hero {
+  background: linear-gradient(155deg, var(--green-dark) 0%, var(--green) 72%, #17715d 100%);
+  color: #fff;
+  padding: 18px 16px 20px;
+  border-bottom: 4px solid var(--gold);
+}
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.brand-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f5c542 0%, #c98a2e 100%);
+  color: var(--green-dark);
+  font-weight: 900;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 2px solid rgba(255,255,255,0.88);
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+.brand-meta { min-width: 0; flex: 1; }
+.brand-kicker {
+  font-size: 13px;
+  color: #f6dfaa;
+  font-weight: 700;
+  margin: 0 0 2px;
+}
+.app-hero h1 {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.3;
+  font-weight: 800;
+  letter-spacing: -0.2px;
+}
+.hero-subline {
+  margin: 4px 0 0;
+  font-size: 13.5px;
+  color: #d9eee8;
+}
+
+/* 醒目大搜尋框（16px 防止 iOS 自動放大） */
+.search-box-wrap { position: relative; margin-bottom: 12px; }
+.search-input {
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 16px;
+  border: 2px solid rgba(255,255,255,0.25);
+  border-radius: 14px;
+  font-size: 16px;
+  color: var(--ink);
+  background: #ffffff;
+  outline: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.14);
+}
+.search-input:focus { border-color: #f5c542; }
+
+/* 快速入口 2x3 手機方塊網格 */
+.hub-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.hub-tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 62px;
+  padding: 10px 12px;
+  background: var(--card);
+  border: 1.5px solid var(--border);
+  border-left: 4px solid var(--green);
+  border-radius: 13px;
+  box-shadow: var(--shadow);
+  color: var(--ink);
+}
+.hub-tile.gold-accent { border-left-color: var(--gold); }
+.hub-tile strong { font-size: 15px; color: var(--green-dark); line-height: 1.25; }
+.hub-tile span { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+
+/* 大顆膠囊篩選鍵 */
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 12px;
+}
+.pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: #ffffff;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  flex: 1 1 auto;
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+.hero-pills .pill-btn {
+  background: rgba(255,255,255,0.14);
+  color: #ffffff;
+  border-color: rgba(255,255,255,0.32);
+}
+.hero-pills .pill-btn.active {
+  background: #f5c542;
+  color: var(--green-dark);
+  border-color: #f5c542;
+}
+.pill-btn.active {
+  background: var(--green);
+  color: #ffffff;
+  border-color: var(--green);
+}
+.pill-btn.gold-pill.active {
+  background: var(--gold);
+  color: #ffffff;
+  border-color: var(--gold);
+}
+
+/* 並排雙大 CTA */
+.dual-cta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.cta-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 56px;
+  padding: 10px 8px;
+  border-radius: 14px;
+  font-weight: 800;
+  font-size: 15px;
+  line-height: 1.25;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.16);
+}
+.cta-tile small {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 600;
+  opacity: 0.92;
+  margin-top: 2px;
+}
+.cta-buyer { background: #ffffff; color: var(--green-dark); border: 2px solid #d5ebe4; }
+.cta-owner { background: linear-gradient(135deg, #f5c542, #d4962e); color: #1a241f; }
+
+/* 主內容區 */
+main { padding: 20px 14px 12px; }
+section { margin-bottom: 32px; scroll-margin-top: 14px; }
+.sec-head { margin-bottom: 14px; }
+.sec-head-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.sec-head h2 {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.3;
+  color: var(--green-dark);
+  font-weight: 800;
+}
+.sec-badge {
+  display: inline-block;
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--gold-soft);
+  color: var(--gold-dark);
+  border: 1px solid #efd3a1;
+}
+.sec-note {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* 通用大卡片 */
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+  box-shadow: var(--shadow);
+  margin-bottom: 14px;
+}
+.card:last-child { margin-bottom: 0; }
+
+/* 2x2 手機 KPI 卡 */
+.kpi-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.kpi-box {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--green);
+  border-radius: 14px;
+  padding: 13px 12px;
+  box-shadow: var(--shadow);
+  min-width: 0;
+}
+.kpi-box.gold { border-top-color: var(--gold); }
+.kpi-k { font-size: 13px; color: var(--muted); font-weight: 600; }
+.kpi-v { font-size: 21px; font-weight: 900; color: var(--green-dark); margin: 3px 0 2px; line-height: 1.2; }
+.kpi-v small { font-size: 13px; font-weight: 700; color: var(--muted); }
+.kpi-s { font-size: 12.5px; color: var(--muted); }
+
+/* 生活圈中位數手機垂直長條 */
+.zbar-list { display: grid; gap: 12px; margin-top: 10px; }
+.zbar-item { display: grid; gap: 5px; }
+.zbar-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 15px; }
+.zbar-name { font-weight: 800; color: var(--ink); }
+.zbar-val { font-weight: 800; color: var(--green-dark); text-align: right; }
+.zbar-val small { font-size: 12.5px; font-weight: 600; color: var(--muted); }
+.zbar-track { height: 12px; background: #e8efec; border-radius: 999px; overflow: hidden; }
+.zbar-fill { height: 100%; background: linear-gradient(90deg, var(--green), #1b8c73); border-radius: 999px; }
+.zbar-fill.gold { background: linear-gradient(90deg, #b87a1e, #f0b748); }
+
+/* 單欄大字卡片 */
+.result-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: var(--muted);
+  font-weight: 600;
+}
+.c-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+  margin-bottom: 14px;
+  box-shadow: var(--shadow);
+}
+.c-card.published { border-left: 5px solid var(--gold); }
+.c-card.seller-card { border-left: 5px solid var(--gold); }
+.c-card.buyer-card { border-left: 5px solid var(--green); }
+.tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.tag-num { background: #edf1ef; color: var(--muted); }
+.tag-zone { background: var(--green-soft); color: var(--green-dark); }
+.tag-pub { background: var(--gold-soft); color: var(--gold-dark); border: 1px solid #efd3a1; }
+.tag-wait { background: #f0f3f2; color: #5f6f6a; }
+.tag-yes { background: #e3f5ec; color: #0c5942; }
+.tag-no { background: #fbece7; color: #9c381c; }
+.tag-part { background: var(--gold-soft); color: var(--gold-dark); }
+
+.c-name {
+  margin: 0 0 3px;
+  font-size: 19px;
+  line-height: 1.32;
+  font-weight: 900;
+  color: var(--ink);
+}
+.c-name a { color: inherit; }
+.c-type { margin: 0 0 10px; font-size: 14px; color: var(--muted); }
+
+.c-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  background: #f4f8f6;
+  border: 1px solid #e1eae6;
+  border-radius: 12px;
+  padding: 10px 6px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+.c-mk { display: block; font-size: 12px; color: var(--muted); font-weight: 600; }
+.c-mv { display: block; font-size: 15.5px; font-weight: 900; color: var(--green-dark); margin-top: 2px; }
+.c-range { font-size: 13.5px; color: var(--muted); margin: 0 0 12px; line-height: 1.5; }
+
+/* 清單卡片與 FAQ */
+.check-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.check-list li {
+  background: #f4f8f6;
+  border-left: 4px solid var(--green);
+  border-radius: 10px;
+  padding: 12px 13px;
+  font-size: 15px;
+  line-height: 1.58;
+}
+.check-list.gold li { border-left-color: var(--gold); background: #fdf9f0; }
+.faq-item {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 10px;
+}
+.faq-q { font-size: 16px; font-weight: 800; color: var(--green-dark); margin: 0 0 6px; }
+.faq-a { font-size: 15px; color: var(--ink); margin: 0; line-height: 1.6; }
+
+/* 大按鈕（>= 48px 高度） */
+.btn-stack { display: grid; gap: 8px; }
+.btn-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 15.5px;
+  font-weight: 800;
+  text-align: center;
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  transition: opacity 0.15s;
+}
+.btn:active { opacity: 0.85; }
+.btn-primary { background: var(--green); color: #ffffff; }
+.btn-gold { background: var(--gold); color: #ffffff; }
+.btn-soft { background: var(--green-soft); color: var(--green-dark); border-color: #cde3dc; }
+.btn-outline { background: #ffffff; color: var(--green); border-color: var(--green); }
+
+/* 司法院法拍手機垂直卡片 */
+.fc-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 15px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow);
+}
+.fc-summary { margin: 6px 0 10px; font-size: 15.5px; color: var(--ink); font-weight: 600; line-height: 1.55; }
+.fc-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #ebf0ee;
+}
+.fc-price { font-size: 17px; font-weight: 900; color: var(--green-dark); }
+.fc-price small { display: block; font-size: 12px; font-weight: 600; color: var(--muted); }
+.fc-link-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: var(--green-soft);
+  color: var(--green-dark);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+/* 市場統計列表 */
+.stat-list { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 8px; }
+.stat-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background: #f4f8f6;
+  border-radius: 10px;
+  font-size: 15px;
+}
+.stat-list strong { color: var(--green-dark); white-space: nowrap; }
+
+/* 工具單欄卡片 */
+.tool-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+  margin-bottom: 14px;
+  box-shadow: var(--shadow);
+}
+.tool-card h3 { margin: 8px 0 6px; font-size: 18px; color: var(--green-dark); line-height: 1.35; }
+.tool-card p { margin: 0 0 12px; font-size: 15px; color: var(--muted); }
+
+/* Podcast 卡片 */
+.podcast-card {
+  background: linear-gradient(155deg, #ffffff 0%, #f1f9f6 100%);
+  border: 1px solid #c9dfd8;
+  border-left: 5px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+.pod-head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.pod-cover {
+  width: 86px;
+  height: 86px;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 2px solid var(--gold);
+  flex-shrink: 0;
+  background: var(--green-dark);
+}
+.pod-title { margin: 0 0 4px; font-size: 18px; font-weight: 900; color: var(--green-dark); line-height: 1.3; }
+.pod-sub { margin: 0; font-size: 14px; color: var(--muted); }
+.ep-item {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+.ep-item h3 { margin: 6px 0; font-size: 17px; color: var(--green-dark); line-height: 1.4; }
+.ep-item p { margin: 0 0 10px; font-size: 14.5px; color: var(--muted); }
+.ep-item audio { width: 100%; height: 48px; margin: 6px 0 12px; }
+
+/* 頁尾 */
+footer {
+  background: var(--green-dark);
+  color: #e4f1ed;
+  padding: 24px 16px 28px;
+  border-top: 4px solid var(--gold);
+  margin-top: 10px;
+}
+footer h3 { margin: 0 0 8px; font-size: 16px; color: #f6d58f; }
+footer ul { list-style: none; padding: 0; margin: 0 0 18px; display: grid; gap: 8px; font-size: 15px; }
+footer .footer-grid { grid-template-columns: 1fr 1fr; gap: 8px 14px; }
+footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3px; }
+.disclaimer {
+  border-top: 1px solid rgba(255,255,255,0.2);
+  padding-top: 14px;
+  font-size: 13px;
+  color: #c7ddd6;
+  line-height: 1.65;
+}
+
+/* 底部固定 4 鍵大拇指導覽列 */
+.bottom-nav {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+  width: 100%;
+  max-width: var(--shell-max);
+  background: rgba(255, 255, 255, 0.97);
+  border-top: 1.5px solid var(--border);
+  box-shadow: 0 -4px 18px rgba(10, 66, 54, 0.12);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  z-index: 999;
+  padding: 6px 4px calc(6px + env(safe-area-inset-bottom, 0px));
+}
+.bnav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  padding: 4px 2px;
+  color: var(--green-dark);
+  font-size: 12.5px;
+  font-weight: 800;
+  border-radius: 10px;
+  gap: 2px;
+}
+.bnav-icon { font-size: 19px; line-height: 1.1; }
+.bnav-item.line-cta {
+  background: var(--green);
+  color: #ffffff;
+  margin: 0 4px;
+}
+
+/* 內頁底部固定雙 CTA */
+.bottom-cta-bar {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+  width: 100%;
+  max-width: var(--shell-max);
+  background: rgba(255, 255, 255, 0.97);
+  border-top: 1.5px solid var(--border);
+  box-shadow: 0 -4px 18px rgba(10, 66, 54, 0.12);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  z-index: 999;
+  padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
+}
+.back-btn-top {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.16);
+  border: 1.5px solid rgba(255,255,255,0.38);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+.compare-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #ebf0ee;
+  font-size: 15px;
+}
+.compare-row:last-child { border-bottom: none; padding-bottom: 0; }
+.compare-k { color: var(--muted); font-weight: 600; flex: 0 0 auto; }
+.compare-v { color: var(--ink); font-weight: 800; text-align: right; }
+
+/* 五大平台全站縫死官方入口模組（手機優先零溢位） */
+.platform-hub-card {
+  background: linear-gradient(155deg, #ffffff 0%, #f1f8f5 100%);
+  border: 1.5px solid #c5ddd4;
+  border-top: 4px solid var(--green);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+.platform-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.platform-btn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 66px;
+  padding: 10px 12px;
+  border-radius: 13px;
+  border: 1.5px solid var(--border);
+  background: #ffffff;
+  color: var(--ink);
+  box-shadow: 0 2px 8px rgba(15, 92, 76, 0.06);
+}
+.platform-btn strong {
+  font-size: 14.5px;
+  line-height: 1.25;
+  color: var(--green-dark);
+}
+.platform-btn span {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 3px;
+  line-height: 1.3;
+}
+.platform-btn.pf-spotify { border-left: 4px solid #1db954; background: #f2fbf5; }
+.platform-btn.pf-youtube { border-left: 4px solid #d92d20; background: #fff6f5; }
+.platform-btn.pf-fb { border-left: 4px solid #1877f2; background: #f3f8ff; }
+.platform-btn.pf-vocus { border-left: 4px solid #c98a2e; background: #fdf9ef; }
+
+.line-split-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+.line-split-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 14px;
+  border-radius: 13px;
+  border: 1.5px solid var(--border);
+}
+.line-split-card.buyer-split {
+  background: #e9f6f0;
+  border-color: #9fd1bd;
+  border-left: 5px solid #006837;
+}
+.line-split-card.seller-split {
+  background: #fef8e8;
+  border-color: #e6c67c;
+  border-left: 5px solid #c98a2e;
+}
+.line-split-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.line-split-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+.buyer-split .line-split-badge { background: #006837; color: #ffffff; }
+.seller-split .line-split-badge { background: #b87a1e; color: #ffffff; }
+.line-split-id { font-size: 16px; font-weight: 900; color: var(--green-dark); }
+.seller-split .line-split-id { color: #7a4d09; }
+.line-split-desc { font-size: 13.5px; color: var(--ink); line-height: 1.45; margin: 2px 0 6px; }
+
+/* 社區頁內嵌：看屋重點圖卡懶人包網格（手機優先零溢位） */
+.comm-gallery-wrap {
+  background: var(--card);
+  border: 1.5px solid #cde0d8;
+  border-top: 4px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 16px 14px;
+  box-shadow: var(--shadow);
+  margin-bottom: 14px;
+}
+.comm-gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 12px 0 14px;
+}
+.comm-gallery-fig {
+  margin: 0;
+  background: #f8fbfa;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.comm-gallery-fig a {
+  display: block;
+  overflow: hidden;
+}
+.comm-gallery-fig img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.comm-gallery-cap {
+  padding: 7px 9px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--green-dark);
+  background: #f2f8f5;
+  border-top: 1px solid #e2ece8;
+  line-height: 1.35;
+}
+</style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://hehe700211.github.io/#person", "name": "何承勲", "alternateName": "何承勳", "jobTitle": "不動產經紀營業員", "telephone": "+886-960-957-999", "worksFor": {"@type": "RealEstateAgent", "@id": "https://hehe700211.github.io/#agency"}, "sameAs": ["https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "https://vocus.cc/user/6b0bc522f516c90449d5cc71", "https://www.facebook.com/hualien.ai.agent/", "https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3", "https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb", "https://hualienho-home.blogspot.com/p/blog-page_38.html"]}, {"@type": "RealEstateAgent", "@id": "https://hehe700211.github.io/#agency", "name": "有巢氏房屋明星團隊｜何承勲", "alternateName": "有巢氏何承勳", "areaServed": ["花蓮市", "吉安鄉", "新城北埔"], "telephone": "+886-960-957-999", "url": "https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "sameAs": ["https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "https://www.facebook.com/hualien.ai.agent/", "https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3", "https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb"]}, {"@type": "CollectionPage", "name": "花蓮重大建設、重劃、都更與房市法規一手官方情報｜有巢氏何承勲", "description": "即時彙整花蓮縣政府建設處、地政處、教育處、花蓮市公所與內政部最新公開重大建設、都市更新、土地重劃、學區與住宅補貼官方公告。", "url": "https://hehe700211.github.io/gov-intel.html", "dateModified": "2026-12-23", "creator": {"@id": "https://hehe700211.github.io/#person"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "花蓮中古屋實價資料庫", "item": "https://hehe700211.github.io/"}, {"@type": "ListItem", "position": 2, "name": "花蓮政府建設與法規一手情報", "item": "https://hehe700211.github.io/gov-intel.html"}]}]}</script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-hero">
+      <a class="back-btn-top" href="./index.html">← 回花蓮實價資料庫首頁</a>
+      <div class="tag-row" style="margin-bottom:8px;">
+        <span class="tag tag-pub">官方一手公告</span>
+        <span class="tag tag-zone">共收錄 20 則</span>
+      </div>
+      <h1 style="font-size:22px;margin-bottom:8px;">花蓮重大建設與房市法規一手情報</h1>
+      <p class="hero-subline" style="font-size:14.5px;margin-bottom:14px;">直連花蓮縣政府局處、花蓮市公所與內政部公開公告，已自動聚焦花蓮市、吉安鄉與全縣通用住宅法規，更新時間 2026-12-23。</p>
+      <div class="search-box-wrap" style="margin-bottom:0;">
+        <input id="gov-search" class="search-input" type="search" placeholder="🔍 搜關鍵字（例：都更、租金補貼、停車場、地價）" aria-label="搜尋政府建設與法規公告">
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="sec-head">
+          <div class="sec-head-top">
+            <h2>最新政府公開公告列表</h2>
+            <span class="sec-badge">純官方來源直連</span>
+          </div>
+          <p class="sec-note">所有公告內容均以原政府機關網站最新發布為準，點擊下方按鈕可直接開啟官方原頁查核。</p>
+        </div>
+
+        <div class="pill-row" role="tablist" aria-label="情報分類">
+          <button type="button" class="pill-btn active" data-gov-cat="ALL">全部(20)</button><button type="button" class="pill-btn" data-gov-cat="住宅政策與稅賦補貼">住宅政策與稅賦補貼(2)</button><button type="button" class="pill-btn" data-gov-cat="道路交通與重大建設">道路交通與重大建設(10)</button><button type="button" class="pill-btn" data-gov-cat="都市計畫與重劃土地">都市計畫與重劃土地(5)</button><button type="button" class="pill-btn" data-gov-cat="都更危老與重建">都更危老與重建(3)</button>
+        </div>
+        <div class="result-bar">
+          <span id="gov-count">顯示 20 / 20 筆官方公告</span>
+          <span>依發布日新到舊</span>
+        </div>
+
+        <div id="gov-list">
+          
+            <article class="c-card buyer-card" data-gov-item-cat="都市計畫與重劃土地" data-gov-search="花蓮縣國土功能分區圖（草案）之公開展覽及公聽會 花蓮縣政府地政處（重劃／地價／國土） 都市計畫與重劃土地 國土功能分區 牽動區域容積開發、土地行情與未來建案推案量，具高參考價值。">
+              <div class="tag-row">
+                <span class="tag tag-pub">都市計畫與重劃土地</span>
+                <span class="tag tag-zone">2026-12-28</span>
+                <span class="tag tag-num">國土功能分區</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">花蓮縣國土功能分區圖（草案）之公開展覽及公聽會</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：花蓮縣政府地政處（重劃／地價／國土）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>牽動區域容積開發、土地行情與未來建案推案量，具高參考價值。</p>
+              <a class="btn btn-soft" href="https://la.hl.gov.tw/Detail_sp/739b4e73ba0e4de9be2ed5ad75cd3e27" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-gov-item-cat="都市計畫與重劃土地" data-gov-search="花蓮縣國土功能分區圖之報內政部審議版本，民眾可填寫意見表 花蓮縣政府地政處（重劃／地價／國土） 都市計畫與重劃土地 國土功能分區 牽動區域容積開發、土地行情與未來建案推案量，具高參考價值。">
+              <div class="tag-row">
+                <span class="tag tag-pub">都市計畫與重劃土地</span>
+                <span class="tag tag-zone">2026-12-28</span>
+                <span class="tag tag-num">國土功能分區</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">花蓮縣國土功能分區圖之報內政部審議版本，民眾可填寫意見表</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：花蓮縣政府地政處（重劃／地價／國土）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>牽動區域容積開發、土地行情與未來建案推案量，具高參考價值。</p>
+              <a class="btn btn-soft" href="https://la.hl.gov.tw/Detail_sp/efb81ced954b426ead3d8e2adef2501b" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-gov-item-cat="住宅政策與稅賦補貼" data-gov-search="116年度租金補貼元旦開放受理 減輕民眾租屋負擔 舊戶符合條件免重新申請 可同步上網查詢受理進度 內政部（重大政策與國土住宅公告） 住宅政策與稅賦補貼 租金補貼 直接影響買方貸款負擔、屋主持有稅負與交易合規規定。">
+              <div class="tag-row">
+                <span class="tag tag-pub">住宅政策與稅賦補貼</span>
+                <span class="tag tag-zone">2026-12-28</span>
+                <span class="tag tag-num">租金補貼</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">116年度租金補貼元旦開放受理 減輕民眾租屋負擔 舊戶符合條件免重新申請 可同步上網查詢受理進度</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：內政部（重大政策與國土住宅公告）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>直接影響買方貸款負擔、屋主持有稅負與交易合規規定。</p>
+              <a class="btn btn-soft" href="https://www.moi.gov.tw/News_Content.aspx?n=4&amp;s=344125" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-gov-item-cat="都市計畫與重劃土地" data-gov-search="免費申請「地籍異動即時通」，守護不動產權利更安心 花蓮縣政府地政處（重劃／地價／國土） 都市計畫與重劃土地 地籍 牽動區域容積開發、土地行情與未來建案推案量，具高參考價值。">
+              <div class="tag-row">
+                <span class="tag tag-pub">都市計畫與重劃土地</span>
+                <span class="tag tag-zone">2026-12-28</span>
+                <span class="tag tag-num">地籍</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">免費申請「地籍異動即時通」，守護不動產權利更安心</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：花蓮縣政府地政處（重劃／地價／國土）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>牽動區域容積開發、土地行情與未來建案推案量，具高參考價值。</p>
+              <a class="btn btn-soft" href="https://la.hl.gov.tw/Detail_sp/f9d5c1735d5f4af69898f17eb8caa47e" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-gov-item-cat="道路交通與重大建設" data-gov-search="實施「花蓮縣美崙溪口二級海岸保護區經營管理保護計畫」。 花蓮縣政府建設處（都計／都更／工程） 道路交通與重大建設 海岸保護 基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。">
+              <div class="tag-row">
+                <span class="tag tag-pub">道路交通與重大建設</span>
+                <span class="tag tag-zone">2026-12-24</span>
+                <span class="tag tag-num">海岸保護</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">實施「花蓮縣美崙溪口二級海岸保護區經營管理保護計畫」。</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：花蓮縣政府建設處（都計／都更／工程）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。</p>
+              <a class="btn btn-soft" href="https://pw.hl.gov.tw/Detail_sp/2d97063579df4432b88e8927332eafe5" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-gov-item-cat="都更危老與重建" data-gov-search="公告本府受理「0403花蓮震災受災戶自用住宅重建經費補助方案」及財團法人賑災基金會依該方案配合補助重建費用相關辦理方式，期限延長至116年6月30日止，請符合資格者依限申請。 花蓮縣政府建設處（都計／都更／工程） 都更危老與重建 住宅重建 影響老屋重建補助、街廓更新與中古屋供給結構，適合轉化為屋主與買方專題。">
+              <div class="tag-row">
+                <span class="tag tag-pub">都更危老與重建</span>
+                <span class="tag tag-zone">2026-12-23</span>
+                <span class="tag tag-num">住宅重建</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">公告本府受理「0403花蓮震災受災戶自用住宅重建經費補助方案」及財團法人賑災基金會依該方案配合補助重建費用相關辦理方式，期限延長至116年6月30日止，請符合資格者依限申請。</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：花蓮縣政府建設處（都計／都更／工程）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>影響老屋重建補助、街廓更新與中古屋供給結構，適合轉化為屋主與買方專題。</p>
+              <a class="btn btn-soft" href="https://pw.hl.gov.tw/Detail_sp/f9e116f0cb294ba38fbcc863ea982663" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-gov-item-cat="住宅政策與稅賦補貼" data-gov-search="2026-12-21 「不動產估價經驗認定標準」業經內政部於115年12月11日修正公布 花蓮縣政府地政處（重劃／地價／國土） 住宅政策與稅賦補貼 不動產估價 直接影響買方貸款負擔、屋主持有稅負與交易合規規定。">
+              <div class="tag-row">
+                <span class="tag tag-pub">住宅政策與稅賦補貼</span>
+                <span class="tag tag-zone">2026-12-21</span>
+                <span class="tag tag-num">不動產估價</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">2026-12-21 「不動產估價經驗認定標準」業經內政部於115年12月11日修正公布</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：花蓮縣政府地政處（重劃／地價／國土）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>直接影響買方貸款負擔、屋主持有稅負與交易合規規定。</p>
+              <a class="btn btn-soft" href="https://la.hl.gov.tw/Detail_sp/b485838a49544d16818a21b3a2fdba94" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-gov-item-cat="都市計畫與重劃土地" data-gov-search="2026-12-14 花蓮縣地價及標準地價評議委員會新任委員聘任儀式 花蓮縣政府地政處（重劃／地價／國土） 都市計畫與重劃土地 地價 牽動區域容積開發、土地行情與未來建案推案量，具高參考價值。">
+              <div class="tag-row">
+                <span class="tag tag-pub">都市計畫與重劃土地</span>
+                <span class="tag tag-zone">2026-12-14</span>
+                <span class="tag tag-num">地價</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">2026-12-14 花蓮縣地價及標準地價評議委員會新任委員聘任儀式</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：花蓮縣政府地政處（重劃／地價／國土）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>牽動區域容積開發、土地行情與未來建案推案量，具高參考價值。</p>
+              <a class="btn btn-soft" href="https://la.hl.gov.tw/Detail_sp/09805c92d8f741a79ee0ddd4599bc017" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-gov-item-cat="都更危老與重建" data-gov-search="公告公開展覽花蓮縣花蓮市北濱段1355地號1筆土地都市更新會擔任實施者擬具之「擬訂花蓮縣花蓮市北濱段1355地號1筆土地都市更新事業計畫及權利變換計畫案」書圖，並訂於民國115年12月10日舉辦本案公聽會。 花蓮縣政府建設處（都計／都更／工程） 都更危老與重建 都市更新 影響老屋重建補助、街廓更新與中古屋供給結構，適合轉化為屋主與買方專題。">
+              <div class="tag-row">
+                <span class="tag tag-pub">都更危老與重建</span>
+                <span class="tag tag-zone">2026-11-30</span>
+                <span class="tag tag-num">都市更新</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">公告公開展覽花蓮縣花蓮市北濱段1355地號1筆土地都市更新會擔任實施者擬具之「擬訂花蓮縣花蓮市北濱段1355地號1筆土地都市更新事業計畫及權利變換計畫案」書圖，並訂於民國115年12月10日舉辦本案公聽會。</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：花蓮縣政府建設處（都計／都更／工程）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>影響老屋重建補助、街廓更新與中古屋供給結構，適合轉化為屋主與買方專題。</p>
+              <a class="btn btn-soft" href="https://pw.hl.gov.tw/Detail_sp/c038ca87600c4dc2a151f3c0722b7761" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-gov-item-cat="都更危老與重建" data-gov-search="公告核定國家住宅及都市更新中心為實施者擬具之「擬訂花蓮縣花蓮市北濱段1341地號(部分)1筆土地都市更新事業計畫及權利變換計畫案」計畫書圖，並自民國115年11月30日零時起生效。 花蓮縣政府建設處（都計／都更／工程） 都更危老與重建 都市更新 影響老屋重建補助、街廓更新與中古屋供給結構，適合轉化為屋主與買方專題。">
+              <div class="tag-row">
+                <span class="tag tag-pub">都更危老與重建</span>
+                <span class="tag tag-zone">2026-11-27</span>
+                <span class="tag tag-num">都市更新</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">公告核定國家住宅及都市更新中心為實施者擬具之「擬訂花蓮縣花蓮市北濱段1341地號(部分)1筆土地都市更新事業計畫及權利變換計畫案」計畫書圖，並自民國115年11月30日零時起生效。</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：花蓮縣政府建設處（都計／都更／工程）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>影響老屋重建補助、街廓更新與中古屋供給結構，適合轉化為屋主與買方專題。</p>
+              <a class="btn btn-soft" href="https://pw.hl.gov.tw/Detail_sp/3dd595137d364051bbd66e491d0a2b04" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-gov-item-cat="都市計畫與重劃土地" data-gov-search="公告本縣115年度「都市計畫私有公共設施保留地與公有非 公用土地交換案開標決標優先順位結果」。 花蓮縣政府建設處（都計／都更／工程） 都市計畫與重劃土地 都市計畫、公共設施保留地、土地交換 牽動區域容積開發、土地行情與未來建案推案量，具高參考價值。">
+              <div class="tag-row">
+                <span class="tag tag-pub">都市計畫與重劃土地</span>
+                <span class="tag tag-zone">2026-11-18</span>
+                <span class="tag tag-num">都市計畫</span><span class="tag tag-num">公共設施保留地</span><span class="tag tag-num">土地交換</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">公告本縣115年度「都市計畫私有公共設施保留地與公有非 公用土地交換案開標決標優先順位結果」。</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：花蓮縣政府建設處（都計／都更／工程）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>牽動區域容積開發、土地行情與未來建案推案量，具高參考價值。</p>
+              <a class="btn btn-soft" href="https://pw.hl.gov.tw/Detail_sp/30968137589e412e9ce22244516a74cd" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-gov-item-cat="道路交通與重大建設" data-gov-search="114年度花蓮市平面停車場(中央路、忠孝、中山路平面停車場)委外經營管理案決標公告 花蓮市公所（招租變賣與工程標案） 道路交通與重大建設 平面停車場、決標公告 基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。">
+              <div class="tag-row">
+                <span class="tag tag-pub">道路交通與重大建設</span>
+                <span class="tag tag-zone">2025-08-03</span>
+                <span class="tag tag-num">平面停車場</span><span class="tag tag-num">決標公告</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">114年度花蓮市平面停車場(中央路、忠孝、中山路平面停車場)委外經營管理案決標公告</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：花蓮市公所（招租變賣與工程標案）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。</p>
+              <a class="btn btn-soft" href="https://www.hualien.gov.tw/news/ZSnMeip4RKbn" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-gov-item-cat="道路交通與重大建設" data-gov-search="114年度花蓮市平面停車場(中央路、忠孝、中山路平面停車場)委外經營管理案 花蓮市公所（招租變賣與工程標案） 道路交通與重大建設 平面停車場 基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。">
+              <div class="tag-row">
+                <span class="tag tag-pub">道路交通與重大建設</span>
+                <span class="tag tag-zone">2025-07-07</span>
+                <span class="tag tag-num">平面停車場</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">114年度花蓮市平面停車場(中央路、忠孝、中山路平面停車場)委外經營管理案</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：花蓮市公所（招租變賣與工程標案）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。</p>
+              <a class="btn btn-soft" href="https://www.hualien.gov.tw/news/fG1OUUZIG9By" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-gov-item-cat="道路交通與重大建設" data-gov-search="花蓮市國防里林森段801-6地號等7筆土地平面停車場委外經營管理案決標公告 花蓮市公所（招租變賣與工程標案） 道路交通與重大建設 平面停車場、決標公告 基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。">
+              <div class="tag-row">
+                <span class="tag tag-pub">道路交通與重大建設</span>
+                <span class="tag tag-zone">2023-09-26</span>
+                <span class="tag tag-num">平面停車場</span><span class="tag tag-num">決標公告</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">花蓮市國防里林森段801-6地號等7筆土地平面停車場委外經營管理案決標公告</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：花蓮市公所（招租變賣與工程標案）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。</p>
+              <a class="btn btn-soft" href="https://www.hualien.gov.tw/news/uE674iLZVPZc" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-gov-item-cat="道路交通與重大建設" data-gov-search="花蓮市國風段432-6、432-7地號2筆土地平面停車場委託經營管理決標公告 花蓮市公所（招租變賣與工程標案） 道路交通與重大建設 平面停車場、決標公告、委託經營管理 基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。">
+              <div class="tag-row">
+                <span class="tag tag-pub">道路交通與重大建設</span>
+                <span class="tag tag-zone">2023-09-26</span>
+                <span class="tag tag-num">平面停車場</span><span class="tag tag-num">決標公告</span><span class="tag tag-num">委託經營管理</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">花蓮市國風段432-6、432-7地號2筆土地平面停車場委託經營管理決標公告</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：花蓮市公所（招租變賣與工程標案）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。</p>
+              <a class="btn btn-soft" href="https://www.hualien.gov.tw/news/IYec8YDalYbB" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-gov-item-cat="道路交通與重大建設" data-gov-search="第一次更正公告「花蓮市林森段801-6等7筆地號平面停車場委託經營管理」案 花蓮市公所（招租變賣與工程標案） 道路交通與重大建設 平面停車場、委託經營管理 基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。">
+              <div class="tag-row">
+                <span class="tag tag-pub">道路交通與重大建設</span>
+                <span class="tag tag-zone">2023-09-13</span>
+                <span class="tag tag-num">平面停車場</span><span class="tag tag-num">委託經營管理</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">第一次更正公告「花蓮市林森段801-6等7筆地號平面停車場委託經營管理」案</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：花蓮市公所（招租變賣與工程標案）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。</p>
+              <a class="btn btn-soft" href="https://www.hualien.gov.tw/news/BKsA8WRNxaWi" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-gov-item-cat="道路交通與重大建設" data-gov-search="第一次更正公告「花蓮市國風段432-6、432-7地號2筆土地平面停車場委託經營管理」案 花蓮市公所（招租變賣與工程標案） 道路交通與重大建設 平面停車場、委託經營管理 基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。">
+              <div class="tag-row">
+                <span class="tag tag-pub">道路交通與重大建設</span>
+                <span class="tag tag-zone">2023-09-13</span>
+                <span class="tag tag-num">平面停車場</span><span class="tag tag-num">委託經營管理</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">第一次更正公告「花蓮市國風段432-6、432-7地號2筆土地平面停車場委託經營管理」案</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：花蓮市公所（招租變賣與工程標案）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。</p>
+              <a class="btn btn-soft" href="https://www.hualien.gov.tw/news/YMrVZcJNnirO" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-gov-item-cat="道路交通與重大建設" data-gov-search="第一次更正公告「花蓮市國風段432-6、432-7地號2筆土地平面停車場委託經營管理」案 花蓮市公所（招租變賣與工程標案） 道路交通與重大建設 平面停車場、委託經營管理 基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。">
+              <div class="tag-row">
+                <span class="tag tag-pub">道路交通與重大建設</span>
+                <span class="tag tag-zone">2023-09-13</span>
+                <span class="tag tag-num">平面停車場</span><span class="tag tag-num">委託經營管理</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">第一次更正公告「花蓮市國風段432-6、432-7地號2筆土地平面停車場委託經營管理」案</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：花蓮市公所（招租變賣與工程標案）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。</p>
+              <a class="btn btn-soft" href="https://www.hualien.gov.tw/news/wl3U2Im5Wx2O" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-gov-item-cat="道路交通與重大建設" data-gov-search="花蓮市國風段432-6、432-7地號2筆土地平面停車場委託經營管理案 花蓮市公所（招租變賣與工程標案） 道路交通與重大建設 平面停車場、委託經營管理 基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。">
+              <div class="tag-row">
+                <span class="tag tag-pub">道路交通與重大建設</span>
+                <span class="tag tag-zone">2023-09-11</span>
+                <span class="tag tag-num">平面停車場</span><span class="tag tag-num">委託經營管理</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">花蓮市國風段432-6、432-7地號2筆土地平面停車場委託經營管理案</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：花蓮市公所（招租變賣與工程標案）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。</p>
+              <a class="btn btn-soft" href="https://www.hualien.gov.tw/news/r1G2tlf4Y57Z" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-gov-item-cat="道路交通與重大建設" data-gov-search="花蓮市林森段801-6等7筆地號平面停車場委託經營管理案 花蓮市公所（招租變賣與工程標案） 道路交通與重大建設 平面停車場、委託經營管理 基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。">
+              <div class="tag-row">
+                <span class="tag tag-pub">道路交通與重大建設</span>
+                <span class="tag tag-zone">2023-09-11</span>
+                <span class="tag tag-num">平面停車場</span><span class="tag tag-num">委託經營管理</span>
+              </div>
+              <h2 class="c-name" style="font-size:18px;margin-bottom:6px;">花蓮市林森段801-6等7筆地號平面停車場委託經營管理案</h2>
+              <p class="c-type" style="margin-bottom:8px;">來源機關：花蓮市公所（招租變賣與工程標案）</p>
+              <p class="c-range" style="margin-bottom:12px;"><strong>房市觀察：</strong>基礎交通、排水或公共停車改善直接影響周邊生活機能與自住指名度。</p>
+              <a class="btn btn-soft" href="https://www.hualien.gov.tw/news/k22V4Gfc9xZR" target="_blank" rel="noopener">前往政府官方原公告 →</a>
+            </article>
+            
+        </div>
+      </section>
+
+      <section>
+        <div class="card">
+          <strong style="color:var(--green-dark);display:block;margin-bottom:8px;">想對照這些政策對周邊房價與貸款的影響？</strong>
+          <div class="btn-stack">
+            <a class="btn btn-primary" href="./index.html#communities">查花蓮熱門社區實價行情 →</a>
+            <a class="btn btn-gold" href="./faq.html">看花蓮買賣屋 15 大常見問答 FAQ →</a>
+            <a class="btn btn-outline" href="./tools/index.html">開啟免費買賣試算工具 →</a>
+          </div>
+        </div>
+      </section>
+
+      
+<section id="platforms" aria-label="追蹤影音與買賣聯繫">
+  <div class="sec-head">
+    <div class="sec-head-top">
+      <h2>追蹤影音與買賣聯繫</h2>
+    </div>
+  </div>
+  <div class="platform-hub-card">
+    <div class="platform-grid">
+      <a class="platform-btn pf-fb" href="https://www.facebook.com/hualien.ai.agent/" target="_blank" rel="noopener">
+        <strong>📘 FB 粉絲專頁</strong>
+        <span>每週花蓮房市週報</span>
+      </a>
+      <a class="platform-btn pf-spotify" href="https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb" target="_blank" rel="noopener">
+        <strong>🎧 Spotify Podcast</strong>
+        <span>3 分鐘通勤聽避雷</span>
+      </a>
+      <a class="platform-btn pf-youtube" href="https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3" target="_blank" rel="noopener">
+        <strong>▶️ YouTube 頻道</strong>
+        <span>中古屋實拍解說</span>
+      </a>
+      <a class="platform-btn pf-vocus" href="https://vocus.cc/salon/6b0bc522f516c90449d5cc74" target="_blank" rel="noopener">
+        <strong>📚 看完整攻略</strong>
+        <span>社區評測深度專欄</span>
+      </a>
+    </div>
+
+    <div class="line-split-grid">
+      <div class="line-split-card buyer-split">
+        <div class="line-split-head">
+          <span class="line-split-badge">買方專用</span>
+          <span class="line-split-id">@my666</span>
+        </div>
+        <p class="line-split-desc">私訊「<strong>看屋清單</strong>」免費領 36 項中古屋檢核表。</p>
+        <a class="btn btn-primary" href="https://line.me/R/ti/p/@my666" target="_blank" rel="noopener">加買方 LINE @my666 →</a>
+      </div>
+
+      <div class="line-split-card seller-split">
+        <div class="line-split-head">
+          <span class="line-split-badge">屋主專用</span>
+          <span class="line-split-id">@232wstdi</span>
+        </div>
+        <p class="line-split-desc">免費查街廓實價、賣屋實拿與換屋試算。</p>
+        <div class="btn-row-2">
+          <a class="btn btn-gold" href="https://line.me/R/ti/p/@232wstdi" target="_blank" rel="noopener">屋主 LINE @232wstdi →</a>
+          <a class="btn btn-outline" href="tel:0960957999">直撥 0960-957-999</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    </main>
+
+    
+<footer>
+  <h3>快速連結</h3>
+  <ul class="footer-grid">
+    <li><a href="https://hehe700211.github.io/compare/index.html">社區比一比</a></li>
+    <li><a href="https://hehe700211.github.io/streets/index.html">路段學區行情</a></li>
+    <li><a href="https://hehe700211.github.io/gov-intel.html">花蓮建設情報</a></li>
+    <li><a href="https://hehe700211.github.io/faq.html">買賣常見問答</a></li>
+    <li><a href="https://hehe700211.github.io/pdf/index.html">免費手冊 PDF</a></li>
+    <li><a href="https://hehe700211.github.io/tools/index.html">免費試算工具</a></li>
+    <li><a href="https://hehe700211.github.io/gallery/index.html">買房圖解圖庫</a></li>
+    <li><a href="https://vocus.cc/salon/6b0bc522f516c90449d5cc74" target="_blank" rel="noopener">完整攻略專欄</a></li>
+  </ul>
+
+  <h3>一對一聯繫</h3>
+  <ul>
+    <li>買方 LINE：<a href="https://line.me/R/ti/p/@my666" target="_blank" rel="noopener"><strong>@my666</strong></a>（私訊「看屋清單」）</li>
+    <li>屋主 LINE：<a href="https://line.me/R/ti/p/@232wstdi" target="_blank" rel="noopener"><strong>@232wstdi</strong></a></li>
+    <li>服務專線：<a href="tel:0960957999"><strong>0960-957-999</strong></a></li>
+  </ul>
+
+  <div class="disclaimer">
+    資料來源：內政部實價登錄與司法院公告（花蓮市、吉安鄉、新城北埔），屬公開統計資訊，非個別物件銷售廣告。更新：2026-12-23。
+  </div>
+</footer>
+
+  </div>
+  <div class="bottom-cta-bar">
+    <a class="btn btn-primary" href="https://line.me/R/ti/p/@my666" target="_blank" rel="noopener">買方 LINE @my666</a>
+    <a class="btn btn-gold" href="https://line.me/R/ti/p/@232wstdi" target="_blank" rel="noopener">屋主 LINE @232wstdi</a>
+  </div>
+  <script>
+(function() {
+  var btns = document.querySelectorAll('[data-gov-cat]');
+  var inp = document.getElementById('gov-search');
+  var cards = document.querySelectorAll('[data-gov-item-cat]');
+  var cntEl = document.getElementById('gov-count');
+  var activeCat = 'ALL';
+  function applyFilter() {
+    var q = (inp ? inp.value : '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c) {
+      var catOk = (activeCat === 'ALL') || ((c.getAttribute('data-gov-item-cat') || '') === activeCat);
+      var qOk = (!q) || ((c.getAttribute('data-gov-search') || '').indexOf(q) !== -1);
+      var ok = catOk && qOk;
+      c.style.display = ok ? '' : 'none';
+      if (ok) shown += 1;
+    });
+    if (cntEl) cntEl.textContent = '顯示 ' + shown + ' / ' + cards.length + ' 筆官方公告';
+  }
+  btns.forEach(function(b) {
+    b.addEventListener('click', function() {
+      activeCat = b.getAttribute('data-gov-cat') || 'ALL';
+      btns.forEach(function(x) { x.classList.remove('active'); });
+      b.classList.add('active');
+      applyFilter();
+    });
+  });
+  if (inp) inp.addEventListener('input', applyFilter);
+  applyFilter();
+})();
+</script>
+</body>
+</html>

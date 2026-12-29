@@ -688,6 +688,50 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
 .line-split-id { font-size: 16px; font-weight: 900; color: var(--green-dark); }
 .seller-split .line-split-id { color: #7a4d09; }
 .line-split-desc { font-size: 13.5px; color: var(--ink); line-height: 1.45; margin: 2px 0 6px; }
+
+/* 社區頁內嵌：看屋重點圖卡懶人包網格（手機優先零溢位） */
+.comm-gallery-wrap {
+  background: var(--card);
+  border: 1.5px solid #cde0d8;
+  border-top: 4px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 16px 14px;
+  box-shadow: var(--shadow);
+  margin-bottom: 14px;
+}
+.comm-gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 12px 0 14px;
+}
+.comm-gallery-fig {
+  margin: 0;
+  background: #f8fbfa;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.comm-gallery-fig a {
+  display: block;
+  overflow: hidden;
+}
+.comm-gallery-fig img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.comm-gallery-cap {
+  padding: 7px 9px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--green-dark);
+  background: #f2f8f5;
+  border-top: 1px solid #e2ece8;
+  line-height: 1.35;
+}
 </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://hehe700211.github.io/#person", "name": "何承勲", "alternateName": "何承勳", "jobTitle": "不動產經紀營業員", "telephone": "+886-960-957-999", "worksFor": {"@type": "RealEstateAgent", "@id": "https://hehe700211.github.io/#agency"}, "sameAs": ["https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "https://vocus.cc/user/6b0bc522f516c90449d5cc71", "https://www.facebook.com/hualien.ai.agent/", "https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3", "https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb", "https://hualienho-home.blogspot.com/p/blog-page_38.html"]}, {"@type": "RealEstateAgent", "@id": "https://hehe700211.github.io/#agency", "name": "有巢氏房屋明星團隊｜何承勲", "alternateName": "有巢氏何承勳", "areaServed": ["花蓮市", "吉安鄉", "新城北埔"], "telephone": "+886-960-957-999", "url": "https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "sameAs": ["https://vocus.cc/salon/6b0bc522f516c90449d5cc74", "https://www.facebook.com/hualien.ai.agent/", "https://www.youtube.com/@%E8%B2%B7%E8%B3%A3%E6%89%BE%E4%BD%95%E6%89%BF%E5%8B%B3", "https://open.spotify.com/show/0LMsBc6V6SPpj8f3aAouUb"]}, {"@type": "Dataset", "@id": "https://hehe700211.github.io/#dataset", "name": "花蓮市・吉安鄉中古屋社區實價與避雷資料庫", "description": "彙整內政部不動產交易實價查詢服務網開放資料共 1158 筆花蓮有效住宅交易，提供社區實價速查、生活圈與社區比一比、路段與學區行情、圖解圖庫、免費精裝 PDF 手冊與互動試算工具。", "dateModified": "2026-12-23", "spatialCoverage": "台灣花蓮縣花蓮市、吉安鄉", "creator": {"@id": "https://hehe700211.github.io/#person"}, "license": "https://data.gov.tw/license", "isAccessibleForFree": true}]}</script>
 </head>
@@ -743,6 +787,14 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
             <strong>🗺️ 路段學區行情</strong>
             <span>核心路段與學區</span>
           </a>
+          <a class="hub-tile" href="gov-intel.html">
+            <strong>🏛️ 政府建設情報</strong>
+            <span>20 則官方公告</span>
+          </a>
+          <a class="hub-tile gold-accent" href="faq.html">
+            <strong>❓ 買賣常見問答</strong>
+            <span>15 題實務 FAQ</span>
+          </a>
           <a class="hub-tile" href="pdf/index.html">
             <strong>📘 免費手冊</strong>
             <span>4 本買賣避雷 PDF</span>
@@ -757,6 +809,215 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
           </a>
         </div>
       </section>
+
+      
+      <section id="record-high">
+        <div class="sec-head">
+          <div class="sec-head-top">
+            <h2>近期同社區實價創高價／熱銷速報</h2>
+            <span class="sec-badge">創高 4 筆・共 12 筆</span>
+          </div>
+          <p class="sec-note">依內政部不動產交易實價查詢服務網開放資料自動比對（已排除親友特殊交易，採去識別化區段統計，僅供行情研究參考）</p>
+        </div>
+
+        <div id="rh-list">
+          
+            <article class="c-card seller-card" data-rh-idx="0">
+              <div class="tag-row">
+                <span class="tag tag-pub">單價創近一年新高＋近60天成交4戶</span>
+                <span class="tag tag-zone">北昌</span>
+                
+              </div>
+              <h3 class="c-name">中華路二段周邊大樓華廈</h3>
+              <div class="c-metrics">
+                <div><span class="c-mk">近一年最高單價</span><span class="c-mv">29.90 萬</span></div>
+                <div><span class="c-mk">近一年中位單價</span><span class="c-mv">27.88 萬</span></div>
+                <div><span class="c-mk">近60天／年樣本</span><span class="c-mv">4 / 4 筆</span></div>
+              </div>
+              <p class="c-range">中位總價約 687.5 萬元・最新交易月 2026-10（內政部同路段同屋型彙整（中華路二段／大樓華廈））</p>
+              <a class="btn btn-soft" href="community/92.html">看「中華路二段周邊大樓華廈」實價詳頁 →</a>
+            </article>
+            
+            <article class="c-card seller-card" data-rh-idx="1">
+              <div class="tag-row">
+                <span class="tag tag-pub">單價創近一年新高</span>
+                <span class="tag tag-zone">花蓮市區</span>
+                <span class="tag tag-pub">較前期高點 +56.1%</span>
+              </div>
+              <h3 class="c-name">國民八街周邊大樓華廈</h3>
+              <div class="c-metrics">
+                <div><span class="c-mk">近一年最高單價</span><span class="c-mv">22.49 萬</span></div>
+                <div><span class="c-mk">近一年中位單價</span><span class="c-mv">14.41 萬</span></div>
+                <div><span class="c-mk">近60天／年樣本</span><span class="c-mv">1 / 3 筆</span></div>
+              </div>
+              <p class="c-range">中位總價約 475.0 萬元・最新交易月 2026-10（內政部同路段同屋型彙整（國民八街／大樓華廈））</p>
+              <a class="btn btn-soft" href="community/106.html">看「國民八街周邊大樓華廈」實價詳頁 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-rh-idx="2">
+              <div class="tag-row">
+                <span class="tag tag-yes">近60天成交4戶</span>
+                <span class="tag tag-zone">美崙</span>
+                
+              </div>
+              <h3 class="c-name">美崙中古華廈生活圈</h3>
+              <div class="c-metrics">
+                <div><span class="c-mk">近一年最高單價</span><span class="c-mv">34.16 萬</span></div>
+                <div><span class="c-mk">近一年中位單價</span><span class="c-mv">17.87 萬</span></div>
+                <div><span class="c-mk">近60天／年樣本</span><span class="c-mv">4 / 51 筆</span></div>
+              </div>
+              <p class="c-range">中位總價約 630.0 萬元・最新交易月 2026-10（內政部去識別化區段比對（中美/中興/民權/民生））</p>
+              <a class="btn btn-soft" href="community/30.html">看「美崙中古華廈生活圈」實價詳頁 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-rh-idx="3">
+              <div class="tag-row">
+                <span class="tag tag-yes">近60天成交4戶</span>
+                <span class="tag tag-zone">美崙</span>
+                
+              </div>
+              <h3 class="c-name">都市休閒家</h3>
+              <div class="c-metrics">
+                <div><span class="c-mk">近一年最高單價</span><span class="c-mv">34.16 萬</span></div>
+                <div><span class="c-mk">近一年中位單價</span><span class="c-mv">17.77 萬</span></div>
+                <div><span class="c-mk">近60天／年樣本</span><span class="c-mv">4 / 23 筆</span></div>
+              </div>
+              <p class="c-range">中位總價約 660.0 萬元・最新交易月 2026-10（內政部去識別化區段比對（中美路/中興路/民權/民生路））</p>
+              <a class="btn btn-soft" href="community/05.html">看「都市休閒家」實價詳頁 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-rh-idx="4">
+              <div class="tag-row">
+                <span class="tag tag-yes">近60天成交3戶</span>
+                <span class="tag tag-zone">美崙</span>
+                
+              </div>
+              <h3 class="c-name">美崙新境</h3>
+              <div class="c-metrics">
+                <div><span class="c-mk">近一年最高單價</span><span class="c-mv">31.53 萬</span></div>
+                <div><span class="c-mk">近一年中位單價</span><span class="c-mv">18.80 萬</span></div>
+                <div><span class="c-mk">近60天／年樣本</span><span class="c-mv">3 / 23 筆</span></div>
+              </div>
+              <p class="c-range">中位總價約 660.0 萬元・最新交易月 2026-10（內政部去識別化區段比對（民享/民德/中美路/中興路））</p>
+              <a class="btn btn-soft" href="community/08.html">看「美崙新境」實價詳頁 →</a>
+            </article>
+            
+            <article class="c-card seller-card" data-rh-idx="5">
+              <div class="tag-row">
+                <span class="tag tag-pub">單價創近一年新高</span>
+                <span class="tag tag-zone">美崙</span>
+                <span class="tag tag-pub">較前期高點 +29.8%</span>
+              </div>
+              <h3 class="c-name">中美十三街周邊大樓華廈</h3>
+              <div class="c-metrics">
+                <div><span class="c-mk">近一年最高單價</span><span class="c-mv">24.52 萬</span></div>
+                <div><span class="c-mk">近一年中位單價</span><span class="c-mv">16.67 萬</span></div>
+                <div><span class="c-mk">近60天／年樣本</span><span class="c-mv">0 / 7 筆</span></div>
+              </div>
+              <p class="c-range">中位總價約 250.0 萬元・最新交易月 2026-08（內政部同路段同屋型彙整（中美十三街／大樓華廈））</p>
+              <a class="btn btn-soft" href="community/59.html">看「中美十三街周邊大樓華廈」實價詳頁 →</a>
+            </article>
+            
+            <article class="c-card seller-card" data-rh-idx="6">
+              <div class="tag-row">
+                <span class="tag tag-pub">單價創近一年新高</span>
+                <span class="tag tag-zone">花蓮市區</span>
+                <span class="tag tag-pub">較前期高點 +12.1%</span>
+              </div>
+              <h3 class="c-name">德安一街周邊透天厝</h3>
+              <div class="c-metrics">
+                <div><span class="c-mk">近一年最高單價</span><span class="c-mv">20.91 萬</span></div>
+                <div><span class="c-mk">近一年中位單價</span><span class="c-mv">18.65 萬</span></div>
+                <div><span class="c-mk">近60天／年樣本</span><span class="c-mv">1 / 3 筆</span></div>
+              </div>
+              <p class="c-range">中位總價約 600.0 萬元・最新交易月 2026-11（內政部同路段同屋型彙整（德安一街／透天厝））</p>
+              <a class="btn btn-outline" href="tools/realprice-card.html">一鍵查周邊實價區間 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-rh-idx="7">
+              <div class="tag-row">
+                <span class="tag tag-yes">近60天成交2戶</span>
+                <span class="tag tag-zone">美崙</span>
+                
+              </div>
+              <h3 class="c-name">早安美崙大廈</h3>
+              <div class="c-metrics">
+                <div><span class="c-mk">近一年最高單價</span><span class="c-mv">34.16 萬</span></div>
+                <div><span class="c-mk">近一年中位單價</span><span class="c-mv">18.80 萬</span></div>
+                <div><span class="c-mk">近60天／年樣本</span><span class="c-mv">2 / 21 筆</span></div>
+              </div>
+              <p class="c-range">中位總價約 660.0 萬元・最新交易月 2026-10（內政部去識別化區段比對（民德/民權/中美路/府前路））</p>
+              <a class="btn btn-soft" href="community/03.html">看「早安美崙大廈」實價詳頁 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-rh-idx="8">
+              <div class="tag-row">
+                <span class="tag tag-yes">近60天成交2戶</span>
+                <span class="tag tag-zone">美崙</span>
+                
+              </div>
+              <h3 class="c-name">美崙皇家</h3>
+              <div class="c-metrics">
+                <div><span class="c-mk">近一年最高單價</span><span class="c-mv">34.16 萬</span></div>
+                <div><span class="c-mk">近一年中位單價</span><span class="c-mv">17.87 萬</span></div>
+                <div><span class="c-mk">近60天／年樣本</span><span class="c-mv">2 / 17 筆</span></div>
+              </div>
+              <p class="c-range">中位總價約 660.0 萬元・最新交易月 2026-10（內政部去識別化區段比對（民權/中美路/化道路/球崙））</p>
+              <a class="btn btn-soft" href="community/11.html">看「美崙皇家」實價詳頁 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-rh-idx="9">
+              <div class="tag-row">
+                <span class="tag tag-yes">近60天成交2戶</span>
+                <span class="tag tag-zone">美崙</span>
+                
+              </div>
+              <h3 class="c-name">美崙凱悅</h3>
+              <div class="c-metrics">
+                <div><span class="c-mk">近一年最高單價</span><span class="c-mv">34.16 萬</span></div>
+                <div><span class="c-mk">近一年中位單價</span><span class="c-mv">17.23 萬</span></div>
+                <div><span class="c-mk">近60天／年樣本</span><span class="c-mv">2 / 16 筆</span></div>
+              </div>
+              <p class="c-range">中位總價約 655.0 萬元・最新交易月 2026-10（內政部去識別化區段比對（民權/海岸路/府前路/中美路））</p>
+              <a class="btn btn-soft" href="community/06.html">看「美崙凱悅」實價詳頁 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-rh-idx="10">
+              <div class="tag-row">
+                <span class="tag tag-yes">近60天成交2戶</span>
+                <span class="tag tag-zone">美崙</span>
+                
+              </div>
+              <h3 class="c-name">山海灣</h3>
+              <div class="c-metrics">
+                <div><span class="c-mk">近一年最高單價</span><span class="c-mv">34.16 萬</span></div>
+                <div><span class="c-mk">近一年中位單價</span><span class="c-mv">17.77 萬</span></div>
+                <div><span class="c-mk">近60天／年樣本</span><span class="c-mv">2 / 13 筆</span></div>
+              </div>
+              <p class="c-range">中位總價約 850.0 萬元・最新交易月 2026-10（內政部去識別化區段比對（海岸路/民權/中美路/華東））</p>
+              <a class="btn btn-soft" href="community/24.html">看「山海灣」實價詳頁 →</a>
+            </article>
+            
+            <article class="c-card buyer-card" data-rh-idx="11">
+              <div class="tag-row">
+                <span class="tag tag-yes">近60天成交2戶</span>
+                <span class="tag tag-zone">美崙</span>
+                
+              </div>
+              <h3 class="c-name">中興路周邊大樓華廈</h3>
+              <div class="c-metrics">
+                <div><span class="c-mk">近一年最高單價</span><span class="c-mv">31.53 萬</span></div>
+                <div><span class="c-mk">近一年中位單價</span><span class="c-mv">19.29 萬</span></div>
+                <div><span class="c-mk">近60天／年樣本</span><span class="c-mv">2 / 10 筆</span></div>
+              </div>
+              <p class="c-range">中位總價約 640.0 萬元・最新交易月 2026-10（內政部同路段同屋型彙整（中興路／大樓華廈））</p>
+              <a class="btn btn-soft" href="community/46.html">看「中興路周邊大樓華廈」實價詳頁 →</a>
+            </article>
+            
+        </div>
+        <button type="button" id="rh-expand-btn" class="btn btn-outline">展開全部 12 筆創高／熱銷速報 ↓</button>
+      </section>
+
 
       <section id="communities">
         <div class="sec-head">
@@ -4028,14 +4289,14 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
         </div>
 
         <div class="pill-row" role="group" aria-label="法拍篩選">
-          <button type="button" class="pill-btn active" data-fc-filter="ALL">全部(35)</button>
-          <button type="button" class="pill-btn" data-fc-filter="花蓮市">花蓮市(16)</button>
+          <button type="button" class="pill-btn active" data-fc-filter="ALL">全部(36)</button>
+          <button type="button" class="pill-btn" data-fc-filter="花蓮市">花蓮市(17)</button>
           <button type="button" class="pill-btn" data-fc-filter="吉安鄉">吉安鄉(19)</button>
           <button type="button" class="pill-btn gold-pill" data-fc-filter="點交">僅看點交</button>
         </div>
 
         <div class="result-bar">
-          <span id="fc-count">顯示 5 / 35 筆</span>
+          <span id="fc-count">顯示 5 / 36 筆</span>
           <span>依拍賣日排序</span>
         </div>
 
@@ -4531,9 +4792,23 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
               </div>
             </article>
             
+            <article class="fc-card" data-fc-district="花蓮市" data-fc-handover="點交" data-fc-idx="35">
+              <div class="tag-row">
+                <span class="tag tag-zone">花蓮市</span>
+                <span class="tag tag-num">2027-02-23</span>
+                <span class="tag tag-num">第1拍</span>
+                <span class="tag tag-yes">點交</span>
+              </div>
+              <p class="fc-summary">東興二街35號十一樓之五（28坪(95.26平方公尺) X 全部）</p>
+              <div class="fc-bottom">
+                <div class="fc-price"><small>公告總底價</small>NT$ 9,220,000</div>
+                <a class="fc-link-btn" href="https://kpic.judicial.gov.tw/judkp/wkw/WHD1A02_DETAIL.htm?para=MTE1fDqlcbD1p1V8OjAwMDI2OXw6SExE" target="_blank" rel="noopener">司法院公告 →</a>
+              </div>
+            </article>
+            
         </div>
 
-        <button type="button" id="fc-expand-btn" class="btn btn-outline">展開全部 35 筆法拍 ↓</button>
+        <button type="button" id="fc-expand-btn" class="btn btn-outline">展開全部 36 筆法拍 ↓</button>
       </section>
 
       
@@ -4596,6 +4871,8 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
   <ul class="footer-grid">
     <li><a href="https://hehe700211.github.io/compare/index.html">社區比一比</a></li>
     <li><a href="https://hehe700211.github.io/streets/index.html">路段學區行情</a></li>
+    <li><a href="https://hehe700211.github.io/gov-intel.html">花蓮建設情報</a></li>
+    <li><a href="https://hehe700211.github.io/faq.html">買賣常見問答</a></li>
     <li><a href="https://hehe700211.github.io/pdf/index.html">免費手冊 PDF</a></li>
     <li><a href="https://hehe700211.github.io/tools/index.html">免費試算工具</a></li>
     <li><a href="https://hehe700211.github.io/gallery/index.html">買房圖解圖庫</a></li>
@@ -4877,6 +5154,29 @@ footer a { color: #ffffff; text-decoration: underline; text-underline-offset: 3p
     });
   });
   applyToolTab();
+
+  // 6. 同社區創高價／熱銷速報收合展開
+  var rhCards = document.querySelectorAll('#rh-list .c-card');
+  var rhBtn = document.getElementById('rh-expand-btn');
+  var rhExpanded = false;
+  var RH_LIMIT = 4;
+  function applyRhToggle() {
+    rhCards.forEach(function(c, idx) {
+      c.style.display = (rhExpanded || idx < RH_LIMIT) ? '' : 'none';
+    });
+    if (rhBtn) {
+      rhBtn.textContent = rhExpanded
+        ? '收合前 ' + RH_LIMIT + ' 筆速報 ↑'
+        : '展開全部 ' + rhCards.length + ' 筆創高／熱銷速報 ↓';
+    }
+  }
+  if (rhBtn) {
+    rhBtn.addEventListener('click', function() {
+      rhExpanded = !rhExpanded;
+      applyRhToggle();
+    });
+  }
+  applyRhToggle();
 })();
 </script>
 </body>
