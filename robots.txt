@@ -1,23 +1,30 @@
 User-agent: *
 Allow: /
+Disallow: /r/
 
 User-agent: Googlebot
 Allow: /
+Disallow: /r/
 
 User-agent: Bingbot
 Allow: /
+Disallow: /r/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /r/
 
 User-agent: GPTBot
 Allow: /
+Disallow: /r/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /r/
 
 User-agent: Applebot
 Allow: /
+Disallow: /r/
 
 Sitemap: https://hehe700211.github.io/sitemap.xml
 Sitemap: https://hehe700211.github.io/image-sitemap.xml
